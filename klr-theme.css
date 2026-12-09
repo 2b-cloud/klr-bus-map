@@ -1,0 +1,78 @@
+/* KLR Bus theme: brand red as the single accent, graphite neutrals for chrome.
+   Map-data colours keep their meaning: green = open sale, red = potential, UA = cyan, EU = violet, international = amber. */
+:root{--accent:#e10c19;--accent-dark:#b50a14;--accent-tint:#fdecee;--accent-line:#f4c2c6;--ink:#17202a;--muted:#667085;--border:#e4e7ec;--bg:#f3f4f6;--ua:#0e7490}
+body{background:var(--bg);color:var(--ink)}
+/* Header with the official logo */
+.topbar{border-top:3px solid var(--accent);box-shadow:0 1px 0 var(--border),0 4px 14px #1b243009}
+.atlas-title{display:flex;align-items:center;gap:12px;min-width:0}
+.atlas-title .brand-logo{display:block;height:38px;width:auto;flex:none}
+.atlas-title .brand-divider{flex:none;width:1px;height:26px;background:var(--border)}
+.atlas-title h1{margin:0;font-size:15px;font-weight:700;letter-spacing:-.2px;line-height:1.2;color:var(--ink);white-space:nowrap}
+body.fk-strategy-active .atlas-title .brand-logo{height:26px}
+body.fk-strategy-active .atlas-title .brand-divider{height:18px}
+@media(max-width:1250px){.atlas-title h1{display:none}.atlas-title .brand-divider{display:none}}
+@media(max-width:760px){.atlas-title .brand-logo{height:30px}}
+/* Accent usage */
+input[type=checkbox]{accent-color:var(--accent)}
+.toggle.ua input{accent-color:var(--ua)}.toggle.eu input{accent-color:var(--eu)}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,svg [tabindex]:focus-visible{outline-color:var(--accent)}
+button:hover{border-color:#b6bdc9;background:#f2f4f7}
+button.active,button[aria-selected=true]{background:#1b2430;border-color:#1b2430;color:#fff}
+.quick button.active{background:#fff;color:var(--accent);box-shadow:0 2px 6px #1b243012}
+.eyebrow{color:var(--accent)}
+.searchbox:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-tint)}
+.city-card.selected{border-color:var(--accent);background:var(--accent-tint)}
+.chosen button{background:var(--accent-tint);border-color:var(--accent-line)}
+.detail-icon{background:var(--accent-tint);color:var(--accent)}
+.badge{background:#f2f4f7;color:#475467}
+dialog a,.source-note a{color:var(--accent-dark)}
+.live-dot{background:var(--accent)}
+.selected-name{fill:#111827}
+#toast{background:#1b2430}
+.land.selected-country{fill:#fbe6e8;stroke:#d98b92}
+.land[role=button]:focus{stroke:var(--accent)}
+
+/* Пошук міста на головному екрані прибрано (елементи лишаються в DOM для логіки застосунку) */
+.city-search>label.field-title,.city-search .searchbox,#suggestions{display:none!important}
+
+/* Фільтри прибрано з інтерфейсу: кнопки «Фільтри», «Скинути фільтри» і бічна панель недоступні */
+#toggle-sidebar,.sidebar-slot{display:none!important}.workspace,.workspace.sidebar-collapsed{grid-template-columns:minmax(0,1fr)!important;column-gap:0!important}
+
+/* Вкладку «Список міст» прибрано */
+.tabs [data-view="cities"]{display:none!important}
+
+/* Вкладку й панель «Напрямки» прибрано: напрямки видно на карті */
+.tabs [data-view="links"],#toggle-results,#destinations-panel{display:none!important}.map-and-results,.workspace:not(.sidebar-collapsed) .map-and-results,.results-collapsed .map-and-results{grid-template-columns:minmax(0,1fr)!important}
+
+/* Шар «Логістика 2027» прибрано з інтерфейсу */
+#toggle-logistics,#logistics-view{display:none!important}
+
+/* Картка маршруту: лише назва, регулярність і дні виїзду. Кнопка «Докладніше» прибрана. */
+#explain-map,.map-explanation{display:none!important}
+#destinations-panel:has(#route-card:not([hidden])){display:block!important}
+#destinations-panel .results-head,#destinations-panel #direction-note,#destinations-panel #direction-switch,#destinations-panel #destination-search,#destinations-panel #destination-list{display:none!important}
+.route-schedule{margin:10px 0;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:#fff}.route-schedule h3{margin:0 0 6px;font-size:15px}.route-schedule dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px}.route-schedule dt{color:var(--muted);font-size:12px}.route-schedule dd{margin:0;font-weight:600}
+
+/* Картка маршруту — компактна плашка у лівому верхньому куті карти, без правої панелі */
+.map-and-results{position:relative}
+#destinations-panel:has(#route-card:not([hidden])){position:absolute!important;top:76px;left:16px;width:auto!important;max-width:min(300px,calc(100% - 20px));padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;z-index:20;pointer-events:none}
+#destinations-panel #route-card:not([hidden]){pointer-events:auto;padding:8px 10px;border:1px solid var(--border);border-radius:10px;background:rgba(255,255,255,.96);box-shadow:0 4px 14px rgba(0,0,0,.14);font-size:13px}
+#route-card .eyebrow{display:none}
+#route-card .route-card-head{position:absolute;top:2px;right:4px;margin:0}
+#route-card h2{margin:0 18px 4px 0;font-size:14px;line-height:1.25}
+#route-card .route-schedule{margin:4px 0 0;padding:6px 0 0;border:0;border-top:1px solid var(--border);border-radius:0;background:transparent}
+#route-card .route-schedule h3{font-size:12px;margin:0 0 4px}
+#route-card .route-schedule dl{gap:2px 8px}#route-card .route-schedule dt{font-size:11px}#route-card .route-schedule dd{font-size:12px}
+
+/* Підтверджений рейс KLR без відкритого продажу — синій, а не червоний (червоний = зв'язку немає) */
+#lines .edge.klr-route-line,#lines .edge.klr-route-line.selected-edge{stroke:#1d4ed8!important;stroke-dasharray:none!important;opacity:.85;stroke-width:2}
+#lines .edge.klr-route-line.selected-edge{stroke-width:4!important;opacity:1!important}
+#lines .edge.klr-route-line.unfocused-edge{opacity:.12}
+
+/* Зупинки підтвердженого рейсу KLR без відкритого продажу — синім, а не червоним */
+#points .klr-stop .city-dot{fill:#1d4ed8!important;stroke:#fff!important}
+#points .klr-stop circle[stroke]{stroke:#1d4ed8}
+
+#route-card .dep-times{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:2px}
+#route-card .dep-times li{display:grid;grid-template-columns:44px 1fr auto;gap:6px;align-items:baseline;font-size:12px}
+#route-card .dep-times b{font-size:13px}#route-card .dep-times small{color:var(--muted);font-size:10px}

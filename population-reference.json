@@ -1,0 +1,8426 @@
+{
+  "updated": "2026-11-23",
+  "routes": [
+    {
+      "routeId": 0,
+      "routeName": "Плзень",
+      "updated": "2026-11-23",
+      "source": "https://docs.google.com/spreadsheets/d/1i-dp1bp8Hqr_IBw3opCjsp_LGb0fm8q5ny9GO3Esj1A/edit?gid=1210030193",
+      "columnHeader": "Плзень_населення",
+      "cities": [
+        {
+          "name": "Альверня",
+          "value": 3129,
+          "sourceCell": "B4"
+        },
+        {
+          "name": "Перемишль",
+          "value": null,
+          "sourceCell": "B5"
+        },
+        {
+          "name": "Бероун",
+          "value": 21744,
+          "sourceCell": "B6"
+        },
+        {
+          "name": "Бжеско",
+          "value": 15738,
+          "sourceCell": "B7"
+        },
+        {
+          "name": "Біловець",
+          "value": 7349,
+          "sourceCell": "B8"
+        },
+        {
+          "name": "Жешув",
+          "value": null,
+          "sourceCell": "B9"
+        },
+        {
+          "name": "Богумін",
+          "value": 20234,
+          "sourceCell": "B10"
+        },
+        {
+          "name": "Бохня",
+          "value": 28187,
+          "sourceCell": "B11"
+        },
+        {
+          "name": "Величка",
+          "value": 28485,
+          "sourceCell": "B12"
+        },
+        {
+          "name": "Велка-Бистржіце",
+          "value": 3736,
+          "sourceCell": "B13"
+        },
+        {
+          "name": "Велка-Бітеш",
+          "value": 5535,
+          "sourceCell": "B14"
+        },
+        {
+          "name": "Велке-Мезіржічі",
+          "value": 11709,
+          "sourceCell": "B15"
+        },
+        {
+          "name": "Вишков",
+          "value": 20664,
+          "sourceCell": "B16"
+        },
+        {
+          "name": "Глівіце",
+          "value": 166942,
+          "sourceCell": "B17"
+        },
+        {
+          "name": "Краків",
+          "value": null,
+          "sourceCell": "B18"
+        },
+        {
+          "name": "Глогув-Малопольський",
+          "value": 11112,
+          "sourceCell": "B19"
+        },
+        {
+          "name": "Горжовіце",
+          "value": 8245,
+          "sourceCell": "B20"
+        },
+        {
+          "name": "Гостівіце",
+          "value": 9266,
+          "sourceCell": "B21"
+        },
+        {
+          "name": "Граніце",
+          "value": 17910,
+          "sourceCell": "B22"
+        },
+        {
+          "name": "Дембиця",
+          "value": 42223,
+          "sourceCell": "B23"
+        },
+        {
+          "name": "Єсеніце",
+          "value": 10625,
+          "sourceCell": "B24"
+        },
+        {
+          "name": "Жори",
+          "value": 61857,
+          "sourceCell": "B25"
+        },
+        {
+          "name": "Забже",
+          "value": 150780,
+          "sourceCell": "B26"
+        },
+        {
+          "name": "Збірог",
+          "value": 2500,
+          "sourceCell": "B27"
+        },
+        {
+          "name": "Здіце",
+          "value": 4125,
+          "sourceCell": "B28"
+        },
+        {
+          "name": "Зруч-над-Сазавоу",
+          "value": 4777,
+          "sourceCell": "B29"
+        },
+        {
+          "name": "Катовіце",
+          "value": null,
+          "sourceCell": "B30"
+        },
+        {
+          "name": "Імелін",
+          "value": 9467,
+          "sourceCell": "B31"
+        },
+        {
+          "name": "Клімковіце",
+          "value": 4396,
+          "sourceCell": "B32"
+        },
+        {
+          "name": "Кнурув",
+          "value": 34919,
+          "sourceCell": "B33"
+        },
+        {
+          "name": "Кралув-Двур",
+          "value": 10677,
+          "sourceCell": "B34"
+        },
+        {
+          "name": "Кшешовіце",
+          "value": 9722,
+          "sourceCell": "B35"
+        },
+        {
+          "name": "Ланьцут",
+          "value": 17809,
+          "sourceCell": "B36"
+        },
+        {
+          "name": "Лібйонж",
+          "value": 15615,
+          "sourceCell": "B37"
+        },
+        {
+          "name": "Ліпнік-над-Бечвоу",
+          "value": 8000,
+          "sourceCell": "B38"
+        },
+        {
+          "name": "Львів",
+          "value": null,
+          "sourceCell": "B39"
+        },
+        {
+          "name": "Мисловіце",
+          "value": 70160,
+          "sourceCell": "B40"
+        },
+        {
+          "name": "Мито",
+          "value": 1640,
+          "sourceCell": "B41"
+        },
+        {
+          "name": "Острава",
+          "value": null,
+          "sourceCell": "B42"
+        },
+        {
+          "name": "Модржіце",
+          "value": 5673,
+          "sourceCell": "B43"
+        },
+        {
+          "name": "Неполоміце",
+          "value": 17572,
+          "sourceCell": "B44"
+        },
+        {
+          "name": "Одри",
+          "value": 7336,
+          "sourceCell": "B45"
+        },
+        {
+          "name": "Переворськ",
+          "value": 14354,
+          "sourceCell": "B46"
+        },
+        {
+          "name": "Пишели",
+          "value": 2361,
+          "sourceCell": "B47"
+        },
+        {
+          "name": "Простейов",
+          "value": 43236,
+          "sourceCell": "B48"
+        },
+        {
+          "name": "Радимно",
+          "value": 4814,
+          "sourceCell": "B49"
+        },
+        {
+          "name": "Ржічани",
+          "value": 17314,
+          "sourceCell": "B50"
+        },
+        {
+          "name": "Оломоуц",
+          "value": null,
+          "sourceCell": "B51"
+        },
+        {
+          "name": "Рибник",
+          "value": 128788,
+          "sourceCell": "B52"
+        },
+        {
+          "name": "Росіце",
+          "value": 6825,
+          "sourceCell": "B53"
+        },
+        {
+          "name": "Роусінов",
+          "value": 5948,
+          "sourceCell": "B54"
+        },
+        {
+          "name": "Руда-Шльонська",
+          "value": 127601,
+          "sourceCell": "B55"
+        },
+        {
+          "name": "Рудна",
+          "value": 5560,
+          "sourceCell": "B56"
+        },
+        {
+          "name": "Брно",
+          "value": null,
+          "sourceCell": "B57"
+        },
+        {
+          "name": "Свентохловіце",
+          "value": 44621,
+          "sourceCell": "B58"
+        },
+        {
+          "name": "Семяновіце-Шльонські",
+          "value": 62311,
+          "sourceCell": "B59"
+        },
+        {
+          "name": "Сендзішув-Малопольський",
+          "value": 12472,
+          "sourceCell": "B60"
+        },
+        {
+          "name": "Скавіна",
+          "value": 23766,
+          "sourceCell": "B61"
+        },
+        {
+          "name": "Їглава",
+          "value": null,
+          "sourceCell": "B62"
+        },
+        {
+          "name": "Гумполец",
+          "value": null,
+          "sourceCell": "B63"
+        },
+        {
+          "name": "Славков-у-Брна",
+          "value": 7294,
+          "sourceCell": "B64"
+        },
+        {
+          "name": "Сосновець",
+          "value": 182971,
+          "sourceCell": "B65"
+        },
+        {
+          "name": "Старий Плзенець",
+          "value": 5290,
+          "sourceCell": "B66"
+        },
+        {
+          "name": "Студенка",
+          "value": 9166,
+          "sourceCell": "B67"
+        },
+        {
+          "name": "Тарнув",
+          "value": 101177,
+          "sourceCell": "B68"
+        },
+        {
+          "name": "Прага",
+          "value": null,
+          "sourceCell": "B69"
+        },
+        {
+          "name": "Трговий Штепанов",
+          "value": 1489,
+          "sourceCell": "B70"
+        },
+        {
+          "name": "Тшебіня",
+          "value": 18121,
+          "sourceCell": "B71"
+        },
+        {
+          "name": "Фульнек",
+          "value": 5436,
+          "sourceCell": "B72"
+        },
+        {
+          "name": "Хинє",
+          "value": 5168,
+          "sourceCell": "B73"
+        },
+        {
+          "name": "Хожув",
+          "value": 98418,
+          "sourceCell": "B74"
+        },
+        {
+          "name": "Хшанув",
+          "value": 33193,
+          "sourceCell": "B75"
+        },
+        {
+          "name": "Червйонка-Лещини",
+          "value": 26031,
+          "sourceCell": "B76"
+        },
+        {
+          "name": "Шлапаніце",
+          "value": 7940,
+          "sourceCell": "B77"
+        },
+        {
+          "name": "Явожно",
+          "value": 85253,
+          "sourceCell": "B78"
+        },
+        {
+          "name": "Рокицани",
+          "value": 14381,
+          "sourceCell": "B79"
+        },
+        {
+          "name": "Ястшембе-Здруй",
+          "value": 80527,
+          "sourceCell": "B80"
+        },
+        {
+          "name": "Плзень",
+          "value": null,
+          "sourceCell": "B81"
+        }
+      ]
+    },
+    {
+      "routeId": 1,
+      "routeName": "Аахен",
+      "updated": "2026-11-23",
+      "source": "https://docs.google.com/spreadsheets/d/1i-dp1bp8Hqr_IBw3opCjsp_LGb0fm8q5ny9GO3Esj1A/edit?gid=1210030193",
+      "columnHeader": "Аахен_населення",
+      "cities": [
+        {
+          "name": "Руда-Шльонська",
+          "value": 127601,
+          "sourceCell": "D4"
+        },
+        {
+          "name": "Городок",
+          "value": null,
+          "sourceCell": "D5"
+        },
+        {
+          "name": "Дармштадт",
+          "value": null,
+          "sourceCell": "D6"
+        },
+        {
+          "name": "Краків",
+          "value": null,
+          "sourceCell": "D7"
+        },
+        {
+          "name": "Тауха",
+          "value": 15815,
+          "sourceCell": "D8"
+        },
+        {
+          "name": "Переворськ",
+          "value": 14354,
+          "sourceCell": "D9"
+        },
+        {
+          "name": "Радебойль",
+          "value": 33081,
+          "sourceCell": "D10"
+        },
+        {
+          "name": "Хшанув",
+          "value": 33193,
+          "sourceCell": "D11"
+        },
+        {
+          "name": "Імелін",
+          "value": 9467,
+          "sourceCell": "D12"
+        },
+        {
+          "name": "Меллінген",
+          "value": 1500,
+          "sourceCell": "D13"
+        },
+        {
+          "name": "Бад-Орб",
+          "value": 9930,
+          "sourceCell": "D14"
+        },
+        {
+          "name": "Вехтерсбах",
+          "value": 12684,
+          "sourceCell": "D15"
+        },
+        {
+          "name": "Айзенах",
+          "value": 40505,
+          "sourceCell": "D16"
+        },
+        {
+          "name": "Новогродзець",
+          "value": 4027,
+          "sourceCell": "D17"
+        },
+        {
+          "name": "Мисловіце",
+          "value": 70160,
+          "sourceCell": "D18"
+        },
+        {
+          "name": "Жешув",
+          "value": null,
+          "sourceCell": "D19"
+        },
+        {
+          "name": "Лорш",
+          "value": 14235,
+          "sourceCell": "D20"
+        },
+        {
+          "name": "Мьорфельден-Вальдорф",
+          "value": 31441,
+          "sourceCell": "D21"
+        },
+        {
+          "name": "Єна",
+          "value": null,
+          "sourceCell": "D22"
+        },
+        {
+          "name": "Войнич",
+          "value": 3082,
+          "sourceCell": "D23"
+        },
+        {
+          "name": "Франкфурт",
+          "value": null,
+          "sourceCell": "D24"
+        },
+        {
+          "name": "Герліц",
+          "value": 55065,
+          "sourceCell": "D25"
+        },
+        {
+          "name": "Болеславець",
+          "value": 36642,
+          "sourceCell": "D26"
+        },
+        {
+          "name": "Фірнгайм",
+          "value": 34285,
+          "sourceCell": "D27"
+        },
+        {
+          "name": "Гернсхайм",
+          "value": 10777,
+          "sourceCell": "D28"
+        },
+        {
+          "name": "Ерлензе",
+          "value": 15959,
+          "sourceCell": "D29"
+        },
+        {
+          "name": "Вроцлав",
+          "value": null,
+          "sourceCell": "D30"
+        },
+        {
+          "name": "Гоголін",
+          "value": 6404,
+          "sourceCell": "D31"
+        },
+        {
+          "name": "Носсен",
+          "value": 10370,
+          "sourceCell": "D32"
+        },
+        {
+          "name": "Венглінець",
+          "value": 2604,
+          "sourceCell": "D33"
+        },
+        {
+          "name": "Пфунгштадт",
+          "value": 25475,
+          "sourceCell": "D34"
+        },
+        {
+          "name": "Свентохловіце",
+          "value": 44621,
+          "sourceCell": "D35"
+        },
+        {
+          "name": "Перемишль",
+          "value": null,
+          "sourceCell": "D36"
+        },
+        {
+          "name": "Здзешовіце",
+          "value": 9908,
+          "sourceCell": "D37"
+        },
+        {
+          "name": "Магдала",
+          "value": 1924,
+          "sourceCell": "D38"
+        },
+        {
+          "name": "Львів",
+          "value": null,
+          "sourceCell": "D39"
+        },
+        {
+          "name": "Немодлін",
+          "value": 5618,
+          "sourceCell": "D40"
+        },
+        {
+          "name": "Мангейм",
+          "value": null,
+          "sourceCell": "D41"
+        },
+        {
+          "name": "Вільсдруфф",
+          "value": 14525,
+          "sourceCell": "D42"
+        },
+        {
+          "name": "Штайнау-ан-дер-Штрассе",
+          "value": 10110,
+          "sourceCell": "D43"
+        },
+        {
+          "name": "Лібйонж",
+          "value": 15615,
+          "sourceCell": "D44"
+        },
+        {
+          "name": "Гера",
+          "value": null,
+          "sourceCell": "D45"
+        },
+        {
+          "name": "Мостиська",
+          "value": null,
+          "sourceCell": "D46"
+        },
+        {
+          "name": "Гойзенштамм",
+          "value": 19397,
+          "sourceCell": "D47"
+        },
+        {
+          "name": "Вальтерсгаузен",
+          "value": 12800,
+          "sourceCell": "D48"
+        },
+        {
+          "name": "Судова Вишня",
+          "value": null,
+          "sourceCell": "D49"
+        },
+        {
+          "name": "Нойс-Ізенбург",
+          "value": 38236,
+          "sourceCell": "D50"
+        },
+        {
+          "name": "Ерфурт",
+          "value": null,
+          "sourceCell": "D51"
+        },
+        {
+          "name": "Бауцен",
+          "value": 37306,
+          "sourceCell": "D52"
+        },
+        {
+          "name": "Бад-Зоден-Зальмюнстер",
+          "value": 13653,
+          "sourceCell": "D53"
+        },
+        {
+          "name": "Бад-Герсфельд",
+          "value": null,
+          "sourceCell": "D54"
+        },
+        {
+          "name": "Хойнув",
+          "value": 12052,
+          "sourceCell": "D55"
+        },
+        {
+          "name": "Грісгайм",
+          "value": 29385,
+          "sourceCell": "D56"
+        },
+        {
+          "name": "Шлюхтерн",
+          "value": 15692,
+          "sourceCell": "D57"
+        },
+        {
+          "name": "Легниця",
+          "value": null,
+          "sourceCell": "D58"
+        },
+        {
+          "name": "Гродкув",
+          "value": 7671,
+          "sourceCell": "D59"
+        },
+        {
+          "name": "Сендзішув-Малопольський",
+          "value": 12472,
+          "sourceCell": "D60"
+        },
+        {
+          "name": "Катовіце",
+          "value": null,
+          "sourceCell": "D61"
+        },
+        {
+          "name": "Гельнгаузен",
+          "value": 23401,
+          "sourceCell": "D62"
+        },
+        {
+          "name": "Лангензельбольд",
+          "value": 14367,
+          "sourceCell": "D63"
+        },
+        {
+          "name": "Гюнфельд",
+          "value": 16985,
+          "sourceCell": "D64"
+        },
+        {
+          "name": "Левін Бжеський",
+          "value": 5485,
+          "sourceCell": "D65"
+        },
+        {
+          "name": "Ландштуль",
+          "value": 8353,
+          "sourceCell": "D66"
+        },
+        {
+          "name": "Гріма",
+          "value": 27554,
+          "sourceCell": "D67"
+        },
+        {
+          "name": "Бжесько",
+          "value": 15738,
+          "sourceCell": "D68"
+        },
+        {
+          "name": "Франкфурт",
+          "value": null,
+          "sourceCell": "D69"
+        },
+        {
+          "name": "Ганау",
+          "value": 98582,
+          "sourceCell": "D70"
+        },
+        {
+          "name": "Глівіце",
+          "value": 166942,
+          "sourceCell": "D71"
+        },
+        {
+          "name": "Лейпциг",
+          "value": null,
+          "sourceCell": "D72"
+        },
+        {
+          "name": "Вайтерштадт",
+          "value": 26638,
+          "sourceCell": "D73"
+        },
+        {
+          "name": "Конти-Вроцлавські",
+          "value": 7057,
+          "sourceCell": "D74"
+        },
+        {
+          "name": "Стшельце-Опольські",
+          "value": 16529,
+          "sourceCell": "D75"
+        },
+        {
+          "name": "Зґожелець",
+          "value": null,
+          "sourceCell": "D76"
+        },
+        {
+          "name": "Фульда",
+          "value": null,
+          "sourceCell": "D77"
+        },
+        {
+          "name": "Крапковіце",
+          "value": 15031,
+          "sourceCell": "D78"
+        },
+        {
+          "name": "Кайзерслаутерн",
+          "value": null,
+          "sourceCell": "D79"
+        },
+        {
+          "name": "Дрезден",
+          "value": null,
+          "sourceCell": "D80"
+        },
+        {
+          "name": "Бексбах",
+          "value": 17730,
+          "sourceCell": "D81"
+        },
+        {
+          "name": "Санкт-Інгберт",
+          "value": 35209,
+          "sourceCell": "D82"
+        },
+        {
+          "name": "Саарбрюккен",
+          "value": null,
+          "sourceCell": "D83"
+        },
+        {
+          "name": "Зульцбах",
+          "value": 16191,
+          "sourceCell": "D84"
+        },
+        {
+          "name": "Еппельборн",
+          "value": 16611,
+          "sourceCell": "D85"
+        },
+        {
+          "name": "Толей",
+          "value": 12325,
+          "sourceCell": "D86"
+        },
+        {
+          "name": "Трір",
+          "value": null,
+          "sourceCell": "D87"
+        }
+      ]
+    },
+    {
+      "routeId": 2,
+      "routeName": "Бонн",
+      "updated": "2026-11-23",
+      "source": "https://docs.google.com/spreadsheets/d/1i-dp1bp8Hqr_IBw3opCjsp_LGb0fm8q5ny9GO3Esj1A/edit?gid=1210030193",
+      "columnHeader": "Бонн_населення",
+      "cities": [
+        {
+          "name": "Руда-Шльонська",
+          "value": 127601,
+          "sourceCell": "F4"
+        },
+        {
+          "name": "Городок",
+          "value": null,
+          "sourceCell": "F5"
+        },
+        {
+          "name": "Бохум",
+          "value": 358880,
+          "sourceCell": "F6"
+        },
+        {
+          "name": "Краків",
+          "value": 816614,
+          "sourceCell": "F7"
+        },
+        {
+          "name": "Мітенвальде",
+          "value": 9977,
+          "sourceCell": "F8"
+        },
+        {
+          "name": "Переворськ",
+          "value": 14354,
+          "sourceCell": "F9"
+        },
+        {
+          "name": "Котбус",
+          "value": null,
+          "sourceCell": "F10"
+        },
+        {
+          "name": "Хшанув",
+          "value": 33193,
+          "sourceCell": "F11"
+        },
+        {
+          "name": "Імелін",
+          "value": 9467,
+          "sourceCell": "F12"
+        },
+        {
+          "name": "Магдебург",
+          "value": null,
+          "sourceCell": "F13"
+        },
+        {
+          "name": "Бад-Ойнгаузен",
+          "value": 50515,
+          "sourceCell": "F14"
+        },
+        {
+          "name": "Бад-Зальцуфлен",
+          "value": 53807,
+          "sourceCell": "F15"
+        },
+        {
+          "name": "Пайне",
+          "value": 51005,
+          "sourceCell": "F16"
+        },
+        {
+          "name": "Хойнув",
+          "value": 12052,
+          "sourceCell": "F17"
+        },
+        {
+          "name": "Мисловіце",
+          "value": 70160,
+          "sourceCell": "F18"
+        },
+        {
+          "name": "Жешув",
+          "value": null,
+          "sourceCell": "F19"
+        },
+        {
+          "name": "Мюльгайм-на-Рурі",
+          "value": 171674,
+          "sourceCell": "F20"
+        },
+        {
+          "name": "Бергкамен",
+          "value": 49198,
+          "sourceCell": "F21"
+        },
+        {
+          "name": "Бранденбург-на-Гафелі",
+          "value": 73945,
+          "sourceCell": "F22"
+        },
+        {
+          "name": "Войнич",
+          "value": 3082,
+          "sourceCell": "F23"
+        },
+        {
+          "name": "Ельде",
+          "value": 29961,
+          "sourceCell": "F24"
+        },
+        {
+          "name": "Ілова",
+          "value": 3476,
+          "sourceCell": "F25"
+        },
+        {
+          "name": "Легниця",
+          "value": 89919,
+          "sourceCell": "F26"
+        },
+        {
+          "name": "Ратінген",
+          "value": 88914,
+          "sourceCell": "F27"
+        },
+        {
+          "name": "Ессен",
+          "value": null,
+          "sourceCell": "F28"
+        },
+        {
+          "name": "Білефельд",
+          "value": null,
+          "sourceCell": "F29"
+        },
+        {
+          "name": "Варшава",
+          "value": null,
+          "sourceCell": "F30"
+        },
+        {
+          "name": "Гоголін",
+          "value": 6404,
+          "sourceCell": "F31"
+        },
+        {
+          "name": "Любенау",
+          "value": 15729,
+          "sourceCell": "F32"
+        },
+        {
+          "name": "Болеславець",
+          "value": 36642,
+          "sourceCell": "F33"
+        },
+        {
+          "name": "Гельзенкірхен",
+          "value": 266199,
+          "sourceCell": "F34"
+        },
+        {
+          "name": "Свентохловіце",
+          "value": 44621,
+          "sourceCell": "F35"
+        },
+        {
+          "name": "Перемишль",
+          "value": 54352,
+          "sourceCell": "F36"
+        },
+        {
+          "name": "Здзешовіце",
+          "value": 9908,
+          "sourceCell": "F37"
+        },
+        {
+          "name": "Цізар",
+          "value": 2388,
+          "sourceCell": "F38"
+        },
+        {
+          "name": "Львів",
+          "value": null,
+          "sourceCell": "F39"
+        },
+        {
+          "name": "Немодлін",
+          "value": 5618,
+          "sourceCell": "F40"
+        },
+        {
+          "name": "Дюссельдорф",
+          "value": null,
+          "sourceCell": "F41"
+        },
+        {
+          "name": "Фетшау",
+          "value": 7533,
+          "sourceCell": "F42"
+        },
+        {
+          "name": "Бюккебург",
+          "value": 19016,
+          "sourceCell": "F43"
+        },
+        {
+          "name": "Лібйонж",
+          "value": 15615,
+          "sourceCell": "F44"
+        },
+        {
+          "name": "Берлін",
+          "value": null,
+          "sourceCell": "F45"
+        },
+        {
+          "name": "Мостиська",
+          "value": null,
+          "sourceCell": "F46"
+        },
+        {
+          "name": "Гютерсло",
+          "value": 99854,
+          "sourceCell": "F47"
+        },
+        {
+          "name": "Кенігслуттер-ам-Ельм",
+          "value": 15293,
+          "sourceCell": "F48"
+        },
+        {
+          "name": "Судова Вишня",
+          "value": null,
+          "sourceCell": "F49"
+        },
+        {
+          "name": "Рейда-Відденбрюк",
+          "value": 47935,
+          "sourceCell": "F50"
+        },
+        {
+          "name": "Гельмштедт",
+          "value": 25048,
+          "sourceCell": "F51"
+        },
+        {
+          "name": "Франкфурт-на-одере",
+          "value": null,
+          "sourceCell": "F52"
+        },
+        {
+          "name": "Порта-Вестфаліка",
+          "value": 36502,
+          "sourceCell": "F53"
+        },
+        {
+          "name": "Лерте",
+          "value": 44140,
+          "sourceCell": "F54"
+        },
+        {
+          "name": "Конти-Вроцлавські",
+          "value": 7057,
+          "sourceCell": "F55"
+        },
+        {
+          "name": "Віттен",
+          "value": 91474,
+          "sourceCell": "F56"
+        },
+        {
+          "name": "Роденберг",
+          "value": 6274,
+          "sourceCell": "F57"
+        },
+        {
+          "name": "Варшава",
+          "value": null,
+          "sourceCell": "F58"
+        },
+        {
+          "name": "Гродкув",
+          "value": 7671,
+          "sourceCell": "F59"
+        },
+        {
+          "name": "Сендзішув-Малопольський",
+          "value": 12472,
+          "sourceCell": "F60"
+        },
+        {
+          "name": "Катовіце",
+          "value": 277415,
+          "sourceCell": "F61"
+        },
+        {
+          "name": "Херфорд",
+          "value": 67074,
+          "sourceCell": "F62"
+        },
+        {
+          "name": "Ерлінгаузен",
+          "value": 17302,
+          "sourceCell": "F63"
+        },
+        {
+          "name": "Ганновер",
+          "value": null,
+          "sourceCell": "F64"
+        },
+        {
+          "name": "Левін Бжеський",
+          "value": 5485,
+          "sourceCell": "F65"
+        },
+        {
+          "name": "Гільден",
+          "value": 54859,
+          "sourceCell": "F66"
+        },
+        {
+          "name": "Любен",
+          "value": 13992,
+          "sourceCell": "F67"
+        },
+        {
+          "name": "Бжесько",
+          "value": 15738,
+          "sourceCell": "F68"
+        },
+        {
+          "name": "Бекум",
+          "value": 37110,
+          "sourceCell": "F69"
+        },
+        {
+          "name": "Ферль",
+          "value": 25574,
+          "sourceCell": "F70"
+        },
+        {
+          "name": "Глівіце",
+          "value": 166942,
+          "sourceCell": "F71"
+        },
+        {
+          "name": "Шьонефельд",
+          "value": 19351,
+          "sourceCell": "F72"
+        },
+        {
+          "name": "Дортмунд",
+          "value": null,
+          "sourceCell": "F73"
+        },
+        {
+          "name": "Вроцлав",
+          "value": null,
+          "sourceCell": "F74"
+        },
+        {
+          "name": "Стшельце-Опольські",
+          "value": 16529,
+          "sourceCell": "F75"
+        },
+        {
+          "name": "Маломице",
+          "value": 3397,
+          "sourceCell": "F76"
+        },
+        {
+          "name": "Гарбсен",
+          "value": 60007,
+          "sourceCell": "F77"
+        },
+        {
+          "name": "Крапковіце",
+          "value": 15031,
+          "sourceCell": "F78"
+        },
+        {
+          "name": "Еркрат",
+          "value": 43555,
+          "sourceCell": "F79"
+        },
+        {
+          "name": "Форст",
+          "value": 16933,
+          "sourceCell": "F80"
+        },
+        {
+          "name": "Лайхлінген",
+          "value": 28205,
+          "sourceCell": "F81"
+        },
+        {
+          "name": "Леверкузен",
+          "value": 168299,
+          "sourceCell": "F82"
+        },
+        {
+          "name": "Кельн",
+          "value": null,
+          "sourceCell": "F83"
+        },
+        {
+          "name": "Бонн",
+          "value": null,
+          "sourceCell": "F84"
+        }
+      ]
+    },
+    {
+      "routeId": 3,
+      "routeName": "Карлсруе",
+      "updated": "2026-11-23",
+      "source": "https://docs.google.com/spreadsheets/d/1i-dp1bp8Hqr_IBw3opCjsp_LGb0fm8q5ny9GO3Esj1A/edit?gid=1210030193",
+      "columnHeader": "Карлсруе_населення",
+      "cities": [
+        {
+          "name": "Руда-Шльонська",
+          "value": 127601,
+          "sourceCell": "H4"
+        },
+        {
+          "name": "Городок",
+          "value": null,
+          "sourceCell": "H5"
+        },
+        {
+          "name": "Лайпгайм",
+          "value": 7385,
+          "sourceCell": "H6"
+        },
+        {
+          "name": "Краків",
+          "value": null,
+          "sourceCell": "H7"
+        },
+        {
+          "name": "Франкенберг",
+          "value": 13635,
+          "sourceCell": "H8"
+        },
+        {
+          "name": "Переворськ",
+          "value": 14354,
+          "sourceCell": "H9"
+        },
+        {
+          "name": "Радебойль",
+          "value": 33081,
+          "sourceCell": "H10"
+        },
+        {
+          "name": "Хшанув",
+          "value": 33193,
+          "sourceCell": "H11"
+        },
+        {
+          "name": "Імелін",
+          "value": 9467,
+          "sourceCell": "H12"
+        },
+        {
+          "name": "Ленгенфельд",
+          "value": 6786,
+          "sourceCell": "H13"
+        },
+        {
+          "name": "Аллерсберг",
+          "value": 8498,
+          "sourceCell": "H14"
+        },
+        {
+          "name": "Грединг",
+          "value": 7070,
+          "sourceCell": "H15"
+        },
+        {
+          "name": "Мюнхберг",
+          "value": 9884,
+          "sourceCell": "H16"
+        },
+        {
+          "name": "Новогродзець",
+          "value": 4027,
+          "sourceCell": "H17"
+        },
+        {
+          "name": "Мисловіце",
+          "value": 70160,
+          "sourceCell": "H18"
+        },
+        {
+          "name": "Жешув",
+          "value": null,
+          "sourceCell": "H19"
+        },
+        {
+          "name": "Лайхінген",
+          "value": 12371,
+          "sourceCell": "H20"
+        },
+        {
+          "name": "Аугсбург",
+          "value": null,
+          "sourceCell": "H21"
+        },
+        {
+          "name": "Гартенштайн",
+          "value": 4403,
+          "sourceCell": "H22"
+        },
+        {
+          "name": "Войнич",
+          "value": 3082,
+          "sourceCell": "H23"
+        },
+        {
+          "name": "Фрідберг",
+          "value": 29980,
+          "sourceCell": "H24"
+        },
+        {
+          "name": "Герліц",
+          "value": 55065,
+          "sourceCell": "H25"
+        },
+        {
+          "name": "Болеславець",
+          "value": 36642,
+          "sourceCell": "H26"
+        },
+        {
+          "name": "Візенштайг",
+          "value": 2030,
+          "sourceCell": "H27"
+        },
+        {
+          "name": "Ульм",
+          "value": null,
+          "sourceCell": "H28"
+        },
+        {
+          "name": "Гархінг-бай-Мюнхен",
+          "value": 17729,
+          "sourceCell": "H29"
+        },
+        {
+          "name": "Вроцлав",
+          "value": null,
+          "sourceCell": "H30"
+        },
+        {
+          "name": "Гоголін",
+          "value": 6404,
+          "sourceCell": "H31"
+        },
+        {
+          "name": "Носсен",
+          "value": 10370,
+          "sourceCell": "H32"
+        },
+        {
+          "name": "Венглінець",
+          "value": 2604,
+          "sourceCell": "H33"
+        },
+        {
+          "name": "Лангенау",
+          "value": 15359,
+          "sourceCell": "H34"
+        },
+        {
+          "name": "Свентохловіце",
+          "value": 44621,
+          "sourceCell": "H35"
+        },
+        {
+          "name": "Перемишль",
+          "value": null,
+          "sourceCell": "H36"
+        },
+        {
+          "name": "Здзешовіце",
+          "value": 9908,
+          "sourceCell": "H37"
+        },
+        {
+          "name": "Цвікау",
+          "value": null,
+          "sourceCell": "H38"
+        },
+        {
+          "name": "Львів",
+          "value": null,
+          "sourceCell": "H39"
+        },
+        {
+          "name": "Немодлін",
+          "value": 5618,
+          "sourceCell": "H40"
+        },
+        {
+          "name": "Вендлінген-ам-Неккар",
+          "value": 16002,
+          "sourceCell": "H41"
+        },
+        {
+          "name": "Вільсдруфф",
+          "value": 14525,
+          "sourceCell": "H42"
+        },
+        {
+          "name": "Нюрнберг",
+          "value": null,
+          "sourceCell": "H43"
+        },
+        {
+          "name": "Лібйонж",
+          "value": 15615,
+          "sourceCell": "H44"
+        },
+        {
+          "name": "Ельсніц-Ерцгебірге",
+          "value": 10782,
+          "sourceCell": "H45"
+        },
+        {
+          "name": "Мостиська",
+          "value": null,
+          "sourceCell": "H46"
+        },
+        {
+          "name": "Мюнхен",
+          "value": null,
+          "sourceCell": "H47"
+        },
+        {
+          "name": "Гоф",
+          "value": null,
+          "sourceCell": "H48"
+        },
+        {
+          "name": "Судова Вишня",
+          "value": null,
+          "sourceCell": "H49"
+        },
+        {
+          "name": "Карлсфельд",
+          "value": 21425,
+          "sourceCell": "H50"
+        },
+        {
+          "name": "Трейен",
+          "value": 7512,
+          "sourceCell": "H51"
+        },
+        {
+          "name": "Бауцен",
+          "value": 37306,
+          "sourceCell": "H52"
+        },
+        {
+          "name": "Фойхт",
+          "value": 13604,
+          "sourceCell": "H53"
+        },
+        {
+          "name": "Гефрес",
+          "value": 4173,
+          "sourceCell": "H54"
+        },
+        {
+          "name": "Хойнув",
+          "value": 12052,
+          "sourceCell": "H55"
+        },
+        {
+          "name": "Бургау",
+          "value": 10677,
+          "sourceCell": "H56"
+        },
+        {
+          "name": "Лауф-ан-дер-Пегніц",
+          "value": 25754,
+          "sourceCell": "H57"
+        },
+        {
+          "name": "Легниця",
+          "value": null,
+          "sourceCell": "H58"
+        },
+        {
+          "name": "Гродкув",
+          "value": 7671,
+          "sourceCell": "H59"
+        },
+        {
+          "name": "Сендзішув-Малопольський",
+          "value": 12472,
+          "sourceCell": "H60"
+        },
+        {
+          "name": "Катовіце",
+          "value": null,
+          "sourceCell": "H61"
+        },
+        {
+          "name": "Манхінг",
+          "value": 12958,
+          "sourceCell": "H62"
+        },
+        {
+          "name": "Інгольштадт",
+          "value": null,
+          "sourceCell": "H63"
+        },
+        {
+          "name": "Байройт",
+          "value": null,
+          "sourceCell": "H64"
+        },
+        {
+          "name": "Левін Бжеський",
+          "value": 5485,
+          "sourceCell": "H65"
+        },
+        {
+          "name": "Штутгарт",
+          "value": null,
+          "sourceCell": "H66"
+        },
+        {
+          "name": "Гайніхен",
+          "value": 8154,
+          "sourceCell": "H67"
+        },
+        {
+          "name": "Бжесько",
+          "value": 15738,
+          "sourceCell": "H68"
+        },
+        {
+          "name": "Герстгофен",
+          "value": 23409,
+          "sourceCell": "H69"
+        },
+        {
+          "name": "Обершляйсгайм",
+          "value": 11926,
+          "sourceCell": "H70"
+        },
+        {
+          "name": "Глівіце",
+          "value": 166942,
+          "sourceCell": "H71"
+        },
+        {
+          "name": "Хемніц",
+          "value": null,
+          "sourceCell": "H72"
+        },
+        {
+          "name": "Цузмарсгаузен",
+          "value": 6661,
+          "sourceCell": "H73"
+        },
+        {
+          "name": "Конти-Вроцлавські",
+          "value": 7057,
+          "sourceCell": "H74"
+        },
+        {
+          "name": "Стшельце-Опольські",
+          "value": 16529,
+          "sourceCell": "H75"
+        },
+        {
+          "name": "Зґожелець",
+          "value": null,
+          "sourceCell": "H76"
+        },
+        {
+          "name": "Пегніц",
+          "value": 13614,
+          "sourceCell": "H77"
+        },
+        {
+          "name": "Крапковіце",
+          "value": 15031,
+          "sourceCell": "H78"
+        },
+        {
+          "name": "Лайнфельден-Ехтердінген",
+          "value": 41448,
+          "sourceCell": "H79"
+        },
+        {
+          "name": "Дрезден",
+          "value": null,
+          "sourceCell": "H80"
+        },
+        {
+          "name": "Зіндельфінген",
+          "value": 61428,
+          "sourceCell": "H81"
+        },
+        {
+          "name": "Рутесгайм",
+          "value": 11047,
+          "sourceCell": "H82"
+        },
+        {
+          "name": "Карлсруе",
+          "value": null,
+          "sourceCell": "H83"
+        }
+      ]
+    },
+    {
+      "routeId": 4,
+      "routeName": "Ольденбург",
+      "updated": "2026-11-23",
+      "source": "https://docs.google.com/spreadsheets/d/1i-dp1bp8Hqr_IBw3opCjsp_LGb0fm8q5ny9GO3Esj1A/edit?gid=1210030193",
+      "columnHeader": "Ольденбург_населення",
+      "cities": [
+        {
+          "name": "Руда-Шльонська",
+          "value": 127601,
+          "sourceCell": "J4"
+        },
+        {
+          "name": "Городок",
+          "value": null,
+          "sourceCell": "J5"
+        },
+        {
+          "name": "Краків",
+          "value": null,
+          "sourceCell": "J6"
+        },
+        {
+          "name": "Гоєн-Нойендорф",
+          "value": 26819,
+          "sourceCell": "J7"
+        },
+        {
+          "name": "Переворськ",
+          "value": 14354,
+          "sourceCell": "J8"
+        },
+        {
+          "name": "Любен",
+          "value": 13992,
+          "sourceCell": "J9"
+        },
+        {
+          "name": "Хшанув",
+          "value": 33193,
+          "sourceCell": "J10"
+        },
+        {
+          "name": "Імелін",
+          "value": 9467,
+          "sourceCell": "J11"
+        },
+        {
+          "name": "Нойштадт-Глеве",
+          "value": 6686,
+          "sourceCell": "J12"
+        },
+        {
+          "name": "Царрентін",
+          "value": 5303,
+          "sourceCell": "J13"
+        },
+        {
+          "name": "Маломице",
+          "value": 3397,
+          "sourceCell": "J14"
+        },
+        {
+          "name": "Мисловіце",
+          "value": 70160,
+          "sourceCell": "J15"
+        },
+        {
+          "name": "Жешув",
+          "value": null,
+          "sourceCell": "J16"
+        },
+        {
+          "name": "Ферберлін",
+          "value": 8946,
+          "sourceCell": "J17"
+        },
+        {
+          "name": "Войнич",
+          "value": 3082,
+          "sourceCell": "J18"
+        },
+        {
+          "name": "Котбус",
+          "value": null,
+          "sourceCell": "J19"
+        },
+        {
+          "name": "Болеславець",
+          "value": 36642,
+          "sourceCell": "J20"
+        },
+        {
+          "name": "Вроцлав",
+          "value": null,
+          "sourceCell": "J21"
+        },
+        {
+          "name": "Гоголін",
+          "value": 6404,
+          "sourceCell": "J22"
+        },
+        {
+          "name": "Шьонефельд",
+          "value": 19351,
+          "sourceCell": "J23"
+        },
+        {
+          "name": "Ілова",
+          "value": 3476,
+          "sourceCell": "J24"
+        },
+        {
+          "name": "Свентохловіце",
+          "value": 44621,
+          "sourceCell": "J25"
+        },
+        {
+          "name": "Перемишль",
+          "value": 54352,
+          "sourceCell": "J26"
+        },
+        {
+          "name": "Здзешовіце",
+          "value": 9908,
+          "sourceCell": "J27"
+        },
+        {
+          "name": "Віттшток",
+          "value": 13642,
+          "sourceCell": "J28"
+        },
+        {
+          "name": "Львів",
+          "value": null,
+          "sourceCell": "J29"
+        },
+        {
+          "name": "Немодлін",
+          "value": 5618,
+          "sourceCell": "J30"
+        },
+        {
+          "name": "Мітенвальде",
+          "value": 9977,
+          "sourceCell": "J31"
+        },
+        {
+          "name": "Дельменгорст",
+          "value": 81274,
+          "sourceCell": "J32"
+        },
+        {
+          "name": "Лібйонж",
+          "value": 15615,
+          "sourceCell": "J33"
+        },
+        {
+          "name": "Кремен",
+          "value": 7535,
+          "sourceCell": "J34"
+        },
+        {
+          "name": "Мостиська",
+          "value": null,
+          "sourceCell": "J35"
+        },
+        {
+          "name": "Віттенбург",
+          "value": 6211,
+          "sourceCell": "J36"
+        },
+        {
+          "name": "Судова Вишня",
+          "value": null,
+          "sourceCell": "J37"
+        },
+        {
+          "name": "Гагенов",
+          "value": 11987,
+          "sourceCell": "J38"
+        },
+        {
+          "name": "Фетшау",
+          "value": 7533,
+          "sourceCell": "J39"
+        },
+        {
+          "name": "Ольденбург",
+          "value": null,
+          "sourceCell": "J40"
+        },
+        {
+          "name": "Глінде",
+          "value": 18856,
+          "sourceCell": "J41"
+        },
+        {
+          "name": "Хойнув",
+          "value": 12052,
+          "sourceCell": "J42"
+        },
+        {
+          "name": "Бремен",
+          "value": null,
+          "sourceCell": "J43"
+        },
+        {
+          "name": "Легниця",
+          "value": null,
+          "sourceCell": "J44"
+        },
+        {
+          "name": "Гродкув",
+          "value": 7671,
+          "sourceCell": "J45"
+        },
+        {
+          "name": "Сендзішув-Малопольський",
+          "value": 12472,
+          "sourceCell": "J46"
+        },
+        {
+          "name": "Катовіце",
+          "value": 277415,
+          "sourceCell": "J47"
+        },
+        {
+          "name": "Гамбурґ",
+          "value": null,
+          "sourceCell": "J48"
+        },
+        {
+          "name": "Левін Бжеський",
+          "value": 5485,
+          "sourceCell": "J49"
+        },
+        {
+          "name": "Берлін",
+          "value": null,
+          "sourceCell": "J50"
+        },
+        {
+          "name": "Бжесько",
+          "value": 15738,
+          "sourceCell": "J51"
+        },
+        {
+          "name": "Глівіце",
+          "value": 166942,
+          "sourceCell": "J52"
+        },
+        {
+          "name": "Фельтен",
+          "value": 12674,
+          "sourceCell": "J53"
+        },
+        {
+          "name": "Конти-Вроцлавські",
+          "value": 7057,
+          "sourceCell": "J54"
+        },
+        {
+          "name": "Стшельце-Опольські",
+          "value": 16529,
+          "sourceCell": "J55"
+        },
+        {
+          "name": "Форст",
+          "value": 16933,
+          "sourceCell": "J56"
+        },
+        {
+          "name": "Бухгольц-ін-дер-Нордгайде",
+          "value": 41636,
+          "sourceCell": "J57"
+        },
+        {
+          "name": "Крапковіце",
+          "value": 15031,
+          "sourceCell": "J58"
+        },
+        {
+          "name": "Любенау",
+          "value": 15729,
+          "sourceCell": "J59"
+        }
+      ]
+    },
+    {
+      "routeId": 5,
+      "routeName": "Дюссельдорф",
+      "updated": "2026-11-23",
+      "source": "https://docs.google.com/spreadsheets/d/1i-dp1bp8Hqr_IBw3opCjsp_LGb0fm8q5ny9GO3Esj1A/edit?gid=1210030193",
+      "columnHeader": "Дюссельдорф_населення",
+      "cities": [
+        {
+          "name": "Ожарув-Мазовецький",
+          "value": 16380,
+          "sourceCell": "L4"
+        },
+        {
+          "name": "Любачів",
+          "value": 11125,
+          "sourceCell": "L5"
+        },
+        {
+          "name": "Ерлінгаузен",
+          "value": 17302,
+          "sourceCell": "L6"
+        },
+        {
+          "name": "Курів",
+          "value": 2595,
+          "sourceCell": "L7"
+        },
+        {
+          "name": "Вільдау",
+          "value": 10952,
+          "sourceCell": "L8"
+        },
+        {
+          "name": "Фрамполь",
+          "value": 1296,
+          "sourceCell": "L9"
+        },
+        {
+          "name": "Тожим",
+          "value": 2356,
+          "sourceCell": "L10"
+        },
+        {
+          "name": "Рикі",
+          "value": 8799,
+          "sourceCell": "L11"
+        },
+        {
+          "name": "Пілава",
+          "value": 4418,
+          "sourceCell": "L12"
+        },
+        {
+          "name": "Потсдам",
+          "value": 185137,
+          "sourceCell": "L13"
+        },
+        {
+          "name": "Ганновер",
+          "value": null,
+          "sourceCell": "L14"
+        },
+        {
+          "name": "Зельце",
+          "value": 34383,
+          "sourceCell": "L15"
+        },
+        {
+          "name": "Бург",
+          "value": 22838,
+          "sourceCell": "L16"
+        },
+        {
+          "name": "Вжесьня",
+          "value": 31595,
+          "sourceCell": "L17"
+        },
+        {
+          "name": "Юзефув",
+          "value": 21035,
+          "sourceCell": "L18"
+        },
+        {
+          "name": "Ґорай",
+          "value": 868,
+          "sourceCell": "L19"
+        },
+        {
+          "name": "Гютерсло",
+          "value": 99854,
+          "sourceCell": "L20"
+        },
+        {
+          "name": "Флото",
+          "value": 18286,
+          "sourceCell": "L21"
+        },
+        {
+          "name": "Берлін",
+          "value": null,
+          "sourceCell": "L22"
+        },
+        {
+          "name": "Бихава",
+          "value": 4336,
+          "sourceCell": "L23"
+        },
+        {
+          "name": "Порта-Вестфаліка",
+          "value": 36502,
+          "sourceCell": "L24"
+        },
+        {
+          "name": "Бук",
+          "value": 5420,
+          "sourceCell": "L25"
+        },
+        {
+          "name": "Слупца",
+          "value": 12674,
+          "sourceCell": "L26"
+        },
+        {
+          "name": "Рейда-Відденбрюк",
+          "value": 47935,
+          "sourceCell": "L27"
+        },
+        {
+          "name": "Ферль",
+          "value": 25574,
+          "sourceCell": "L28"
+        },
+        {
+          "name": "Роденберг",
+          "value": 6274,
+          "sourceCell": "L29"
+        },
+        {
+          "name": "Озоркув",
+          "value": 18721,
+          "sourceCell": "L30"
+        },
+        {
+          "name": "Мілянувек",
+          "value": 16244,
+          "sourceCell": "L31"
+        },
+        {
+          "name": "Франкфурт-на-одере",
+          "value": null,
+          "sourceCell": "L32"
+        },
+        {
+          "name": "Познань",
+          "value": null,
+          "sourceCell": "L33"
+        },
+        {
+          "name": "Білефельд",
+          "value": null,
+          "sourceCell": "L34"
+        },
+        {
+          "name": "П'ястув",
+          "value": 22567,
+          "sourceCell": "L35"
+        },
+        {
+          "name": "Білгорай",
+          "value": 24312,
+          "sourceCell": "L36"
+        },
+        {
+          "name": "Брвінув",
+          "value": 14648,
+          "sourceCell": "L37"
+        },
+        {
+          "name": "Фалькензе",
+          "value": 46213,
+          "sourceCell": "L38"
+        },
+        {
+          "name": "Львів",
+          "value": null,
+          "sourceCell": "L39"
+        },
+        {
+          "name": "Віскітки",
+          "value": 1476,
+          "sourceCell": "L40"
+        },
+        {
+          "name": "Ельде",
+          "value": 29961,
+          "sourceCell": "L41"
+        },
+        {
+          "name": "Жепін",
+          "value": 6319,
+          "sourceCell": "L42"
+        },
+        {
+          "name": "Пайне",
+          "value": 51005,
+          "sourceCell": "L43"
+        },
+        {
+          "name": "Гарволін",
+          "value": 17244,
+          "sourceCell": "L44"
+        },
+        {
+          "name": "Шьонефельд",
+          "value": 19351,
+          "sourceCell": "L45"
+        },
+        {
+          "name": "Тарногород",
+          "value": 3041,
+          "sourceCell": "L46"
+        },
+        {
+          "name": "Рінтельн",
+          "value": 25382,
+          "sourceCell": "L47"
+        },
+        {
+          "name": "Цізар",
+          "value": 2388,
+          "sourceCell": "L48"
+        },
+        {
+          "name": "Цешанув",
+          "value": 1776,
+          "sourceCell": "L49"
+        },
+        {
+          "name": "Бюккебург",
+          "value": 19016,
+          "sourceCell": "L50"
+        },
+        {
+          "name": "Вердер (Гафель)",
+          "value": 27064,
+          "sourceCell": "L51"
+        },
+        {
+          "name": "Новий Томисль",
+          "value": 13282,
+          "sourceCell": "L52"
+        },
+        {
+          "name": "Лерте",
+          "value": 44140,
+          "sourceCell": "L53"
+        },
+        {
+          "name": "Вольмірштедт",
+          "value": 12390,
+          "sourceCell": "L54"
+        },
+        {
+          "name": "Конін",
+          "value": 65233,
+          "sourceCell": "L55"
+        },
+        {
+          "name": "Херфорд",
+          "value": 67074,
+          "sourceCell": "L56"
+        },
+        {
+          "name": "Брауншвейг",
+          "value": null,
+          "sourceCell": "L57"
+        },
+        {
+          "name": "Домбе",
+          "value": 1669,
+          "sourceCell": "L58"
+        },
+        {
+          "name": "Стрикув",
+          "value": 3337,
+          "sourceCell": "L59"
+        },
+        {
+          "name": "Туробин",
+          "value": 792,
+          "sourceCell": "L60"
+        },
+        {
+          "name": "Варшава",
+          "value": null,
+          "sourceCell": "L61"
+        },
+        {
+          "name": "Гарбсен",
+          "value": 60007,
+          "sourceCell": "L62"
+        },
+        {
+          "name": "Бад-Ненндорф",
+          "value": 11530,
+          "sourceCell": "L63"
+        },
+        {
+          "name": "Магдебург",
+          "value": null,
+          "sourceCell": "L64"
+        },
+        {
+          "name": "Болімув",
+          "value": 934,
+          "sourceCell": "L65"
+        },
+        {
+          "name": "Гамм",
+          "value": 179108,
+          "sourceCell": "L66"
+        },
+        {
+          "name": "Фюрстенвальде/Шпрее",
+          "value": 31981,
+          "sourceCell": "L67"
+        },
+        {
+          "name": "Люблін",
+          "value": 326685,
+          "sourceCell": "L68"
+        },
+        {
+          "name": "Бад-Ойнгаузен",
+          "value": 50515,
+          "sourceCell": "L69"
+        },
+        {
+          "name": "Бад-Айльзен",
+          "value": 2537,
+          "sourceCell": "L70"
+        },
+        {
+          "name": "Прушкув",
+          "value": 65936,
+          "sourceCell": "L71"
+        },
+        {
+          "name": "Кьоніґс-Вустерхаузен",
+          "value": 39590,
+          "sourceCell": "L72"
+        },
+        {
+          "name": "Бад-Зальцуфлен",
+          "value": 53807,
+          "sourceCell": "L73"
+        },
+        {
+          "name": "Парзенчев",
+          "value": 914,
+          "sourceCell": "L74"
+        },
+        {
+          "name": "Подкова-Лісна",
+          "value": 3708,
+          "sourceCell": "L75"
+        },
+        {
+          "name": "Любонь",
+          "value": 32727,
+          "sourceCell": "L76"
+        },
+        {
+          "name": "Гельмштедт",
+          "value": 25048,
+          "sourceCell": "L77"
+        },
+        {
+          "name": "Ґродзіск Мазовецький",
+          "value": 35516,
+          "sourceCell": "L78"
+        },
+        {
+          "name": "Бекум",
+          "value": 37110,
+          "sourceCell": "L79"
+        },
+        {
+          "name": "Тшч'єль",
+          "value": 2194,
+          "sourceCell": "L80"
+        },
+        {
+          "name": "Бенен",
+          "value": 17606,
+          "sourceCell": "L81"
+        },
+        {
+          "name": "Камен",
+          "value": 42139,
+          "sourceCell": "L82"
+        },
+        {
+          "name": "Бергкамен",
+          "value": 49198,
+          "sourceCell": "L83"
+        },
+        {
+          "name": "Люнен",
+          "value": 85844,
+          "sourceCell": "L84"
+        },
+        {
+          "name": "Дортмунд",
+          "value": null,
+          "sourceCell": "L85"
+        },
+        {
+          "name": "Бохум",
+          "value": null,
+          "sourceCell": "L86"
+        },
+        {
+          "name": "Герне",
+          "value": 156266,
+          "sourceCell": "L87"
+        },
+        {
+          "name": "Гельзенкірхен",
+          "value": 266199,
+          "sourceCell": "L88"
+        },
+        {
+          "name": "Ессен",
+          "value": null,
+          "sourceCell": "L89"
+        },
+        {
+          "name": "Боттроп",
+          "value": 118482,
+          "sourceCell": "L90"
+        },
+        {
+          "name": "Мюльхайм ан дер Рур",
+          "value": 171674,
+          "sourceCell": "L91"
+        },
+        {
+          "name": "Ратінген",
+          "value": 88914,
+          "sourceCell": "L92"
+        },
+        {
+          "name": "Дюссельдорф",
+          "value": null,
+          "sourceCell": "L93"
+        },
+        {
+          "name": "Нойс",
+          "value": 153767,
+          "sourceCell": "L94"
+        },
+        {
+          "name": "Еркрат",
+          "value": 43555,
+          "sourceCell": "L95"
+        },
+        {
+          "name": "Гаан",
+          "value": 29973,
+          "sourceCell": "L96"
+        },
+        {
+          "name": "Гільден",
+          "value": 54859,
+          "sourceCell": "L97"
+        },
+        {
+          "name": "Золінген",
+          "value": 164621,
+          "sourceCell": "L98"
+        },
+        {
+          "name": "Лайхлінген",
+          "value": 28205,
+          "sourceCell": "L99"
+        },
+        {
+          "name": "Ланґенфельд",
+          "value": 59821,
+          "sourceCell": "L100"
+        },
+        {
+          "name": "Леверкузен",
+          "value": 168299,
+          "sourceCell": "L101"
+        },
+        {
+          "name": "Бергіш-Гладбах",
+          "value": 111174,
+          "sourceCell": "L102"
+        },
+        {
+          "name": "Кельн",
+          "value": null,
+          "sourceCell": "L103"
+        },
+        {
+          "name": "Рьосрат",
+          "value": 28688,
+          "sourceCell": "L104"
+        },
+        {
+          "name": "Нідеркассель",
+          "value": 38357,
+          "sourceCell": "L105"
+        },
+        {
+          "name": "Тройсдорф",
+          "value": 75742,
+          "sourceCell": "L106"
+        },
+        {
+          "name": "Зіґбург",
+          "value": 42204,
+          "sourceCell": "L107"
+        },
+        {
+          "name": "Санкт-Авґустін",
+          "value": 56033,
+          "sourceCell": "L108"
+        },
+        {
+          "name": "Бонн",
+          "value": null,
+          "sourceCell": "L109"
+        }
+      ]
+    },
+    {
+      "routeId": 6,
+      "routeName": "Франкфурт",
+      "updated": "2026-11-23",
+      "source": "https://docs.google.com/spreadsheets/d/1i-dp1bp8Hqr_IBw3opCjsp_LGb0fm8q5ny9GO3Esj1A/edit?gid=1210030193",
+      "columnHeader": "Франкфурт_населення",
+      "cities": [
+        {
+          "name": "Альверня",
+          "value": 3129,
+          "sourceCell": "N4"
+        },
+        {
+          "name": "Перемишль",
+          "value": 54352,
+          "sourceCell": "N5"
+        },
+        {
+          "name": "Гостівіце",
+          "value": 9266,
+          "sourceCell": "N6"
+        },
+        {
+          "name": "Бжеско",
+          "value": 15738,
+          "sourceCell": "N7"
+        },
+        {
+          "name": "Студенка",
+          "value": 9166,
+          "sourceCell": "N8"
+        },
+        {
+          "name": "Жешув",
+          "value": 199436,
+          "sourceCell": "N9"
+        },
+        {
+          "name": "Ястшембе-Здруй",
+          "value": 80527,
+          "sourceCell": "N10"
+        },
+        {
+          "name": "Бохня",
+          "value": 28187,
+          "sourceCell": "N11"
+        },
+        {
+          "name": "Величка",
+          "value": 28485,
+          "sourceCell": "N12"
+        },
+        {
+          "name": "Ліпнік-над-Бечвоу",
+          "value": 8000,
+          "sourceCell": "N13"
+        },
+        {
+          "name": "Модржіце",
+          "value": 5673,
+          "sourceCell": "N14"
+        },
+        {
+          "name": "Брно",
+          "value": 402739,
+          "sourceCell": "N15"
+        },
+        {
+          "name": "Кромержиж",
+          "value": 27917,
+          "sourceCell": "N16"
+        },
+        {
+          "name": "Глівіце",
+          "value": 166942,
+          "sourceCell": "N17"
+        },
+        {
+          "name": "Краків",
+          "value": null,
+          "sourceCell": "N18"
+        },
+        {
+          "name": "Глогув-Малопольський",
+          "value": 11112,
+          "sourceCell": "N19"
+        },
+        {
+          "name": "Бероун",
+          "value": 21744,
+          "sourceCell": "N20"
+        },
+        {
+          "name": "Ржічани",
+          "value": 17314,
+          "sourceCell": "N21"
+        },
+        {
+          "name": "Одри",
+          "value": 7336,
+          "sourceCell": "N22"
+        },
+        {
+          "name": "Дембиця",
+          "value": 42223,
+          "sourceCell": "N23"
+        },
+        {
+          "name": "Трговий Штепанов",
+          "value": 1489,
+          "sourceCell": "N24"
+        },
+        {
+          "name": "Червйонка-Лещини",
+          "value": 26031,
+          "sourceCell": "N25"
+        },
+        {
+          "name": "Забже",
+          "value": 150780,
+          "sourceCell": "N26"
+        },
+        {
+          "name": "Кралув-Двур",
+          "value": 10677,
+          "sourceCell": "N27"
+        },
+        {
+          "name": "Рудна",
+          "value": 5560,
+          "sourceCell": "N28"
+        },
+        {
+          "name": "Велке-Мезіржічі",
+          "value": 11709,
+          "sourceCell": "N29"
+        },
+        {
+          "name": "Катовіце",
+          "value": null,
+          "sourceCell": "N30"
+        },
+        {
+          "name": "Імелін",
+          "value": 9467,
+          "sourceCell": "N31"
+        },
+        {
+          "name": "Острава",
+          "value": 283187,
+          "sourceCell": "N32"
+        },
+        {
+          "name": "Кнурув",
+          "value": 34919,
+          "sourceCell": "N33"
+        },
+        {
+          "name": "Хинє",
+          "value": 5168,
+          "sourceCell": "N34"
+        },
+        {
+          "name": "Кшешовіце",
+          "value": 9722,
+          "sourceCell": "N35"
+        },
+        {
+          "name": "Ланьцут",
+          "value": 17809,
+          "sourceCell": "N36"
+        },
+        {
+          "name": "Лібйонж",
+          "value": 15615,
+          "sourceCell": "N37"
+        },
+        {
+          "name": "Граніце",
+          "value": 17910,
+          "sourceCell": "N38"
+        },
+        {
+          "name": "Львів",
+          "value": null,
+          "sourceCell": "N39"
+        },
+        {
+          "name": "Мисловіце",
+          "value": 70160,
+          "sourceCell": "N40"
+        },
+        {
+          "name": "Здіце",
+          "value": 4125,
+          "sourceCell": "N41"
+        },
+        {
+          "name": "Богумін",
+          "value": 20234,
+          "sourceCell": "N42"
+        },
+        {
+          "name": "Славков-у-Брна",
+          "value": 7294,
+          "sourceCell": "N43"
+        },
+        {
+          "name": "Неполоміце",
+          "value": 17572,
+          "sourceCell": "N44"
+        },
+        {
+          "name": "Фульнек",
+          "value": 5436,
+          "sourceCell": "N45"
+        },
+        {
+          "name": "Переворськ",
+          "value": 14354,
+          "sourceCell": "N46"
+        },
+        {
+          "name": "Гумполець",
+          "value": 11522,
+          "sourceCell": "N47"
+        },
+        {
+          "name": "Гулін",
+          "value": 6414,
+          "sourceCell": "N48"
+        },
+        {
+          "name": "Радимно",
+          "value": 4814,
+          "sourceCell": "N49"
+        },
+        {
+          "name": "Зруч-над-Сазавоу",
+          "value": 4777,
+          "sourceCell": "N50"
+        },
+        {
+          "name": "Пршеров",
+          "value": 40906,
+          "sourceCell": "N51"
+        },
+        {
+          "name": "Жори",
+          "value": 61857,
+          "sourceCell": "N52"
+        },
+        {
+          "name": "Шлапаніце",
+          "value": 7940,
+          "sourceCell": "N53"
+        },
+        {
+          "name": "Хропиня",
+          "value": 4642,
+          "sourceCell": "N54"
+        },
+        {
+          "name": "Руда-Шльонська",
+          "value": 127601,
+          "sourceCell": "N55"
+        },
+        {
+          "name": "Прага",
+          "value": null,
+          "sourceCell": "N56"
+        },
+        {
+          "name": "Роусінов",
+          "value": 5948,
+          "sourceCell": "N57"
+        },
+        {
+          "name": "Свентохловіце",
+          "value": 44621,
+          "sourceCell": "N58"
+        },
+        {
+          "name": "Семяновіце-Шльонські",
+          "value": 62311,
+          "sourceCell": "N59"
+        },
+        {
+          "name": "Сендзішув-Малопольський",
+          "value": 12472,
+          "sourceCell": "N60"
+        },
+        {
+          "name": "Скавіна",
+          "value": 23766,
+          "sourceCell": "N61"
+        },
+        {
+          "name": "Росіце",
+          "value": 6825,
+          "sourceCell": "N62"
+        },
+        {
+          "name": "Велка-Бітеш",
+          "value": 5535,
+          "sourceCell": "N63"
+        },
+        {
+          "name": "Коєтін",
+          "value": 5748,
+          "sourceCell": "N64"
+        },
+        {
+          "name": "Сосновець",
+          "value": 182971,
+          "sourceCell": "N65"
+        },
+        {
+          "name": "Збірог",
+          "value": 2500,
+          "sourceCell": "N66"
+        },
+        {
+          "name": "Клімковіце",
+          "value": 4396,
+          "sourceCell": "N67"
+        },
+        {
+          "name": "Тарнув",
+          "value": 101177,
+          "sourceCell": "N68"
+        },
+        {
+          "name": "Пишели",
+          "value": 2361,
+          "sourceCell": "N69"
+        },
+        {
+          "name": "Їглава",
+          "value": 54624,
+          "sourceCell": "N70"
+        },
+        {
+          "name": "Тшебіня",
+          "value": 18121,
+          "sourceCell": "N71"
+        },
+        {
+          "name": "Біловець",
+          "value": 7349,
+          "sourceCell": "N72"
+        },
+        {
+          "name": "Єсеніце",
+          "value": 10625,
+          "sourceCell": "N73"
+        },
+        {
+          "name": "Хожув",
+          "value": 98418,
+          "sourceCell": "N74"
+        },
+        {
+          "name": "Хшанув",
+          "value": 33193,
+          "sourceCell": "N75"
+        },
+        {
+          "name": "Ожеше",
+          "value": 22242,
+          "sourceCell": "N76"
+        },
+        {
+          "name": "Вишков",
+          "value": 20664,
+          "sourceCell": "N77"
+        },
+        {
+          "name": "Явожно",
+          "value": 85253,
+          "sourceCell": "N78"
+        },
+        {
+          "name": "Горжовіце",
+          "value": 8245,
+          "sourceCell": "N79"
+        },
+        {
+          "name": "Рибник",
+          "value": 128788,
+          "sourceCell": "N80"
+        },
+        {
+          "name": "Мито",
+          "value": 1640,
+          "sourceCell": "N81"
+        },
+        {
+          "name": "Рокицани",
+          "value": 14381,
+          "sourceCell": "N82"
+        },
+        {
+          "name": "Старий Плзенець",
+          "value": 5290,
+          "sourceCell": "N83"
+        },
+        {
+          "name": "Плзень",
+          "value": 187928,
+          "sourceCell": "N84"
+        },
+        {
+          "name": "Добржани",
+          "value": 6504,
+          "sourceCell": "N85"
+        },
+        {
+          "name": "Нирани",
+          "value": 6991,
+          "sourceCell": "N86"
+        },
+        {
+          "name": "Кладруби",
+          "value": 1682,
+          "sourceCell": "N87"
+        },
+        {
+          "name": "Бор",
+          "value": 4889,
+          "sourceCell": "N88"
+        },
+        {
+          "name": "Пршімда",
+          "value": 1621,
+          "sourceCell": "N89"
+        },
+        {
+          "name": "Плайштайн",
+          "value": 2321,
+          "sourceCell": "N90"
+        },
+        {
+          "name": "Фоєнштраус",
+          "value": 7559,
+          "sourceCell": "N91"
+        },
+        {
+          "name": "Пфраймд",
+          "value": 4965,
+          "sourceCell": "N92"
+        },
+        {
+          "name": "Набург",
+          "value": 6256,
+          "sourceCell": "N93"
+        },
+        {
+          "name": "Альтдорф-бай-Нюрнберг",
+          "value": 15527,
+          "sourceCell": "N94"
+        },
+        {
+          "name": "Вендельштайн",
+          "value": 16410,
+          "sourceCell": "N95"
+        },
+        {
+          "name": "Нюрнберг",
+          "value": null,
+          "sourceCell": "N96"
+        },
+        {
+          "name": "Фюрт",
+          "value": 131344,
+          "sourceCell": "N97"
+        },
+        {
+          "name": "Фойхт",
+          "value": 13604,
+          "sourceCell": "N98"
+        },
+        {
+          "name": "Шварценбрук",
+          "value": 8212,
+          "sourceCell": "N99"
+        },
+        {
+          "name": "Аллерсберг",
+          "value": 8498,
+          "sourceCell": "N100"
+        },
+        {
+          "name": "Гільпольтштайн",
+          "value": 13707,
+          "sourceCell": "N101"
+        },
+        {
+          "name": "Тальмессінг",
+          "value": 5233,
+          "sourceCell": "N102"
+        },
+        {
+          "name": "Грединг",
+          "value": 7070,
+          "sourceCell": "N103"
+        },
+        {
+          "name": "Кьошінг",
+          "value": 9737,
+          "sourceCell": "N104"
+        },
+        {
+          "name": "Інгольштадт",
+          "value": null,
+          "sourceCell": "N105"
+        },
+        {
+          "name": "Манхінг",
+          "value": 12958,
+          "sourceCell": "N106"
+        },
+        {
+          "name": "Райхертсгофен",
+          "value": 8134,
+          "sourceCell": "N107"
+        },
+        {
+          "name": "Рорбах-ан-дер-Ільм",
+          "value": 6136,
+          "sourceCell": "N108"
+        },
+        {
+          "name": "Вольнцах",
+          "value": 11520,
+          "sourceCell": "N109"
+        },
+        {
+          "name": "Гархінг-бай-Мюнхен",
+          "value": 17729,
+          "sourceCell": "N110"
+        },
+        {
+          "name": "Ісманінг",
+          "value": 18038,
+          "sourceCell": "N111"
+        },
+        {
+          "name": "Мюнхен",
+          "value": null,
+          "sourceCell": "N112"
+        },
+        {
+          "name": "Унтерфьорінг",
+          "value": 11729,
+          "sourceCell": "N113"
+        },
+        {
+          "name": "Обершляйсгайм",
+          "value": 11926,
+          "sourceCell": "N114"
+        },
+        {
+          "name": "Ольхінг",
+          "value": 27418,
+          "sourceCell": "N115"
+        },
+        {
+          "name": "Герстгофен",
+          "value": 23409,
+          "sourceCell": "N116"
+        },
+        {
+          "name": "Аугсбург",
+          "value": null,
+          "sourceCell": "N117"
+        },
+        {
+          "name": "Штадтберген",
+          "value": 15595,
+          "sourceCell": "N118"
+        },
+        {
+          "name": "Ноєзес",
+          "value": 23026,
+          "sourceCell": "N119"
+        },
+        {
+          "name": "Цузмарсгаузен",
+          "value": 6661,
+          "sourceCell": "N120"
+        },
+        {
+          "name": "Бургау",
+          "value": 10677,
+          "sourceCell": "N121"
+        },
+        {
+          "name": "Гюнцбург",
+          "value": 21291,
+          "sourceCell": "N122"
+        },
+        {
+          "name": "Лайпгайм",
+          "value": 7385,
+          "sourceCell": "N123"
+        },
+        {
+          "name": "Лангенау",
+          "value": 15359,
+          "sourceCell": "N124"
+        },
+        {
+          "name": "Ульм",
+          "value": null,
+          "sourceCell": "N125"
+        },
+        {
+          "name": "Новий Ульм",
+          "value": 62843,
+          "sourceCell": "N126"
+        },
+        {
+          "name": "Блауштайн",
+          "value": 16630,
+          "sourceCell": "N127"
+        },
+        {
+          "name": "Лайхінген",
+          "value": 12371,
+          "sourceCell": "N128"
+        },
+        {
+          "name": "Візенштайг",
+          "value": 2030,
+          "sourceCell": "N129"
+        },
+        {
+          "name": "Вайльгайм-ан-дер-Тек",
+          "value": 10007,
+          "sourceCell": "N130"
+        },
+        {
+          "name": "Овен",
+          "value": 3421,
+          "sourceCell": "N131"
+        },
+        {
+          "name": "Кірхгайм-унтер-Тек",
+          "value": 42382,
+          "sourceCell": "N132"
+        },
+        {
+          "name": "Вернау",
+          "value": 12210,
+          "sourceCell": "N133"
+        },
+        {
+          "name": "Нюртінген",
+          "value": 40898,
+          "sourceCell": "N134"
+        },
+        {
+          "name": "Вендлінген-ам-Неккар",
+          "value": 16002,
+          "sourceCell": "N135"
+        },
+        {
+          "name": "Штутгарт",
+          "value": null,
+          "sourceCell": "N136"
+        },
+        {
+          "name": "Зіндельфінген",
+          "value": 61428,
+          "sourceCell": "N137"
+        },
+        {
+          "name": "Леонберг",
+          "value": 49514,
+          "sourceCell": "N138"
+        },
+        {
+          "name": "Герлінген",
+          "value": 18307,
+          "sourceCell": "N139"
+        },
+        {
+          "name": "Діцінген",
+          "value": 22551,
+          "sourceCell": "N140"
+        },
+        {
+          "name": "Швіберґінген",
+          "value": 11258,
+          "sourceCell": "N141"
+        },
+        {
+          "name": "Людвігсбург",
+          "value": null,
+          "sourceCell": "N142"
+        },
+        {
+          "name": "Корнвестгайм",
+          "value": 34149,
+          "sourceCell": "N143"
+        },
+        {
+          "name": "Асперг",
+          "value": 13695,
+          "sourceCell": "N144"
+        },
+        {
+          "name": "Там",
+          "value": 12245,
+          "sourceCell": "N145"
+        },
+        {
+          "name": "Бітігайм-Біссінген",
+          "value": 43354,
+          "sourceCell": "N146"
+        },
+        {
+          "name": "Фрайберг-ам-Неккар",
+          "value": 15482,
+          "sourceCell": "N147"
+        },
+        {
+          "name": "Марбах-ам-Неккар",
+          "value": 15348,
+          "sourceCell": "N148"
+        },
+        {
+          "name": "Штайнгайм-ан-дер-Мурр",
+          "value": 11962,
+          "sourceCell": "N149"
+        },
+        {
+          "name": "Гросботвар",
+          "value": 7951,
+          "sourceCell": "N150"
+        },
+        {
+          "name": "Бейльштайн",
+          "value": 6326,
+          "sourceCell": "N151"
+        },
+        {
+          "name": "Вайнсберг",
+          "value": 13406,
+          "sourceCell": "N152"
+        },
+        {
+          "name": "Гайльбронн",
+          "value": null,
+          "sourceCell": "N153"
+        },
+        {
+          "name": "Неккарзульм",
+          "value": 26470,
+          "sourceCell": "N154"
+        },
+        {
+          "name": "Бад-Фрідріхсгаль",
+          "value": 19910,
+          "sourceCell": "N155"
+        },
+        {
+          "name": "Бад-Вімпфен",
+          "value": 7725,
+          "sourceCell": "N156"
+        },
+        {
+          "name": "Лайнгартен",
+          "value": 11595,
+          "sourceCell": "N157"
+        },
+        {
+          "name": "Бад-Раппенау",
+          "value": 22728,
+          "sourceCell": "N158"
+        },
+        {
+          "name": "Зінсгайм",
+          "value": 37105,
+          "sourceCell": "N159"
+        },
+        {
+          "name": "Візлох",
+          "value": 27911,
+          "sourceCell": "N160"
+        },
+        {
+          "name": "Рауенберг",
+          "value": 8701,
+          "sourceCell": "N161"
+        },
+        {
+          "name": "Зандгаузен",
+          "value": 15331,
+          "sourceCell": "N162"
+        },
+        {
+          "name": "Лаймен",
+          "value": 26815,
+          "sourceCell": "N163"
+        },
+        {
+          "name": "Шветцінген",
+          "value": 21864,
+          "sourceCell": "N164"
+        },
+        {
+          "name": "Еппельгайм",
+          "value": 15706,
+          "sourceCell": "N165"
+        },
+        {
+          "name": "Гайдельберг",
+          "value": null,
+          "sourceCell": "N166"
+        },
+        {
+          "name": "Доссенгайм",
+          "value": 12702,
+          "sourceCell": "N167"
+        },
+        {
+          "name": "Шрісгайм",
+          "value": 15114,
+          "sourceCell": "N168"
+        },
+        {
+          "name": "Ладенбург",
+          "value": 12820,
+          "sourceCell": "N169"
+        },
+        {
+          "name": "Вайнгайм",
+          "value": 45919,
+          "sourceCell": "N170"
+        },
+        {
+          "name": "Фірнгайм",
+          "value": 34285,
+          "sourceCell": "N171"
+        },
+        {
+          "name": "Гемсбах",
+          "value": 11822,
+          "sourceCell": "N172"
+        },
+        {
+          "name": "Геппенгайм",
+          "value": 28031,
+          "sourceCell": "N173"
+        },
+        {
+          "name": "Лорш",
+          "value": 14235,
+          "sourceCell": "N174"
+        },
+        {
+          "name": "Бенсгайм",
+          "value": 40848,
+          "sourceCell": "N175"
+        },
+        {
+          "name": "Цвінгенберг",
+          "value": 7183,
+          "sourceCell": "N176"
+        },
+        {
+          "name": "Зеєгайм",
+          "value": 16376,
+          "sourceCell": "N177"
+        },
+        {
+          "name": "Пфунгштадт",
+          "value": 25475,
+          "sourceCell": "N178"
+        },
+        {
+          "name": "Грісгайм",
+          "value": 29385,
+          "sourceCell": "N179"
+        },
+        {
+          "name": "Дармштадт",
+          "value": null,
+          "sourceCell": "N180"
+        },
+        {
+          "name": "Егельсбах",
+          "value": 11002,
+          "sourceCell": "N181"
+        },
+        {
+          "name": "Мьорфельден",
+          "value": 31441,
+          "sourceCell": "N182"
+        },
+        {
+          "name": "Ланґен (Гессен)",
+          "value": 39009,
+          "sourceCell": "N183"
+        },
+        {
+          "name": "Вальдорф",
+          "value": 16219,
+          "sourceCell": "N184"
+        },
+        {
+          "name": "Кельстербах",
+          "value": 16762,
+          "sourceCell": "N185"
+        },
+        {
+          "name": "Нойс-Ізенбург",
+          "value": 38236,
+          "sourceCell": "N186"
+        },
+        {
+          "name": "Офенбах-на-Майні",
+          "value": 133195,
+          "sourceCell": "N187"
+        },
+        {
+          "name": "Франкфурт",
+          "value": null,
+          "sourceCell": "N188"
+        }
+      ]
+    },
+    {
+      "routeId": 7,
+      "routeName": "Зальцбург",
+      "updated": "2026-11-23",
+      "source": "https://docs.google.com/spreadsheets/d/1i-dp1bp8Hqr_IBw3opCjsp_LGb0fm8q5ny9GO3Esj1A/edit?gid=1210030193",
+      "columnHeader": "Зальцбург_населення",
+      "cities": [
+        {
+          "name": "Енч",
+          "value": 5962,
+          "sourceCell": "P4"
+        },
+        {
+          "name": "Городок",
+          "value": null,
+          "sourceCell": "P5"
+        },
+        {
+          "name": "Риманів",
+          "value": 3456,
+          "sourceCell": "P6"
+        },
+        {
+          "name": "Добромиль",
+          "value": null,
+          "sourceCell": "P7"
+        },
+        {
+          "name": "Дукля",
+          "value": 1904,
+          "sourceCell": "P8"
+        },
+        {
+          "name": "Стропков",
+          "value": 9660,
+          "sourceCell": "P9"
+        },
+        {
+          "name": "Райка",
+          "value": 5357,
+          "sourceCell": "P10"
+        },
+        {
+          "name": "Ґіралтовце",
+          "value": 3920,
+          "sourceCell": "P11"
+        },
+        {
+          "name": "Устрики Долішні",
+          "value": 8150,
+          "sourceCell": "P12"
+        },
+        {
+          "name": "Загір'я",
+          "value": 4809,
+          "sourceCell": "P13"
+        },
+        {
+          "name": "Парндорф",
+          "value": 5326,
+          "sourceCell": "P14"
+        },
+        {
+          "name": "Мошонмадяровар",
+          "value": 33743,
+          "sourceCell": "P15"
+        },
+        {
+          "name": "Бічке",
+          "value": 11212,
+          "sourceCell": "P16"
+        },
+        {
+          "name": "Фюзешабонь",
+          "value": 7048,
+          "sourceCell": "P17"
+        },
+        {
+          "name": "Братислава",
+          "value": null,
+          "sourceCell": "P18"
+        },
+        {
+          "name": "Кошице",
+          "value": null,
+          "sourceCell": "P19"
+        },
+        {
+          "name": "Хирів",
+          "value": null,
+          "sourceCell": "P20"
+        },
+        {
+          "name": "Мезекевешд",
+          "value": 15413,
+          "sourceCell": "P21"
+        },
+        {
+          "name": "Львів",
+          "value": null,
+          "sourceCell": "P22"
+        },
+        {
+          "name": "Гьодьолле",
+          "value": 32410,
+          "sourceCell": "P23"
+        },
+        {
+          "name": "Свидник",
+          "value": 9500,
+          "sourceCell": "P24"
+        },
+        {
+          "name": "Самбір",
+          "value": null,
+          "sourceCell": "P25"
+        },
+        {
+          "name": "Рудки",
+          "value": null,
+          "sourceCell": "P26"
+        },
+        {
+          "name": "Брук-ан-дер-Лайті",
+          "value": 7887,
+          "sourceCell": "P27"
+        },
+        {
+          "name": "Дьйор",
+          "value": 129373,
+          "sourceCell": "P28"
+        },
+        {
+          "name": "Бабольна",
+          "value": 3411,
+          "sourceCell": "P29"
+        },
+        {
+          "name": "Бйаторбадь",
+          "value": 15444,
+          "sourceCell": "P30"
+        },
+        {
+          "name": "Лісько",
+          "value": 4978,
+          "sourceCell": "P31"
+        },
+        {
+          "name": "Пряшів",
+          "value": null,
+          "sourceCell": "P32"
+        },
+        {
+          "name": "Будапешт",
+          "value": null,
+          "sourceCell": "P33"
+        },
+        {
+          "name": "Сянік",
+          "value": 33488,
+          "sourceCell": "P34"
+        },
+        {
+          "name": "Сіксо",
+          "value": 5340,
+          "sourceCell": "P35"
+        },
+        {
+          "name": "Татабанья",
+          "value": 64785,
+          "sourceCell": "P36"
+        },
+        {
+          "name": "Фельшожольца",
+          "value": 6345,
+          "sourceCell": "P37"
+        },
+        {
+          "name": "Кіттзеє",
+          "value": 3630,
+          "sourceCell": "P38"
+        },
+        {
+          "name": "Хатван",
+          "value": 19505,
+          "sourceCell": "P39"
+        },
+        {
+          "name": "Відень",
+          "value": null,
+          "sourceCell": "P40"
+        }
+      ]
+    },
+    {
+      "routeId": 8,
+      "routeName": "Малага",
+      "updated": "2026-11-23",
+      "source": "https://docs.google.com/spreadsheets/d/1i-dp1bp8Hqr_IBw3opCjsp_LGb0fm8q5ny9GO3Esj1A/edit?gid=1210030193",
+      "columnHeader": "Малага_населення",
+      "cities": [
+        {
+          "name": "Руда-Шльонська",
+          "value": 127601,
+          "sourceCell": "R4"
+        },
+        {
+          "name": "Городок",
+          "value": null,
+          "sourceCell": "R5"
+        },
+        {
+          "name": "Раштат",
+          "value": 50753,
+          "sourceCell": "R6"
+        },
+        {
+          "name": "Краків",
+          "value": null,
+          "sourceCell": "R7"
+        },
+        {
+          "name": "Франкенберг",
+          "value": 13635,
+          "sourceCell": "R8"
+        },
+        {
+          "name": "Переворськ",
+          "value": 14354,
+          "sourceCell": "R9"
+        },
+        {
+          "name": "Радебойль",
+          "value": 33081,
+          "sourceCell": "R10"
+        },
+        {
+          "name": "Хшанув",
+          "value": 33193,
+          "sourceCell": "R11"
+        },
+        {
+          "name": "Імелін",
+          "value": 9467,
+          "sourceCell": "R12"
+        },
+        {
+          "name": "Ленгенфельд",
+          "value": 6786,
+          "sourceCell": "R13"
+        },
+        {
+          "name": "Вендельштайн",
+          "value": 16410,
+          "sourceCell": "R14"
+        },
+        {
+          "name": "Швабах",
+          "value": 40702,
+          "sourceCell": "R15"
+        },
+        {
+          "name": "Мюнхберг",
+          "value": 9884,
+          "sourceCell": "R16"
+        },
+        {
+          "name": "Новогродзець",
+          "value": 4027,
+          "sourceCell": "R17"
+        },
+        {
+          "name": "Мисловіце",
+          "value": 70160,
+          "sourceCell": "R18"
+        },
+        {
+          "name": "Жешув",
+          "value": 199436,
+          "sourceCell": "R19"
+        },
+        {
+          "name": "Ахерн",
+          "value": 26873,
+          "sourceCell": "R20"
+        },
+        {
+          "name": "Карлсруе",
+          "value": 309247,
+          "sourceCell": "R21"
+        },
+        {
+          "name": "Гартенштайн",
+          "value": 4403,
+          "sourceCell": "R22"
+        },
+        {
+          "name": "Войнич",
+          "value": 3082,
+          "sourceCell": "R23"
+        },
+        {
+          "name": "Рауенберг",
+          "value": 8701,
+          "sourceCell": "R24"
+        },
+        {
+          "name": "Герліц",
+          "value": 55065,
+          "sourceCell": "R25"
+        },
+        {
+          "name": "Болеславець",
+          "value": 36642,
+          "sourceCell": "R26"
+        },
+        {
+          "name": "Ренхен",
+          "value": 7568,
+          "sourceCell": "R27"
+        },
+        {
+          "name": "Бюль",
+          "value": 28433,
+          "sourceCell": "R28"
+        },
+        {
+          "name": "Вальденбург",
+          "value": 2987,
+          "sourceCell": "R29"
+        },
+        {
+          "name": "Вроцлав",
+          "value": null,
+          "sourceCell": "R30"
+        },
+        {
+          "name": "Гоголін",
+          "value": 6404,
+          "sourceCell": "R31"
+        },
+        {
+          "name": "Носсен",
+          "value": 10370,
+          "sourceCell": "R32"
+        },
+        {
+          "name": "Венглінець",
+          "value": 2604,
+          "sourceCell": "R33"
+        },
+        {
+          "name": "Баден-Баден",
+          "value": 56952,
+          "sourceCell": "R34"
+        },
+        {
+          "name": "Свентохловіце",
+          "value": 44621,
+          "sourceCell": "R35"
+        },
+        {
+          "name": "Перемишль",
+          "value": 54352,
+          "sourceCell": "R36"
+        },
+        {
+          "name": "Здзешовіце",
+          "value": 9908,
+          "sourceCell": "R37"
+        },
+        {
+          "name": "Цвікау",
+          "value": 86405,
+          "sourceCell": "R38"
+        },
+        {
+          "name": "Львів",
+          "value": null,
+          "sourceCell": "R39"
+        },
+        {
+          "name": "Немодлін",
+          "value": 5618,
+          "sourceCell": "R40"
+        },
+        {
+          "name": "Оффенбург",
+          "value": 63437,
+          "sourceCell": "R41"
+        },
+        {
+          "name": "Вільсдруфф",
+          "value": 14525,
+          "sourceCell": "R42"
+        },
+        {
+          "name": "Нюрнберг",
+          "value": 531159,
+          "sourceCell": "R43"
+        },
+        {
+          "name": "Лібйонж",
+          "value": 15615,
+          "sourceCell": "R44"
+        },
+        {
+          "name": "Ельсніц-Ерцгебірге",
+          "value": 10782,
+          "sourceCell": "R45"
+        },
+        {
+          "name": "Мостиська",
+          "value": null,
+          "sourceCell": "R46"
+        },
+        {
+          "name": "Бад-Раппенау",
+          "value": 22728,
+          "sourceCell": "R47"
+        },
+        {
+          "name": "Гоф",
+          "value": 46624,
+          "sourceCell": "R48"
+        },
+        {
+          "name": "Судова Вишня",
+          "value": null,
+          "sourceCell": "R49"
+        },
+        {
+          "name": "Зінсгайм",
+          "value": 37105,
+          "sourceCell": "R50"
+        },
+        {
+          "name": "Трейен",
+          "value": 7512,
+          "sourceCell": "R51"
+        },
+        {
+          "name": "Бауцен",
+          "value": 37306,
+          "sourceCell": "R52"
+        },
+        {
+          "name": "Фойхт",
+          "value": 13604,
+          "sourceCell": "R53"
+        },
+        {
+          "name": "Гефрес",
+          "value": 4173,
+          "sourceCell": "R54"
+        },
+        {
+          "name": "Хойнув",
+          "value": 12052,
+          "sourceCell": "R55"
+        },
+        {
+          "name": "Мальш",
+          "value": 14728,
+          "sourceCell": "R56"
+        },
+        {
+          "name": "Лауф-ан-дер-Пегніц",
+          "value": 25754,
+          "sourceCell": "R57"
+        },
+        {
+          "name": "Легниця",
+          "value": 89919,
+          "sourceCell": "R58"
+        },
+        {
+          "name": "Гродкув",
+          "value": 7671,
+          "sourceCell": "R59"
+        },
+        {
+          "name": "Сендзішув-Малопольський",
+          "value": 12472,
+          "sourceCell": "R60"
+        },
+        {
+          "name": "Катовіце",
+          "value": null,
+          "sourceCell": "R61"
+        },
+        {
+          "name": "Герріден",
+          "value": 8241,
+          "sourceCell": "R62"
+        },
+        {
+          "name": "Кірхберг-ан-дер-Ягст",
+          "value": 4149,
+          "sourceCell": "R63"
+        },
+        {
+          "name": "Байройт",
+          "value": 72919,
+          "sourceCell": "R64"
+        },
+        {
+          "name": "Левін Бжеський",
+          "value": 5485,
+          "sourceCell": "R65"
+        },
+        {
+          "name": "Кенцинген",
+          "value": 10829,
+          "sourceCell": "R66"
+        },
+        {
+          "name": "Гайніхен",
+          "value": 8154,
+          "sourceCell": "R67"
+        },
+        {
+          "name": "Бжесько",
+          "value": 15738,
+          "sourceCell": "R68"
+        },
+        {
+          "name": "Візлох",
+          "value": 27911,
+          "sourceCell": "R69"
+        },
+        {
+          "name": "Ерінген",
+          "value": 25871,
+          "sourceCell": "R70"
+        },
+        {
+          "name": "Глівіце",
+          "value": 166942,
+          "sourceCell": "R71"
+        },
+        {
+          "name": "Хемніц",
+          "value": 247252,
+          "sourceCell": "R72"
+        },
+        {
+          "name": "Еттлінген",
+          "value": 38557,
+          "sourceCell": "R73"
+        },
+        {
+          "name": "Конти-Вроцлавські",
+          "value": 7057,
+          "sourceCell": "R74"
+        },
+        {
+          "name": "Стшельце-Опольські",
+          "value": 16529,
+          "sourceCell": "R75"
+        },
+        {
+          "name": "Зґожелець",
+          "value": 28095,
+          "sourceCell": "R76"
+        },
+        {
+          "name": "Пегніц",
+          "value": 13614,
+          "sourceCell": "R77"
+        },
+        {
+          "name": "Крапковіце",
+          "value": 15031,
+          "sourceCell": "R78"
+        },
+        {
+          "name": "Лар",
+          "value": 51208,
+          "sourceCell": "R79"
+        },
+        {
+          "name": "Дрезден",
+          "value": 562764,
+          "sourceCell": "R80"
+        },
+        {
+          "name": "Фрайбург",
+          "value": 238299,
+          "sourceCell": "R81"
+        },
+        {
+          "name": "Ноєнбург-ам-Райн",
+          "value": 12738,
+          "sourceCell": "R82"
+        },
+        {
+          "name": "Мюлуз",
+          "value": 104978,
+          "sourceCell": "R83"
+        },
+        {
+          "name": "Бельфор",
+          "value": 45912,
+          "sourceCell": "R84"
+        },
+        {
+          "name": "Монбельяр",
+          "value": 24672,
+          "sourceCell": "R85"
+        },
+        {
+          "name": "Бом-ле-Дам",
+          "value": 5155,
+          "sourceCell": "R86"
+        },
+        {
+          "name": "Безансон",
+          "value": 118489,
+          "sourceCell": "R87"
+        },
+        {
+          "name": "Дол",
+          "value": 23840,
+          "sourceCell": "R88"
+        },
+        {
+          "name": "Бур-ан-Брес",
+          "value": 42372,
+          "sourceCell": "R89"
+        },
+        {
+          "name": "Ліон",
+          "value": null,
+          "sourceCell": "R90"
+        },
+        {
+          "name": "Вʼєнн",
+          "value": 31778,
+          "sourceCell": "R91"
+        },
+        {
+          "name": "Валанс",
+          "value": 64458,
+          "sourceCell": "R92"
+        },
+        {
+          "name": "Монтелімар",
+          "value": 40595,
+          "sourceCell": "R93"
+        },
+        {
+          "name": "Оранж",
+          "value": 29706,
+          "sourceCell": "R94"
+        },
+        {
+          "name": "Нім",
+          "value": 151839,
+          "sourceCell": "R95"
+        },
+        {
+          "name": "Монпельє",
+          "value": 310240,
+          "sourceCell": "R96"
+        },
+        {
+          "name": "Безьє",
+          "value": 81545,
+          "sourceCell": "R97"
+        },
+        {
+          "name": "Нарбонн",
+          "value": 57587,
+          "sourceCell": "R98"
+        },
+        {
+          "name": "Перпіньян",
+          "value": 121616,
+          "sourceCell": "R99"
+        },
+        {
+          "name": "Ла-Жункера",
+          "value": null,
+          "sourceCell": "R100"
+        },
+        {
+          "name": "Фігерас",
+          "value": null,
+          "sourceCell": "R101"
+        },
+        {
+          "name": "Жерона",
+          "value": null,
+          "sourceCell": "R102"
+        },
+        {
+          "name": "Сан-Селоні",
+          "value": 18977,
+          "sourceCell": "R103"
+        },
+        {
+          "name": "Граноллерс",
+          "value": 65123,
+          "sourceCell": "R104"
+        },
+        {
+          "name": "Рубі",
+          "value": 82825,
+          "sourceCell": "R105"
+        },
+        {
+          "name": "Марторель",
+          "value": 28989,
+          "sourceCell": "R106"
+        },
+        {
+          "name": "Сан-Садурні-д'Ануя",
+          "value": 12911,
+          "sourceCell": "R107"
+        },
+        {
+          "name": "Вілафранка-дель-Пенедес",
+          "value": 42607,
+          "sourceCell": "R108"
+        },
+        {
+          "name": "Барселона",
+          "value": null,
+          "sourceCell": "R109"
+        },
+        {
+          "name": "Ель-Вендрель",
+          "value": 41195,
+          "sourceCell": "R110"
+        },
+        {
+          "name": "Таррагона",
+          "value": null,
+          "sourceCell": "R111"
+        },
+        {
+          "name": "Камбрільс",
+          "value": 37068,
+          "sourceCell": "R112"
+        },
+        {
+          "name": "Реус",
+          "value": null,
+          "sourceCell": "R113"
+        },
+        {
+          "name": "Амповста",
+          "value": 23047,
+          "sourceCell": "R114"
+        },
+        {
+          "name": "Алканар",
+          "value": 10048,
+          "sourceCell": "R115"
+        },
+        {
+          "name": "Вінарос",
+          "value": 30529,
+          "sourceCell": "R116"
+        },
+        {
+          "name": "Алькала-де-Хівер",
+          "value": 7349,
+          "sourceCell": "R117"
+        },
+        {
+          "name": "Оропеса-дель-Мар",
+          "value": 12640,
+          "sourceCell": "R118"
+        },
+        {
+          "name": "Бенікасім",
+          "value": 20539,
+          "sourceCell": "R119"
+        },
+        {
+          "name": "Кастельйон-де-ла-Плана",
+          "value": null,
+          "sourceCell": "R120"
+        },
+        {
+          "name": "Віла-реал",
+          "value": 53634,
+          "sourceCell": "R121"
+        },
+        {
+          "name": "Нулес",
+          "value": 14315,
+          "sourceCell": "R122"
+        },
+        {
+          "name": "Пучол",
+          "value": 21659,
+          "sourceCell": "R123"
+        },
+        {
+          "name": "Валенсія",
+          "value": null,
+          "sourceCell": "R124"
+        },
+        {
+          "name": "Сілья",
+          "value": 20482,
+          "sourceCell": "R125"
+        },
+        {
+          "name": "Алхемесі",
+          "value": 28306,
+          "sourceCell": "R126"
+        },
+        {
+          "name": "Олива",
+          "value": 26813,
+          "sourceCell": "R127"
+        },
+        {
+          "name": "Ондара",
+          "value": 7717,
+          "sourceCell": "R128"
+        },
+        {
+          "name": "Калп",
+          "value": null,
+          "sourceCell": "R129"
+        },
+        {
+          "name": "Алтеа",
+          "value": 24592,
+          "sourceCell": "R130"
+        },
+        {
+          "name": "Бенідорм",
+          "value": null,
+          "sourceCell": "R131"
+        },
+        {
+          "name": "Вільяхойоса",
+          "value": 37449,
+          "sourceCell": "R132"
+        },
+        {
+          "name": "Ель-Кампельо",
+          "value": 31419,
+          "sourceCell": "R133"
+        },
+        {
+          "name": "Аліканте",
+          "value": null,
+          "sourceCell": "R134"
+        },
+        {
+          "name": "Ельче",
+          "value": null,
+          "sourceCell": "R135"
+        },
+        {
+          "name": "Кревільєнте",
+          "value": 30921,
+          "sourceCell": "R136"
+        },
+        {
+          "name": "Торревєха",
+          "value": null,
+          "sourceCell": "R137"
+        },
+        {
+          "name": "Мурсія",
+          "value": null,
+          "sourceCell": "R138"
+        },
+        {
+          "name": "Пілар-де-ла-Орадада",
+          "value": 24316,
+          "sourceCell": "R139"
+        },
+        {
+          "name": "Сан-Педро-дель-Пінатар",
+          "value": 29674,
+          "sourceCell": "R140"
+        },
+        {
+          "name": "Сан-Хавʼєр",
+          "value": 36524,
+          "sourceCell": "R141"
+        },
+        {
+          "name": "Лос-Алькасарес",
+          "value": 20408,
+          "sourceCell": "R142"
+        },
+        {
+          "name": "Картагена",
+          "value": null,
+          "sourceCell": "R143"
+        },
+        {
+          "name": "Масаррон",
+          "value": 35449,
+          "sourceCell": "R144"
+        },
+        {
+          "name": "Агілас",
+          "value": 37811,
+          "sourceCell": "R145"
+        },
+        {
+          "name": "Пулпі",
+          "value": 12214,
+          "sourceCell": "R146"
+        },
+        {
+          "name": "Куевас-дель-Альмансора",
+          "value": 15526,
+          "sourceCell": "R147"
+        },
+        {
+          "name": "Вера",
+          "value": 20282,
+          "sourceCell": "R148"
+        },
+        {
+          "name": "Ніхар",
+          "value": 33319,
+          "sourceCell": "R149"
+        },
+        {
+          "name": "Альмерія",
+          "value": null,
+          "sourceCell": "R150"
+        },
+        {
+          "name": "Ель-Іхідо",
+          "value": 90617,
+          "sourceCell": "R151"
+        },
+        {
+          "name": "Адра",
+          "value": 25501,
+          "sourceCell": "R152"
+        },
+        {
+          "name": "Мотріль",
+          "value": null,
+          "sourceCell": "R153"
+        },
+        {
+          "name": "Сальобренья",
+          "value": 12760,
+          "sourceCell": "R154"
+        },
+        {
+          "name": "Альмуньєкар",
+          "value": 27544,
+          "sourceCell": "R155"
+        },
+        {
+          "name": "Нерха",
+          "value": 22132,
+          "sourceCell": "R156"
+        },
+        {
+          "name": "Малага",
+          "value": null,
+          "sourceCell": "R157"
+        }
+      ]
+    },
+    {
+      "routeId": 9,
+      "routeName": "Мадрид",
+      "updated": "2026-11-23",
+      "source": "https://docs.google.com/spreadsheets/d/1i-dp1bp8Hqr_IBw3opCjsp_LGb0fm8q5ny9GO3Esj1A/edit?gid=1210030193",
+      "columnHeader": "Мадрид_населення",
+      "cities": [
+        {
+          "name": "Руда-Шльонська",
+          "value": 127601,
+          "sourceCell": "T4"
+        },
+        {
+          "name": "Городок",
+          "value": null,
+          "sourceCell": "T5"
+        },
+        {
+          "name": "Раштат",
+          "value": 50753,
+          "sourceCell": "T6"
+        },
+        {
+          "name": "Краків",
+          "value": null,
+          "sourceCell": "T7"
+        },
+        {
+          "name": "Франкенберг",
+          "value": 13635,
+          "sourceCell": "T8"
+        },
+        {
+          "name": "Переворськ",
+          "value": 14354,
+          "sourceCell": "T9"
+        },
+        {
+          "name": "Радебойль",
+          "value": 33081,
+          "sourceCell": "T10"
+        },
+        {
+          "name": "Хшанув",
+          "value": 33193,
+          "sourceCell": "T11"
+        },
+        {
+          "name": "Імелін",
+          "value": 9467,
+          "sourceCell": "T12"
+        },
+        {
+          "name": "Ленгенфельд",
+          "value": 6786,
+          "sourceCell": "T13"
+        },
+        {
+          "name": "Вендельштайн",
+          "value": 16410,
+          "sourceCell": "T14"
+        },
+        {
+          "name": "Швабах",
+          "value": 40702,
+          "sourceCell": "T15"
+        },
+        {
+          "name": "Мюнхберг",
+          "value": 9884,
+          "sourceCell": "T16"
+        },
+        {
+          "name": "Новогродзець",
+          "value": 4027,
+          "sourceCell": "T17"
+        },
+        {
+          "name": "Мисловіце",
+          "value": 70160,
+          "sourceCell": "T18"
+        },
+        {
+          "name": "Жешув",
+          "value": 199436,
+          "sourceCell": "T19"
+        },
+        {
+          "name": "Ахерн",
+          "value": 26873,
+          "sourceCell": "T20"
+        },
+        {
+          "name": "Карлсруе",
+          "value": 309247,
+          "sourceCell": "T21"
+        },
+        {
+          "name": "Гартенштайн",
+          "value": 4403,
+          "sourceCell": "T22"
+        },
+        {
+          "name": "Войнич",
+          "value": 3082,
+          "sourceCell": "T23"
+        },
+        {
+          "name": "Рауенберг",
+          "value": 8701,
+          "sourceCell": "T24"
+        },
+        {
+          "name": "Герліц",
+          "value": 55065,
+          "sourceCell": "T25"
+        },
+        {
+          "name": "Болеславець",
+          "value": 36642,
+          "sourceCell": "T26"
+        },
+        {
+          "name": "Ренхен",
+          "value": 7568,
+          "sourceCell": "T27"
+        },
+        {
+          "name": "Бюль",
+          "value": 28433,
+          "sourceCell": "T28"
+        },
+        {
+          "name": "Вальденбург",
+          "value": 2987,
+          "sourceCell": "T29"
+        },
+        {
+          "name": "Вроцлав",
+          "value": null,
+          "sourceCell": "T30"
+        },
+        {
+          "name": "Гоголін",
+          "value": 6404,
+          "sourceCell": "T31"
+        },
+        {
+          "name": "Носсен",
+          "value": 10370,
+          "sourceCell": "T32"
+        },
+        {
+          "name": "Венглінець",
+          "value": 2604,
+          "sourceCell": "T33"
+        },
+        {
+          "name": "Баден-Баден",
+          "value": 56952,
+          "sourceCell": "T34"
+        },
+        {
+          "name": "Свентохловіце",
+          "value": 44621,
+          "sourceCell": "T35"
+        },
+        {
+          "name": "Перемишль",
+          "value": 54352,
+          "sourceCell": "T36"
+        },
+        {
+          "name": "Здзешовіце",
+          "value": 9908,
+          "sourceCell": "T37"
+        },
+        {
+          "name": "Цвікау",
+          "value": 86405,
+          "sourceCell": "T38"
+        },
+        {
+          "name": "Львів",
+          "value": null,
+          "sourceCell": "T39"
+        },
+        {
+          "name": "Немодлін",
+          "value": 5618,
+          "sourceCell": "T40"
+        },
+        {
+          "name": "Оффенбург",
+          "value": 63437,
+          "sourceCell": "T41"
+        },
+        {
+          "name": "Вільсдруфф",
+          "value": 14525,
+          "sourceCell": "T42"
+        },
+        {
+          "name": "Нюрнберг",
+          "value": 531159,
+          "sourceCell": "T43"
+        },
+        {
+          "name": "Лібйонж",
+          "value": 15615,
+          "sourceCell": "T44"
+        },
+        {
+          "name": "Ельсніц-Ерцгебірге",
+          "value": 10782,
+          "sourceCell": "T45"
+        },
+        {
+          "name": "Мостиська",
+          "value": null,
+          "sourceCell": "T46"
+        },
+        {
+          "name": "Бад-Раппенау",
+          "value": 22728,
+          "sourceCell": "T47"
+        },
+        {
+          "name": "Гоф",
+          "value": 46624,
+          "sourceCell": "T48"
+        },
+        {
+          "name": "Судова Вишня",
+          "value": null,
+          "sourceCell": "T49"
+        },
+        {
+          "name": "Зінсгайм",
+          "value": 37105,
+          "sourceCell": "T50"
+        },
+        {
+          "name": "Трейен",
+          "value": 7512,
+          "sourceCell": "T51"
+        },
+        {
+          "name": "Бауцен",
+          "value": 37306,
+          "sourceCell": "T52"
+        },
+        {
+          "name": "Фойхт",
+          "value": 13604,
+          "sourceCell": "T53"
+        },
+        {
+          "name": "Гефрес",
+          "value": 4173,
+          "sourceCell": "T54"
+        },
+        {
+          "name": "Хойнув",
+          "value": 12052,
+          "sourceCell": "T55"
+        },
+        {
+          "name": "Мальш",
+          "value": 14728,
+          "sourceCell": "T56"
+        },
+        {
+          "name": "Лауф-ан-дер-Пегніц",
+          "value": 25754,
+          "sourceCell": "T57"
+        },
+        {
+          "name": "Легниця",
+          "value": 89919,
+          "sourceCell": "T58"
+        },
+        {
+          "name": "Гродкув",
+          "value": 7671,
+          "sourceCell": "T59"
+        },
+        {
+          "name": "Сендзішув-Малопольський",
+          "value": 12472,
+          "sourceCell": "T60"
+        },
+        {
+          "name": "Катовіце",
+          "value": null,
+          "sourceCell": "T61"
+        },
+        {
+          "name": "Герріден",
+          "value": 8241,
+          "sourceCell": "T62"
+        },
+        {
+          "name": "Кірхберг-ан-дер-Ягст",
+          "value": 4149,
+          "sourceCell": "T63"
+        },
+        {
+          "name": "Байройт",
+          "value": 72919,
+          "sourceCell": "T64"
+        },
+        {
+          "name": "Левін Бжеський",
+          "value": 5485,
+          "sourceCell": "T65"
+        },
+        {
+          "name": "Кенцинген",
+          "value": 10829,
+          "sourceCell": "T66"
+        },
+        {
+          "name": "Гайніхен",
+          "value": 8154,
+          "sourceCell": "T67"
+        },
+        {
+          "name": "Бжесько",
+          "value": 15738,
+          "sourceCell": "T68"
+        },
+        {
+          "name": "Візлох",
+          "value": 27911,
+          "sourceCell": "T69"
+        },
+        {
+          "name": "Ерінген",
+          "value": 25871,
+          "sourceCell": "T70"
+        },
+        {
+          "name": "Глівіце",
+          "value": 166942,
+          "sourceCell": "T71"
+        },
+        {
+          "name": "Хемніц",
+          "value": 247252,
+          "sourceCell": "T72"
+        },
+        {
+          "name": "Еттлінген",
+          "value": 38557,
+          "sourceCell": "T73"
+        },
+        {
+          "name": "Конти-Вроцлавські",
+          "value": 7057,
+          "sourceCell": "T74"
+        },
+        {
+          "name": "Стшельце-Опольські",
+          "value": 16529,
+          "sourceCell": "T75"
+        },
+        {
+          "name": "Зґожелець",
+          "value": 28095,
+          "sourceCell": "T76"
+        },
+        {
+          "name": "Пегніц",
+          "value": 13614,
+          "sourceCell": "T77"
+        },
+        {
+          "name": "Крапковіце",
+          "value": 15031,
+          "sourceCell": "T78"
+        },
+        {
+          "name": "Лар",
+          "value": 51208,
+          "sourceCell": "T79"
+        },
+        {
+          "name": "Дрезден",
+          "value": 562764,
+          "sourceCell": "T80"
+        },
+        {
+          "name": "Фрайбург",
+          "value": 238299,
+          "sourceCell": "T81"
+        },
+        {
+          "name": "Ноєнбург-ам-Райн",
+          "value": 12738,
+          "sourceCell": "T82"
+        },
+        {
+          "name": "Мюлуз",
+          "value": 104978,
+          "sourceCell": "T83"
+        },
+        {
+          "name": "Бельфор",
+          "value": 45912,
+          "sourceCell": "T84"
+        },
+        {
+          "name": "Монбельяр",
+          "value": 24672,
+          "sourceCell": "T85"
+        },
+        {
+          "name": "Бом-ле-Дам",
+          "value": 5155,
+          "sourceCell": "T86"
+        },
+        {
+          "name": "Безансон",
+          "value": 118489,
+          "sourceCell": "T87"
+        },
+        {
+          "name": "Дол",
+          "value": 23840,
+          "sourceCell": "T88"
+        },
+        {
+          "name": "Бур-ан-Брес",
+          "value": 42372,
+          "sourceCell": "T89"
+        },
+        {
+          "name": "Ліон",
+          "value": 519127,
+          "sourceCell": "T90"
+        },
+        {
+          "name": "Вʼєнн",
+          "value": 31778,
+          "sourceCell": "T91"
+        },
+        {
+          "name": "Валанс",
+          "value": 64458,
+          "sourceCell": "T92"
+        },
+        {
+          "name": "Монтелімар",
+          "value": 40595,
+          "sourceCell": "T93"
+        },
+        {
+          "name": "Оранж",
+          "value": 29706,
+          "sourceCell": "T94"
+        },
+        {
+          "name": "Нім",
+          "value": 151839,
+          "sourceCell": "T95"
+        },
+        {
+          "name": "Монпельє",
+          "value": 310240,
+          "sourceCell": "T96"
+        },
+        {
+          "name": "Безьє",
+          "value": 81545,
+          "sourceCell": "T97"
+        },
+        {
+          "name": "Нарбонн",
+          "value": 57587,
+          "sourceCell": "T98"
+        },
+        {
+          "name": "Перпіньян",
+          "value": 121616,
+          "sourceCell": "T99"
+        },
+        {
+          "name": "Ла-Жункера",
+          "value": null,
+          "sourceCell": "T100"
+        },
+        {
+          "name": "Фігерас",
+          "value": null,
+          "sourceCell": "T101"
+        },
+        {
+          "name": "Жерона",
+          "value": null,
+          "sourceCell": "T102"
+        },
+        {
+          "name": "Сан-Селоні",
+          "value": 18977,
+          "sourceCell": "T103"
+        },
+        {
+          "name": "Граноллерс",
+          "value": 65123,
+          "sourceCell": "T104"
+        },
+        {
+          "name": "Барселона",
+          "value": null,
+          "sourceCell": "T105"
+        },
+        {
+          "name": "Таррагона",
+          "value": null,
+          "sourceCell": "T106"
+        },
+        {
+          "name": "Сабаде́ль",
+          "value": null,
+          "sourceCell": "T107"
+        },
+        {
+          "name": "Терра́сса",
+          "value": null,
+          "sourceCell": "T108"
+        },
+        {
+          "name": "Абрера",
+          "value": null,
+          "sourceCell": "T109"
+        },
+        {
+          "name": "Еспаррегера",
+          "value": 22639,
+          "sourceCell": "T110"
+        },
+        {
+          "name": "Манреза",
+          "value": null,
+          "sourceCell": "T111"
+        },
+        {
+          "name": "Ігуалада",
+          "value": null,
+          "sourceCell": "T112"
+        },
+        {
+          "name": "Сервера",
+          "value": 9630,
+          "sourceCell": "T113"
+        },
+        {
+          "name": "Таррега",
+          "value": 19057,
+          "sourceCell": "T114"
+        },
+        {
+          "name": "Моллерусса",
+          "value": 16016,
+          "sourceCell": "T115"
+        },
+        {
+          "name": "Льєйда",
+          "value": null,
+          "sourceCell": "T116"
+        },
+        {
+          "name": "Фрага",
+          "value": 15576,
+          "sourceCell": "T117"
+        },
+        {
+          "name": "Піна-де-Ебро",
+          "value": 2478,
+          "sourceCell": "T118"
+        },
+        {
+          "name": "Сарагоса",
+          "value": null,
+          "sourceCell": "T119"
+        },
+        {
+          "name": "Епіла",
+          "value": 4704,
+          "sourceCell": "T120"
+        },
+        {
+          "name": "Ла-Альмунія-де-Донья-Година",
+          "value": 8080,
+          "sourceCell": "T121"
+        },
+        {
+          "name": "Калатаюд",
+          "value": 20158,
+          "sourceCell": "T122"
+        },
+        {
+          "name": "Мединаселі",
+          "value": 686,
+          "sourceCell": "T123"
+        },
+        {
+          "name": "Гвадалахара",
+          "value": null,
+          "sourceCell": "T124"
+        },
+        {
+          "name": "Асуека-де-Енарес",
+          "value": 35924,
+          "sourceCell": "T125"
+        },
+        {
+          "name": "Мадрид",
+          "value": null,
+          "sourceCell": "T126"
+        }
+      ]
+    },
+    {
+      "routeId": 10,
+      "routeName": "Лісабон",
+      "updated": "2026-11-23",
+      "source": "https://docs.google.com/spreadsheets/d/1i-dp1bp8Hqr_IBw3opCjsp_LGb0fm8q5ny9GO3Esj1A/edit?gid=1210030193",
+      "columnHeader": "Лісабон_населення",
+      "cities": [
+        {
+          "name": "Хожув",
+          "value": 98418,
+          "sourceCell": "V4"
+        },
+        {
+          "name": "Перемишль",
+          "value": null,
+          "sourceCell": "V5"
+        },
+        {
+          "name": "Нюрнберг",
+          "value": 531159,
+          "sourceCell": "V6"
+        },
+        {
+          "name": "Краків",
+          "value": null,
+          "sourceCell": "V7"
+        },
+        {
+          "name": "Хемніц",
+          "value": 247252,
+          "sourceCell": "V8"
+        },
+        {
+          "name": "Сендзішув-Малопольський",
+          "value": 12472,
+          "sourceCell": "V9"
+        },
+        {
+          "name": "Носсен",
+          "value": 10370,
+          "sourceCell": "V10"
+        },
+        {
+          "name": "Тшебіня",
+          "value": 18121,
+          "sourceCell": "V11"
+        },
+        {
+          "name": "Явожно",
+          "value": 85253,
+          "sourceCell": "V12"
+        },
+        {
+          "name": "Вількау-Гаслау",
+          "value": 9318,
+          "sourceCell": "V13"
+        },
+        {
+          "name": "Штаммбах",
+          "value": 2317,
+          "sourceCell": "V14"
+        },
+        {
+          "name": "Гефрес",
+          "value": 4173,
+          "sourceCell": "V15"
+        },
+        {
+          "name": "Ленгенфельд",
+          "value": 6786,
+          "sourceCell": "V16"
+        },
+        {
+          "name": "Бауцен",
+          "value": 37306,
+          "sourceCell": "V17"
+        },
+        {
+          "name": "Імелін",
+          "value": 9467,
+          "sourceCell": "V18"
+        },
+        {
+          "name": "Тарнув",
+          "value": 101177,
+          "sourceCell": "V19"
+        },
+        {
+          "name": "Гайльсбронн",
+          "value": 9762,
+          "sourceCell": "V20"
+        },
+        {
+          "name": "Лауф-ан-дер-Пегніц",
+          "value": 25754,
+          "sourceCell": "V21"
+        },
+        {
+          "name": "Гартенштайн",
+          "value": 4403,
+          "sourceCell": "V22"
+        },
+        {
+          "name": "Бохня",
+          "value": 28187,
+          "sourceCell": "V23"
+        },
+        {
+          "name": "Бетценштайн",
+          "value": 2515,
+          "sourceCell": "V24"
+        },
+        {
+          "name": "Радебойль",
+          "value": 33081,
+          "sourceCell": "V25"
+        },
+        {
+          "name": "Вайсенберг",
+          "value": 3004,
+          "sourceCell": "V26"
+        },
+        {
+          "name": "Ліхтенау",
+          "value": 6854,
+          "sourceCell": "V27"
+        },
+        {
+          "name": "Віндсбах",
+          "value": 6110,
+          "sourceCell": "V28"
+        },
+        {
+          "name": "Байройт",
+          "value": 72919,
+          "sourceCell": "V29"
+        },
+        {
+          "name": "Конти-Вроцлавські",
+          "value": 7057,
+          "sourceCell": "V30"
+        },
+        {
+          "name": "Глівіце",
+          "value": 166942,
+          "sourceCell": "V31"
+        },
+        {
+          "name": "Гайніхен",
+          "value": 8154,
+          "sourceCell": "V32"
+        },
+        {
+          "name": "Гросрерсдорф",
+          "value": 9480,
+          "sourceCell": "V33"
+        },
+        {
+          "name": "Швабах",
+          "value": 40702,
+          "sourceCell": "V34"
+        },
+        {
+          "name": "Катовіце",
+          "value": null,
+          "sourceCell": "V35"
+        },
+        {
+          "name": "Глогув-Малопольський",
+          "value": 11112,
+          "sourceCell": "V36"
+        },
+        {
+          "name": "Сосніцовіце",
+          "value": 1968,
+          "sourceCell": "V37"
+        },
+        {
+          "name": "Вільденфельс",
+          "value": 3388,
+          "sourceCell": "V38"
+        },
+        {
+          "name": "Львів",
+          "value": null,
+          "sourceCell": "V39"
+        },
+        {
+          "name": "Крапковіце",
+          "value": 15031,
+          "sourceCell": "V40"
+        },
+        {
+          "name": "Ансбах",
+          "value": 40554,
+          "sourceCell": "V41"
+        },
+        {
+          "name": "Гросшірма",
+          "value": 5203,
+          "sourceCell": "V42"
+        },
+        {
+          "name": "Гельмбрехтс",
+          "value": 8033,
+          "sourceCell": "V43"
+        },
+        {
+          "name": "Хшанув",
+          "value": 33193,
+          "sourceCell": "V44"
+        },
+        {
+          "name": "Ельсніц-Ерцгебірге",
+          "value": 10782,
+          "sourceCell": "V45"
+        },
+        {
+          "name": "Ланьцут",
+          "value": 17809,
+          "sourceCell": "V46"
+        },
+        {
+          "name": "Пегніц",
+          "value": 13614,
+          "sourceCell": "V47"
+        },
+        {
+          "name": "Райхенбах-ім-Фогтланд",
+          "value": 19510,
+          "sourceCell": "V48"
+        },
+        {
+          "name": "Переворськ",
+          "value": 14354,
+          "sourceCell": "V49"
+        },
+        {
+          "name": "Плех",
+          "value": 1333,
+          "sourceCell": "V50"
+        },
+        {
+          "name": "Цвікау",
+          "value": 86405,
+          "sourceCell": "V51"
+        },
+        {
+          "name": "Дрезден",
+          "value": 562764,
+          "sourceCell": "V52"
+        },
+        {
+          "name": "Мюнхберг",
+          "value": 9884,
+          "sourceCell": "V53"
+        },
+        {
+          "name": "Троєн",
+          "value": 7512,
+          "sourceCell": "V54"
+        },
+        {
+          "name": "Герліц",
+          "value": 55065,
+          "sourceCell": "V55"
+        },
+        {
+          "name": "Вендельштайн",
+          "value": 16410,
+          "sourceCell": "V56"
+        },
+        {
+          "name": "Зельбіц",
+          "value": 4131,
+          "sourceCell": "V57"
+        },
+        {
+          "name": "Зґожелець",
+          "value": 28095,
+          "sourceCell": "V58"
+        },
+        {
+          "name": "Вроцлав",
+          "value": null,
+          "sourceCell": "V59"
+        },
+        {
+          "name": "Бжесько",
+          "value": 15738,
+          "sourceCell": "V60"
+        },
+        {
+          "name": "Мисловіце",
+          "value": 70160,
+          "sourceCell": "V61"
+        },
+        {
+          "name": "Марктшоргаст",
+          "value": 1345,
+          "sourceCell": "V62"
+        },
+        {
+          "name": "Бад-Бернек-ім-Фіхтельгебірге",
+          "value": 4276,
+          "sourceCell": "V63"
+        },
+        {
+          "name": "Плауен",
+          "value": 64893,
+          "sourceCell": "V64"
+        },
+        {
+          "name": "Прушкув",
+          "value": 65936,
+          "sourceCell": "V65"
+        },
+        {
+          "name": "Фойхтванген",
+          "value": 12390,
+          "sourceCell": "V66"
+        },
+        {
+          "name": "Франкенберг",
+          "value": 13635,
+          "sourceCell": "V67"
+        },
+        {
+          "name": "Величка",
+          "value": 28485,
+          "sourceCell": "V68"
+        },
+        {
+          "name": "Шнайттах",
+          "value": 8538,
+          "sourceCell": "V69"
+        },
+        {
+          "name": "Кройсен",
+          "value": 4925,
+          "sourceCell": "V70"
+        },
+        {
+          "name": "Руда-Шльонська",
+          "value": 127601,
+          "sourceCell": "V71"
+        },
+        {
+          "name": "Штольберг",
+          "value": 11031,
+          "sourceCell": "V72"
+        },
+        {
+          "name": "Ретенбах-ан-дер-Пегніц",
+          "value": 12512,
+          "sourceCell": "V73"
+        },
+        {
+          "name": "Легниця",
+          "value": 89919,
+          "sourceCell": "V74"
+        },
+        {
+          "name": "Забже",
+          "value": 150780,
+          "sourceCell": "V75"
+        },
+        {
+          "name": "Радебург",
+          "value": 7578,
+          "sourceCell": "V76"
+        },
+        {
+          "name": "Ельсніц-ім-Фогтланд",
+          "value": 9930,
+          "sourceCell": "V77"
+        },
+        {
+          "name": "Гоголін",
+          "value": 6404,
+          "sourceCell": "V78"
+        },
+        {
+          "name": "Герріден",
+          "value": 8241,
+          "sourceCell": "V79"
+        },
+        {
+          "name": "Вільсдруфф",
+          "value": 14525,
+          "sourceCell": "V80"
+        },
+        {
+          "name": "Крайльсгайм",
+          "value": 35905,
+          "sourceCell": "V81"
+        },
+        {
+          "name": "Кірхберг-ан-дер-Ягст",
+          "value": 4149,
+          "sourceCell": "V82"
+        },
+        {
+          "name": "Ільсгофен",
+          "value": 7080,
+          "sourceCell": "V83"
+        },
+        {
+          "name": "Вальденбург",
+          "value": 2987,
+          "sourceCell": "V84"
+        },
+        {
+          "name": "Ноєнштайн",
+          "value": 6556,
+          "sourceCell": "V85"
+        },
+        {
+          "name": "Ерінген",
+          "value": 25871,
+          "sourceCell": "V86"
+        },
+        {
+          "name": "Вайнсберг",
+          "value": 13406,
+          "sourceCell": "V87"
+        },
+        {
+          "name": "Неккарзульм",
+          "value": 26470,
+          "sourceCell": "V88"
+        },
+        {
+          "name": "Гайльбронн",
+          "value": 132516,
+          "sourceCell": "V89"
+        },
+        {
+          "name": "Бад-Раппенау",
+          "value": 22728,
+          "sourceCell": "V90"
+        },
+        {
+          "name": "Зінсгайм",
+          "value": 37105,
+          "sourceCell": "V91"
+        },
+        {
+          "name": "Рауенберг",
+          "value": 8701,
+          "sourceCell": "V92"
+        },
+        {
+          "name": "Віслох",
+          "value": 27911,
+          "sourceCell": "V93"
+        },
+        {
+          "name": "Брухзаль",
+          "value": 47578,
+          "sourceCell": "V94"
+        },
+        {
+          "name": "Райнштеттен",
+          "value": 21233,
+          "sourceCell": "V95"
+        },
+        {
+          "name": "Карлсруе",
+          "value": 309247,
+          "sourceCell": "V96"
+        },
+        {
+          "name": "Еттлінген",
+          "value": 38557,
+          "sourceCell": "V97"
+        },
+        {
+          "name": "Раштат",
+          "value": 50753,
+          "sourceCell": "V98"
+        },
+        {
+          "name": "Баден-Баден",
+          "value": null,
+          "sourceCell": "V99"
+        },
+        {
+          "name": "Бюль",
+          "value": 28433,
+          "sourceCell": "V100"
+        },
+        {
+          "name": "Ахерн",
+          "value": 26873,
+          "sourceCell": "V101"
+        },
+        {
+          "name": "Ренхен",
+          "value": 7568,
+          "sourceCell": "V102"
+        },
+        {
+          "name": "Оффенбург",
+          "value": null,
+          "sourceCell": "V103"
+        },
+        {
+          "name": "Лар",
+          "value": 51208,
+          "sourceCell": "V104"
+        },
+        {
+          "name": "Мальберг",
+          "value": 5239,
+          "sourceCell": "V105"
+        },
+        {
+          "name": "Еттенгайм",
+          "value": 13670,
+          "sourceCell": "V106"
+        },
+        {
+          "name": "Гербольцгайм",
+          "value": 10741,
+          "sourceCell": "V107"
+        },
+        {
+          "name": "Кенцинген",
+          "value": 10829,
+          "sourceCell": "V108"
+        },
+        {
+          "name": "Фрайбург",
+          "value": null,
+          "sourceCell": "V109"
+        },
+        {
+          "name": "Бад-Кроцінген",
+          "value": 21620,
+          "sourceCell": "V110"
+        },
+        {
+          "name": "Гайтерсгайм",
+          "value": 6598,
+          "sourceCell": "V111"
+        },
+        {
+          "name": "Ноєнбург-ам-Райн",
+          "value": 12738,
+          "sourceCell": "V112"
+        },
+        {
+          "name": "Сосайм",
+          "value": 5666,
+          "sourceCell": "V113"
+        },
+        {
+          "name": "Ільзак",
+          "value": 14923,
+          "sourceCell": "V114"
+        },
+        {
+          "name": "Пфастат",
+          "value": 10314,
+          "sourceCell": "V115"
+        },
+        {
+          "name": "Мюлуз",
+          "value": null,
+          "sourceCell": "V116"
+        },
+        {
+          "name": "Люттербак",
+          "value": 6851,
+          "sourceCell": "V117"
+        },
+        {
+          "name": "Бельфор",
+          "value": 45912,
+          "sourceCell": "V118"
+        },
+        {
+          "name": "Монбельяр",
+          "value": 24672,
+          "sourceCell": "V119"
+        },
+        {
+          "name": "Бом-ле-Дам",
+          "value": 5155,
+          "sourceCell": "V120"
+        },
+        {
+          "name": "Безансон",
+          "value": 118489,
+          "sourceCell": "V121"
+        },
+        {
+          "name": "Бон",
+          "value": 20352,
+          "sourceCell": "V122"
+        },
+        {
+          "name": "Шаньї",
+          "value": 5350,
+          "sourceCell": "V123"
+        },
+        {
+          "name": "Шатенуа-ле-Руаяль",
+          "value": 6267,
+          "sourceCell": "V124"
+        },
+        {
+          "name": "Шалон-сюр-Сон",
+          "value": 45102,
+          "sourceCell": "V125"
+        },
+        {
+          "name": "Сен-Ремі",
+          "value": 6410,
+          "sourceCell": "V126"
+        },
+        {
+          "name": "Турню",
+          "value": 5701,
+          "sourceCell": "V127"
+        },
+        {
+          "name": "Шарне-ле-Макон",
+          "value": 8227,
+          "sourceCell": "V128"
+        },
+        {
+          "name": "Макон",
+          "value": 35177,
+          "sourceCell": "V129"
+        },
+        {
+          "name": "Бельвіль-ан-Божоле",
+          "value": 14016,
+          "sourceCell": "V130"
+        },
+        {
+          "name": "Вільфранш-сюр-Сон",
+          "value": 36172,
+          "sourceCell": "V131"
+        },
+        {
+          "name": "Анс",
+          "value": 8206,
+          "sourceCell": "V132"
+        },
+        {
+          "name": "Дардії",
+          "value": 9221,
+          "sourceCell": "V133"
+        },
+        {
+          "name": "Шампань-о-Мон-д'Ор",
+          "value": 6311,
+          "sourceCell": "V134"
+        },
+        {
+          "name": "Екюллі",
+          "value": 17944,
+          "sourceCell": "V135"
+        },
+        {
+          "name": "Тассен-ла-Демі-Люн",
+          "value": 23200,
+          "sourceCell": "V136"
+        },
+        {
+          "name": "Ліон",
+          "value": null,
+          "sourceCell": "V137"
+        },
+        {
+          "name": "Сен-Фон",
+          "value": 19285,
+          "sourceCell": "V138"
+        },
+        {
+          "name": "Фейзен",
+          "value": 10304,
+          "sourceCell": "V139"
+        },
+        {
+          "name": "Шасс-сюр-Рон",
+          "value": 6588,
+          "sourceCell": "V140"
+        },
+        {
+          "name": "В'єнн",
+          "value": 31778,
+          "sourceCell": "V141"
+        },
+        {
+          "name": "Ле-Пеаж-де-Руссійон",
+          "value": 6718,
+          "sourceCell": "V142"
+        },
+        {
+          "name": "Руссійон",
+          "value": 8595,
+          "sourceCell": "V143"
+        },
+        {
+          "name": "Бур-ле-Валанс",
+          "value": 19992,
+          "sourceCell": "V144"
+        },
+        {
+          "name": "Валанс",
+          "value": 64458,
+          "sourceCell": "V145"
+        },
+        {
+          "name": "Порт-ле-Валанс",
+          "value": 10477,
+          "sourceCell": "V146"
+        },
+        {
+          "name": "Ліврон-сюр-Дром",
+          "value": 9329,
+          "sourceCell": "V147"
+        },
+        {
+          "name": "Лорйоль-сюр-Дром",
+          "value": 6614,
+          "sourceCell": "V148"
+        },
+        {
+          "name": "Сен-Поль-Труа-Шато",
+          "value": 8981,
+          "sourceCell": "V149"
+        },
+        {
+          "name": "Боллен",
+          "value": 14024,
+          "sourceCell": "V150"
+        },
+        {
+          "name": "Оранж",
+          "value": 29706,
+          "sourceCell": "V151"
+        },
+        {
+          "name": "Рокмор",
+          "value": 5529,
+          "sourceCell": "V152"
+        },
+        {
+          "name": "Рошфор-дю-Гар",
+          "value": 8117,
+          "sourceCell": "V153"
+        },
+        {
+          "name": "Маргеритт",
+          "value": 8346,
+          "sourceCell": "V154"
+        },
+        {
+          "name": "Нім",
+          "value": 151839,
+          "sourceCell": "V155"
+        },
+        {
+          "name": "Мійо",
+          "value": 6297,
+          "sourceCell": "V156"
+        },
+        {
+          "name": "Люнель",
+          "value": 26623,
+          "sourceCell": "V157"
+        },
+        {
+          "name": "Кастрій",
+          "value": 6883,
+          "sourceCell": "V158"
+        },
+        {
+          "name": "Вандарг",
+          "value": 7262,
+          "sourceCell": "V159"
+        },
+        {
+          "name": "Баярг",
+          "value": 7829,
+          "sourceCell": "V160"
+        },
+        {
+          "name": "Могіо",
+          "value": 16522,
+          "sourceCell": "V161"
+        },
+        {
+          "name": "Латт",
+          "value": 17351,
+          "sourceCell": "V162"
+        },
+        {
+          "name": "Монпельє",
+          "value": null,
+          "sourceCell": "V163"
+        },
+        {
+          "name": "Сен-Жан-де-Ведас",
+          "value": 13328,
+          "sourceCell": "V164"
+        },
+        {
+          "name": "Фабрег",
+          "value": 7447,
+          "sourceCell": "V165"
+        },
+        {
+          "name": "Мез",
+          "value": 12669,
+          "sourceCell": "V166"
+        },
+        {
+          "name": "Безьє",
+          "value": 81545,
+          "sourceCell": "V167"
+        },
+        {
+          "name": "Нарбонн",
+          "value": 57587,
+          "sourceCell": "V168"
+        },
+        {
+          "name": "Лезіньян-Корбєр",
+          "value": 10343,
+          "sourceCell": "V169"
+        },
+        {
+          "name": "Треб",
+          "value": 5361,
+          "sourceCell": "V170"
+        },
+        {
+          "name": "Каркассон",
+          "value": 46080,
+          "sourceCell": "V171"
+        },
+        {
+          "name": "Кастельнодарі",
+          "value": 12151,
+          "sourceCell": "V172"
+        },
+        {
+          "name": "Кастане-Толозан",
+          "value": 15317,
+          "sourceCell": "V173"
+        },
+        {
+          "name": "Рамонвіль-Сент-Ань",
+          "value": 15158,
+          "sourceCell": "V174"
+        },
+        {
+          "name": "Тулуза",
+          "value": null,
+          "sourceCell": "V175"
+        },
+        {
+          "name": "Порте-сюр-Гаронн",
+          "value": 9782,
+          "sourceCell": "V176"
+        },
+        {
+          "name": "Рок",
+          "value": 5436,
+          "sourceCell": "V177"
+        },
+        {
+          "name": "Мюре",
+          "value": 26079,
+          "sourceCell": "V178"
+        },
+        {
+          "name": "Сен-Годенс",
+          "value": 12139,
+          "sourceCell": "V179"
+        },
+        {
+          "name": "Ланнемезан",
+          "value": 5811,
+          "sourceCell": "V180"
+        },
+        {
+          "name": "Тарб",
+          "value": 44399,
+          "sourceCell": "V181"
+        },
+        {
+          "name": "По",
+          "value": 80441,
+          "sourceCell": "V182"
+        },
+        {
+          "name": "Лонс",
+          "value": 12900,
+          "sourceCell": "V183"
+        },
+        {
+          "name": "Лескар",
+          "value": 9455,
+          "sourceCell": "V184"
+        },
+        {
+          "name": "Ортез",
+          "value": 10881,
+          "sourceCell": "V185"
+        },
+        {
+          "name": "Сен-П'єр-д'Ірюб",
+          "value": 5900,
+          "sourceCell": "V186"
+        },
+        {
+          "name": "Байонна",
+          "value": 54306,
+          "sourceCell": "V187"
+        },
+        {
+          "name": "Англет",
+          "value": 43271,
+          "sourceCell": "V188"
+        },
+        {
+          "name": "Біарріц",
+          "value": 26206,
+          "sourceCell": "V189"
+        },
+        {
+          "name": "Бідар",
+          "value": 7689,
+          "sourceCell": "V190"
+        },
+        {
+          "name": "Сен-Жан-де-Люз",
+          "value": 14857,
+          "sourceCell": "V191"
+        },
+        {
+          "name": "Сібур",
+          "value": 5951,
+          "sourceCell": "V192"
+        },
+        {
+          "name": "Юррюнь",
+          "value": 10661,
+          "sourceCell": "V193"
+        },
+        {
+          "name": "Ірун",
+          "value": 63737,
+          "sourceCell": "V194"
+        },
+        {
+          "name": "Еррентерія",
+          "value": 39363,
+          "sourceCell": "V195"
+        },
+        {
+          "name": "Сан-Себастьян",
+          "value": null,
+          "sourceCell": "V196"
+        },
+        {
+          "name": "Ернані",
+          "value": 20375,
+          "sourceCell": "V197"
+        },
+        {
+          "name": "Ласарте-Орія",
+          "value": 19435,
+          "sourceCell": "V198"
+        },
+        {
+          "name": "Усурбіль",
+          "value": 6488,
+          "sourceCell": "V199"
+        },
+        {
+          "name": "Сарауц",
+          "value": 23496,
+          "sourceCell": "V200"
+        },
+        {
+          "name": "Сумая",
+          "value": 10160,
+          "sourceCell": "V201"
+        },
+        {
+          "name": "Деба",
+          "value": 5362,
+          "sourceCell": "V202"
+        },
+        {
+          "name": "Ельгойбар",
+          "value": 11705,
+          "sourceCell": "V203"
+        },
+        {
+          "name": "Ейбар",
+          "value": 27484,
+          "sourceCell": "V204"
+        },
+        {
+          "name": "Аморебієта-Ечано",
+          "value": 19660,
+          "sourceCell": "V205"
+        },
+        {
+          "name": "Гальдакао",
+          "value": 24776,
+          "sourceCell": "V206"
+        },
+        {
+          "name": "Басаурі",
+          "value": 40274,
+          "sourceCell": "V207"
+        },
+        {
+          "name": "Аррігорріага",
+          "value": 11939,
+          "sourceCell": "V208"
+        },
+        {
+          "name": "Більбао",
+          "value": null,
+          "sourceCell": "V209"
+        },
+        {
+          "name": "Баракальдо",
+          "value": 103084,
+          "sourceCell": "V210"
+        },
+        {
+          "name": "Ортуелья",
+          "value": 8735,
+          "sourceCell": "V211"
+        },
+        {
+          "name": "Сантурці",
+          "value": 46442,
+          "sourceCell": "V212"
+        },
+        {
+          "name": "Кастро-Урдіалес",
+          "value": 33450,
+          "sourceCell": "V213"
+        },
+        {
+          "name": "Ларедо",
+          "value": 10698,
+          "sourceCell": "V214"
+        },
+        {
+          "name": "Коліндрес",
+          "value": 8570,
+          "sourceCell": "V215"
+        },
+        {
+          "name": "Сантандер",
+          "value": null,
+          "sourceCell": "V216"
+        },
+        {
+          "name": "Торрелавега",
+          "value": 51668,
+          "sourceCell": "V217"
+        },
+        {
+          "name": "Кабесон-де-ла-Саль",
+          "value": 8226,
+          "sourceCell": "V218"
+        },
+        {
+          "name": "Сан-Вісенте-де-ла-Баркера",
+          "value": 3995,
+          "sourceCell": "V219"
+        },
+        {
+          "name": "Льянес",
+          "value": 13486,
+          "sourceCell": "V220"
+        },
+        {
+          "name": "Рібадеселья",
+          "value": 5591,
+          "sourceCell": "V221"
+        },
+        {
+          "name": "Колунга",
+          "value": 3143,
+          "sourceCell": "V222"
+        },
+        {
+          "name": "Вільявісьйоса",
+          "value": 15379,
+          "sourceCell": "V223"
+        },
+        {
+          "name": "Хіхон",
+          "value": null,
+          "sourceCell": "V224"
+        },
+        {
+          "name": "Пола-де-Сьєро",
+          "value": 12788,
+          "sourceCell": "V225"
+        },
+        {
+          "name": "Овєдо",
+          "value": null,
+          "sourceCell": "V226"
+        },
+        {
+          "name": "М'єрес",
+          "value": 36373,
+          "sourceCell": "V227"
+        },
+        {
+          "name": "Пола-де-Лена",
+          "value": 10382,
+          "sourceCell": "V228"
+        },
+        {
+          "name": "Леон",
+          "value": null,
+          "sourceCell": "V229"
+        },
+        {
+          "name": "Пуебла-де-Санабрія",
+          "value": 1378,
+          "sourceCell": "V230"
+        },
+        {
+          "name": "Верін",
+          "value": 13956,
+          "sourceCell": "V231"
+        },
+        {
+          "name": "Відагу",
+          "value": 1200,
+          "sourceCell": "V232"
+        },
+        {
+          "name": "Віла-Поука-де-Агіар",
+          "value": 11794,
+          "sourceCell": "V233"
+        },
+        {
+          "name": "Серва",
+          "value": 1100,
+          "sourceCell": "V234"
+        },
+        {
+          "name": "Арку-де-Баульє",
+          "value": 1950,
+          "sourceCell": "V235"
+        },
+        {
+          "name": "Понте",
+          "value": 6687,
+          "sourceCell": "V236"
+        },
+        {
+          "name": "Бріту",
+          "value": 4774,
+          "sourceCell": "V237"
+        },
+        {
+          "name": "Брага",
+          "value": null,
+          "sourceCell": "V238"
+        },
+        {
+          "name": "Санту-Тірсу",
+          "value": 26959,
+          "sourceCell": "V239"
+        },
+        {
+          "name": "Ермезінде",
+          "value": 38570,
+          "sourceCell": "V240"
+        },
+        {
+          "name": "Агуаш-Санташ",
+          "value": 26632,
+          "sourceCell": "V241"
+        },
+        {
+          "name": "Порту",
+          "value": null,
+          "sourceCell": "V242"
+        },
+        {
+          "name": "Педрозу",
+          "value": 18409,
+          "sourceCell": "V243"
+        },
+        {
+          "name": "Перозіню",
+          "value": 6142,
+          "sourceCell": "V244"
+        },
+        {
+          "name": "Гріжо",
+          "value": 10400,
+          "sourceCell": "V245"
+        },
+        {
+          "name": "Ногейра-да-Режедора",
+          "value": 5723,
+          "sourceCell": "V246"
+        },
+        {
+          "name": "Мозелуш",
+          "value": 7297,
+          "sourceCell": "V247"
+        },
+        {
+          "name": "Ріу-Меан",
+          "value": 4813,
+          "sourceCell": "V248"
+        },
+        {
+          "name": "Сан-Жуан-де-Вер",
+          "value": 11026,
+          "sourceCell": "V249"
+        },
+        {
+          "name": "Санта-Марія-да-Фейра",
+          "value": 39576,
+          "sourceCell": "V250"
+        },
+        {
+          "name": "Валега",
+          "value": 6474,
+          "sourceCell": "V251"
+        },
+        {
+          "name": "Аванка",
+          "value": 5732,
+          "sourceCell": "V252"
+        },
+        {
+          "name": "Лоурейру",
+          "value": 3638,
+          "sourceCell": "V253"
+        },
+        {
+          "name": "Салреу",
+          "value": 3673,
+          "sourceCell": "V254"
+        },
+        {
+          "name": "Бранка",
+          "value": 5427,
+          "sourceCell": "V255"
+        },
+        {
+          "name": "Анжежа",
+          "value": 1875,
+          "sourceCell": "V256"
+        },
+        {
+          "name": "Касія",
+          "value": 6830,
+          "sourceCell": "V257"
+        },
+        {
+          "name": "Авейру",
+          "value": null,
+          "sourceCell": "V258"
+        },
+        {
+          "name": "Ейшу",
+          "value": 6159,
+          "sourceCell": "V259"
+        },
+        {
+          "name": "Олівейріня",
+          "value": 4734,
+          "sourceCell": "V260"
+        },
+        {
+          "name": "Оян",
+          "value": 7862,
+          "sourceCell": "V261"
+        },
+        {
+          "name": "Олівейра-ду-Байрру",
+          "value": 25698,
+          "sourceCell": "V262"
+        },
+        {
+          "name": "Тавейру",
+          "value": 2300,
+          "sourceCell": "V263"
+        },
+        {
+          "name": "Коїмбра",
+          "value": null,
+          "sourceCell": "V264"
+        },
+        {
+          "name": "Соре",
+          "value": 17493,
+          "sourceCell": "V265"
+        },
+        {
+          "name": "Помбал",
+          "value": 11890,
+          "sourceCell": "V266"
+        },
+        {
+          "name": "Лейрія",
+          "value": null,
+          "sourceCell": "V267"
+        },
+        {
+          "name": "Каранґежейра",
+          "value": 4331,
+          "sourceCell": "V268"
+        },
+        {
+          "name": "Санта-Катаріна-да-Серра",
+          "value": 3200,
+          "sourceCell": "V269"
+        },
+        {
+          "name": "Фатіма",
+          "value": null,
+          "sourceCell": "V270"
+        },
+        {
+          "name": "Мінде",
+          "value": 2908,
+          "sourceCell": "V271"
+        },
+        {
+          "name": "Віла-Шан-де-Оріке",
+          "value": 2469,
+          "sourceCell": "V272"
+        },
+        {
+          "name": "Понтевел",
+          "value": 4360,
+          "sourceCell": "V273"
+        },
+        {
+          "name": "Авейраш-де-Сіма",
+          "value": 4669,
+          "sourceCell": "V274"
+        },
+        {
+          "name": "Азамбужа",
+          "value": 22755,
+          "sourceCell": "V275"
+        },
+        {
+          "name": "Віла-Нова-да-Раїня",
+          "value": 900,
+          "sourceCell": "V276"
+        },
+        {
+          "name": "Каррегаду",
+          "value": 9000,
+          "sourceCell": "V277"
+        },
+        {
+          "name": "Каштаньєйра-ду-Рібатежу",
+          "value": 7954,
+          "sourceCell": "V278"
+        },
+        {
+          "name": "Віла-Франка-де-Шіра",
+          "value": 16270,
+          "sourceCell": "V279"
+        },
+        {
+          "name": "Аландра",
+          "value": 6000,
+          "sourceCell": "V280"
+        },
+        {
+          "name": "Собраліню",
+          "value": 4500,
+          "sourceCell": "V281"
+        },
+        {
+          "name": "Алверка-ду-Рібатежу",
+          "value": 30930,
+          "sourceCell": "V282"
+        },
+        {
+          "name": "Форте-да-Каза",
+          "value": 10900,
+          "sourceCell": "V283"
+        },
+        {
+          "name": "Віалонга",
+          "value": 21258,
+          "sourceCell": "V284"
+        },
+        {
+          "name": "Повуа-де-Санта-Ірія",
+          "value": 29710,
+          "sourceCell": "V285"
+        },
+        {
+          "name": "Санта-Ірія-де-Азоя",
+          "value": 18240,
+          "sourceCell": "V286"
+        },
+        {
+          "name": "Сан-Жуан-да-Талья",
+          "value": 17000,
+          "sourceCell": "V287"
+        },
+        {
+          "name": "Бобадела",
+          "value": 8500,
+          "sourceCell": "V288"
+        },
+        {
+          "name": "Сакавень",
+          "value": 24672,
+          "sourceCell": "V289"
+        },
+        {
+          "name": "Мошкавіде",
+          "value": 12000,
+          "sourceCell": "V290"
+        },
+        {
+          "name": "Лісабон",
+          "value": null,
+          "sourceCell": "V291"
+        }
+      ]
+    },
+    {
+      "routeId": 11,
+      "routeName": "Неаполь",
+      "updated": "2026-11-23",
+      "source": "https://docs.google.com/spreadsheets/d/1i-dp1bp8Hqr_IBw3opCjsp_LGb0fm8q5ny9GO3Esj1A/edit?gid=1210030193",
+      "columnHeader": "Неаполь_населення",
+      "cities": [
+        {
+          "name": "Мішкольц",
+          "value": 141440,
+          "sourceCell": "X4"
+        },
+        {
+          "name": "Устрики Долішні",
+          "value": 8150,
+          "sourceCell": "X5"
+        },
+        {
+          "name": "Гросупле",
+          "value": 7703,
+          "sourceCell": "X6"
+        },
+        {
+          "name": "Ґіралтовце",
+          "value": 3920,
+          "sourceCell": "X7"
+        },
+        {
+          "name": "Ерд",
+          "value": 71495,
+          "sourceCell": "X8"
+        },
+        {
+          "name": "Риманів",
+          "value": 3456,
+          "sourceCell": "X9"
+        },
+        {
+          "name": "Галастелек",
+          "value": 12084,
+          "sourceCell": "X10"
+        },
+        {
+          "name": "Пряшів",
+          "value": null,
+          "sourceCell": "X11"
+        },
+        {
+          "name": "Ґьонц",
+          "value": 1870,
+          "sourceCell": "X12"
+        },
+        {
+          "name": "Секешфегервар",
+          "value": 95241,
+          "sourceCell": "X13"
+        },
+        {
+          "name": "Вараждин",
+          "value": 43782,
+          "sourceCell": "X14"
+        },
+        {
+          "name": "Вараждинське Топлиці",
+          "value": 5537,
+          "sourceCell": "X15"
+        },
+        {
+          "name": "Замарді",
+          "value": 2583,
+          "sourceCell": "X16"
+        },
+        {
+          "name": "Маглод",
+          "value": 12303,
+          "sourceCell": "X17"
+        },
+        {
+          "name": "Енч",
+          "value": 5962,
+          "sourceCell": "X18"
+        },
+        {
+          "name": "Івонич Здруй",
+          "value": 1494,
+          "sourceCell": "X19"
+        },
+        {
+          "name": "Логатець",
+          "value": 9752,
+          "sourceCell": "X20"
+        },
+        {
+          "name": "Ново Место",
+          "value": 24183,
+          "sourceCell": "X21"
+        },
+        {
+          "name": "Веленце",
+          "value": 7930,
+          "sourceCell": "X22"
+        },
+        {
+          "name": "Дукля",
+          "value": 1904,
+          "sourceCell": "X23"
+        },
+        {
+          "name": "Самобор",
+          "value": 37435,
+          "sourceCell": "X24"
+        },
+        {
+          "name": "Дьяль",
+          "value": 24267,
+          "sourceCell": "X25"
+        },
+        {
+          "name": "Печел",
+          "value": 17368,
+          "sourceCell": "X26"
+        },
+        {
+          "name": "Постойна",
+          "value": 9605,
+          "sourceCell": "X27"
+        },
+        {
+          "name": "Врхніка",
+          "value": 8969,
+          "sourceCell": "X28"
+        },
+        {
+          "name": "Сесвете",
+          "value": 55313,
+          "sourceCell": "X29"
+        },
+        {
+          "name": "Асод",
+          "value": 6096,
+          "sourceCell": "X30"
+        },
+        {
+          "name": "Емед",
+          "value": 4715,
+          "sourceCell": "X31"
+        },
+        {
+          "name": "Будапешт",
+          "value": null,
+          "sourceCell": "X32"
+        },
+        {
+          "name": "Юллє",
+          "value": 12693,
+          "sourceCell": "X33"
+        },
+        {
+          "name": "Любляна",
+          "value": null,
+          "sourceCell": "X34"
+        },
+        {
+          "name": "Онга",
+          "value": 4800,
+          "sourceCell": "X35"
+        },
+        {
+          "name": "Сянік",
+          "value": 33488,
+          "sourceCell": "X36"
+        },
+        {
+          "name": "Ньєкладгаза",
+          "value": 5040,
+          "sourceCell": "X37"
+        },
+        {
+          "name": "Гардонь",
+          "value": 13795,
+          "sourceCell": "X38"
+        },
+        {
+          "name": "Львів",
+          "value": null,
+          "sourceCell": "X39"
+        },
+        {
+          "name": "Мезекевешд",
+          "value": 15413,
+          "sourceCell": "X40"
+        },
+        {
+          "name": "Сежана",
+          "value": 6037,
+          "sourceCell": "X41"
+        },
+        {
+          "name": "Діошд",
+          "value": 11693,
+          "sourceCell": "X42"
+        },
+        {
+          "name": "Надьканіжа",
+          "value": 42042,
+          "sourceCell": "X43"
+        },
+        {
+          "name": "Кошице",
+          "value": 222286,
+          "sourceCell": "X44"
+        },
+        {
+          "name": "Мартонвашар",
+          "value": 5913,
+          "sourceCell": "X45"
+        },
+        {
+          "name": "Загір'я",
+          "value": 4809,
+          "sourceCell": "X46"
+        },
+        {
+          "name": "Загреб",
+          "value": null,
+          "sourceCell": "X47"
+        },
+        {
+          "name": "Шіофок",
+          "value": 23806,
+          "sourceCell": "X48"
+        },
+        {
+          "name": "Лісько",
+          "value": 4978,
+          "sourceCell": "X49"
+        },
+        {
+          "name": "Свята Неділя",
+          "value": 18221,
+          "sourceCell": "X50"
+        },
+        {
+          "name": "Польгарді",
+          "value": 6543,
+          "sourceCell": "X51"
+        },
+        {
+          "name": "Дунахарасті",
+          "value": 23700,
+          "sourceCell": "X52"
+        },
+        {
+          "name": "Летеньє",
+          "value": 3628,
+          "sourceCell": "X53"
+        },
+        {
+          "name": "Балатонфельдвар",
+          "value": 2246,
+          "sourceCell": "X54"
+        },
+        {
+          "name": "Кіштарча",
+          "value": 13554,
+          "sourceCell": "X55"
+        },
+        {
+          "name": "Вішня-Гора",
+          "value": 1090,
+          "sourceCell": "X56"
+        },
+        {
+          "name": "Фоньод",
+          "value": 4903,
+          "sourceCell": "X57"
+        },
+        {
+          "name": "Керепеш",
+          "value": 11175,
+          "sourceCell": "X58"
+        },
+        {
+          "name": "Хатван",
+          "value": 19505,
+          "sourceCell": "X59"
+        },
+        {
+          "name": "Кросно",
+          "value": 43274,
+          "sourceCell": "X60"
+        },
+        {
+          "name": "Сіксо",
+          "value": 5340,
+          "sourceCell": "X61"
+        },
+        {
+          "name": "Новий Мароф",
+          "value": 11795,
+          "sourceCell": "X62"
+        },
+        {
+          "name": "Светий Іван-Зелина",
+          "value": 14602,
+          "sourceCell": "X63"
+        },
+        {
+          "name": "Балатонлелле",
+          "value": 4808,
+          "sourceCell": "X64"
+        },
+        {
+          "name": "Фюзешабонь",
+          "value": 7048,
+          "sourceCell": "X65"
+        },
+        {
+          "name": "Опічина",
+          "value": 6000,
+          "sourceCell": "X66"
+        },
+        {
+          "name": "Будаерш",
+          "value": 29291,
+          "sourceCell": "X67"
+        },
+        {
+          "name": "Свидник",
+          "value": 9500,
+          "sourceCell": "X68"
+        },
+        {
+          "name": "Брежице",
+          "value": 6843,
+          "sourceCell": "X69"
+        },
+        {
+          "name": "Велика Гориця",
+          "value": 61075,
+          "sourceCell": "X70"
+        },
+        {
+          "name": "Фельшожольца",
+          "value": 6345,
+          "sourceCell": "X71"
+        },
+        {
+          "name": "Терекбалінт",
+          "value": 14948,
+          "sourceCell": "X72"
+        },
+        {
+          "name": "Требне",
+          "value": 3927,
+          "sourceCell": "X73"
+        },
+        {
+          "name": "Гьодьолле",
+          "value": 32410,
+          "sourceCell": "X74"
+        },
+        {
+          "name": "Алшожольца",
+          "value": 5518,
+          "sourceCell": "X75"
+        },
+        {
+          "name": "Вечеш",
+          "value": 21379,
+          "sourceCell": "X76"
+        },
+        {
+          "name": "Балатонбоглар",
+          "value": 5215,
+          "sourceCell": "X77"
+        },
+        {
+          "name": "Мезекерестеш",
+          "value": 3379,
+          "sourceCell": "X78"
+        },
+        {
+          "name": "Трієст",
+          "value": null,
+          "sourceCell": "X79"
+        },
+        {
+          "name": "Сігетсентміклош",
+          "value": 40132,
+          "sourceCell": "X80"
+        },
+        {
+          "name": "Просекко",
+          "value": 1000,
+          "sourceCell": "X81"
+        },
+        {
+          "name": "Санта-Кроче",
+          "value": 800,
+          "sourceCell": "X82"
+        },
+        {
+          "name": "Аурізіна",
+          "value": 1300,
+          "sourceCell": "X83"
+        },
+        {
+          "name": "Сістіана",
+          "value": 1100,
+          "sourceCell": "X84"
+        },
+        {
+          "name": "Монфальконе",
+          "value": 31219,
+          "sourceCell": "X85"
+        },
+        {
+          "name": "Ронкі-дей-Леджонарі",
+          "value": 11871,
+          "sourceCell": "X86"
+        },
+        {
+          "name": "Пальманова",
+          "value": 5280,
+          "sourceCell": "X87"
+        },
+        {
+          "name": "Латізана",
+          "value": 13181,
+          "sourceCell": "X88"
+        },
+        {
+          "name": "Портогруаро",
+          "value": null,
+          "sourceCell": "X89"
+        },
+        {
+          "name": "Сан-Стіно-ді-Ліветца",
+          "value": 12726,
+          "sourceCell": "X90"
+        },
+        {
+          "name": "Казале-суль-Сіле",
+          "value": 13092,
+          "sourceCell": "X91"
+        },
+        {
+          "name": "Маркон",
+          "value": 17664,
+          "sourceCell": "X92"
+        },
+        {
+          "name": "Мольяно-Венето",
+          "value": 28298,
+          "sourceCell": "X93"
+        },
+        {
+          "name": "Фаваро-Венето",
+          "value": 23000,
+          "sourceCell": "X94"
+        },
+        {
+          "name": "Венеція (Местре)",
+          "value": null,
+          "sourceCell": "X95"
+        },
+        {
+          "name": "Венеція",
+          "value": 249385,
+          "sourceCell": "X96"
+        },
+        {
+          "name": "Маргера",
+          "value": 27000,
+          "sourceCell": "X97"
+        },
+        {
+          "name": "Спінеа",
+          "value": 27933,
+          "sourceCell": "X98"
+        },
+        {
+          "name": "Мірано",
+          "value": 27114,
+          "sourceCell": "X99"
+        },
+        {
+          "name": "Доло",
+          "value": 14993,
+          "sourceCell": "X100"
+        },
+        {
+          "name": "Пʼяніґа",
+          "value": 12305,
+          "sourceCell": "X101"
+        },
+        {
+          "name": "Віґонца",
+          "value": 23465,
+          "sourceCell": "X102"
+        },
+        {
+          "name": "Новента-Падована",
+          "value": 11268,
+          "sourceCell": "X103"
+        },
+        {
+          "name": "Падуя",
+          "value": null,
+          "sourceCell": "X104"
+        },
+        {
+          "name": "Понте-Сан-Нікколо",
+          "value": 13150,
+          "sourceCell": "X105"
+        },
+        {
+          "name": "Альбіньязего",
+          "value": 27601,
+          "sourceCell": "X106"
+        },
+        {
+          "name": "Абано-Терме",
+          "value": 20479,
+          "sourceCell": "X107"
+        },
+        {
+          "name": "Монтегротто-Терме",
+          "value": 11628,
+          "sourceCell": "X108"
+        },
+        {
+          "name": "Монселіче",
+          "value": 17042,
+          "sourceCell": "X109"
+        },
+        {
+          "name": "Ровіго",
+          "value": 50052,
+          "sourceCell": "X110"
+        },
+        {
+          "name": "Оккьобелло",
+          "value": 12072,
+          "sourceCell": "X111"
+        },
+        {
+          "name": "Феррара",
+          "value": null,
+          "sourceCell": "X112"
+        },
+        {
+          "name": "Гранароло-дель-Емілія",
+          "value": 13189,
+          "sourceCell": "X113"
+        },
+        {
+          "name": "Кастель-Маджоре",
+          "value": 18454,
+          "sourceCell": "X114"
+        },
+        {
+          "name": "Болонья",
+          "value": null,
+          "sourceCell": "X115"
+        },
+        {
+          "name": "Дзола-Предоза",
+          "value": 19539,
+          "sourceCell": "X116"
+        },
+        {
+          "name": "Казалеккьо-ді-Рено",
+          "value": 35342,
+          "sourceCell": "X117"
+        },
+        {
+          "name": "Сассо-Марконі",
+          "value": 14777,
+          "sourceCell": "X118"
+        },
+        {
+          "name": "Барберіно-ді-Муджелло",
+          "value": 10981,
+          "sourceCell": "X119"
+        },
+        {
+          "name": "Прато",
+          "value": 198327,
+          "sourceCell": "X120"
+        },
+        {
+          "name": "Каленцано",
+          "value": 18008,
+          "sourceCell": "X121"
+        },
+        {
+          "name": "Сесто-Фьорентіно",
+          "value": 49237,
+          "sourceCell": "X122"
+        },
+        {
+          "name": "Кампі-Бізенціо",
+          "value": 47435,
+          "sourceCell": "X123"
+        },
+        {
+          "name": "Ластра-а-Сінья",
+          "value": 19880,
+          "sourceCell": "X124"
+        },
+        {
+          "name": "Скандіччі",
+          "value": 49135,
+          "sourceCell": "X125"
+        },
+        {
+          "name": "Імпрунета",
+          "value": 14186,
+          "sourceCell": "X126"
+        },
+        {
+          "name": "Флоренція",
+          "value": null,
+          "sourceCell": "X127"
+        },
+        {
+          "name": "Баньйо-а-Ріполі",
+          "value": 24806,
+          "sourceCell": "X128"
+        },
+        {
+          "name": "Фільїне-Вальдарно",
+          "value": 17136,
+          "sourceCell": "X129"
+        },
+        {
+          "name": "Сан-Джованні-Вальдарно",
+          "value": 16572,
+          "sourceCell": "X130"
+        },
+        {
+          "name": "Терранова-Браччоліні",
+          "value": 12133,
+          "sourceCell": "X131"
+        },
+        {
+          "name": "Монтеварки",
+          "value": 24112,
+          "sourceCell": "X132"
+        },
+        {
+          "name": "Ареццо",
+          "value": null,
+          "sourceCell": "X133"
+        },
+        {
+          "name": "Сіналунга",
+          "value": 12115,
+          "sourceCell": "X134"
+        },
+        {
+          "name": "Кʼюзі",
+          "value": 8068,
+          "sourceCell": "X135"
+        },
+        {
+          "name": "Орвʼєто",
+          "value": 18924,
+          "sourceCell": "X136"
+        },
+        {
+          "name": "Фʼяно-Романо",
+          "value": 16893,
+          "sourceCell": "X137"
+        },
+        {
+          "name": "Монтеротондо",
+          "value": 41185,
+          "sourceCell": "X138"
+        },
+        {
+          "name": "Ментана",
+          "value": 22615,
+          "sourceCell": "X139"
+        },
+        {
+          "name": "Фонте-Нуова",
+          "value": 32787,
+          "sourceCell": "X140"
+        },
+        {
+          "name": "Гвідонія",
+          "value": 89114,
+          "sourceCell": "X141"
+        },
+        {
+          "name": "Тіволі-Терме",
+          "value": 15000,
+          "sourceCell": "X142"
+        },
+        {
+          "name": "Віллянова",
+          "value": 25000,
+          "sourceCell": "X143"
+        },
+        {
+          "name": "Рим",
+          "value": null,
+          "sourceCell": "X144"
+        },
+        {
+          "name": "Дзагароло",
+          "value": 18963,
+          "sourceCell": "X145"
+        },
+        {
+          "name": "Сан-Чезарео",
+          "value": 16383,
+          "sourceCell": "X146"
+        },
+        {
+          "name": "Рокка-Пріора",
+          "value": 12130,
+          "sourceCell": "X147"
+        },
+        {
+          "name": "Вальмонтоне",
+          "value": 15654,
+          "sourceCell": "X148"
+        },
+        {
+          "name": "Артена",
+          "value": 13676,
+          "sourceCell": "X149"
+        },
+        {
+          "name": "Коллеферро",
+          "value": 20381,
+          "sourceCell": "X150"
+        },
+        {
+          "name": "Ананьї",
+          "value": 20581,
+          "sourceCell": "X151"
+        },
+        {
+          "name": "Ферентіно",
+          "value": 19864,
+          "sourceCell": "X152"
+        },
+        {
+          "name": "Фрозіноне",
+          "value": 42763,
+          "sourceCell": "X153"
+        },
+        {
+          "name": "Чеккано",
+          "value": 21869,
+          "sourceCell": "X154"
+        },
+        {
+          "name": "Понтекорво",
+          "value": 12092,
+          "sourceCell": "X155"
+        },
+        {
+          "name": "Кассіно",
+          "value": 34627,
+          "sourceCell": "X156"
+        },
+        {
+          "name": "Теано",
+          "value": 10951,
+          "sourceCell": "X157"
+        },
+        {
+          "name": "Капуя",
+          "value": 18017,
+          "sourceCell": "X158"
+        },
+        {
+          "name": "Санта-Марія-Капуя-Ветере",
+          "value": 32055,
+          "sourceCell": "X159"
+        },
+        {
+          "name": "Сан-Пріско",
+          "value": 12094,
+          "sourceCell": "X160"
+        },
+        {
+          "name": "Мачерата-Кампанія",
+          "value": 10072,
+          "sourceCell": "X161"
+        },
+        {
+          "name": "Казаджове",
+          "value": 12833,
+          "sourceCell": "X162"
+        },
+        {
+          "name": "Казерта",
+          "value": null,
+          "sourceCell": "X163"
+        },
+        {
+          "name": "Сан-Нікола-ла-Страда",
+          "value": 21842,
+          "sourceCell": "X164"
+        },
+        {
+          "name": "Маддалоні",
+          "value": 36538,
+          "sourceCell": "X165"
+        },
+        {
+          "name": "Марчаніце",
+          "value": 38044,
+          "sourceCell": "X166"
+        },
+        {
+          "name": "Орта-ді-Ателла",
+          "value": 27454,
+          "sourceCell": "X167"
+        },
+        {
+          "name": "Кайвано",
+          "value": 35886,
+          "sourceCell": "X168"
+        },
+        {
+          "name": "Фраттаміноре",
+          "value": 15412,
+          "sourceCell": "X169"
+        },
+        {
+          "name": "Ачерра",
+          "value": 58585,
+          "sourceCell": "X170"
+        },
+        {
+          "name": "Кріспано",
+          "value": 11566,
+          "sourceCell": "X171"
+        },
+        {
+          "name": "Кардіто",
+          "value": 21434,
+          "sourceCell": "X172"
+        },
+        {
+          "name": "Фраттамаджоре",
+          "value": 28677,
+          "sourceCell": "X173"
+        },
+        {
+          "name": "Афраґола",
+          "value": 61581,
+          "sourceCell": "X174"
+        },
+        {
+          "name": "Арцано",
+          "value": 31613,
+          "sourceCell": "X175"
+        },
+        {
+          "name": "Казальнуово-ді-Наполі",
+          "value": 46663,
+          "sourceCell": "X176"
+        },
+        {
+          "name": "Казорія",
+          "value": 73257,
+          "sourceCell": "X177"
+        },
+        {
+          "name": "Казаваторе",
+          "value": 18244,
+          "sourceCell": "X178"
+        },
+        {
+          "name": "Вола",
+          "value": 25921,
+          "sourceCell": "X179"
+        },
+        {
+          "name": "Черкола",
+          "value": 16702,
+          "sourceCell": "X180"
+        },
+        {
+          "name": "Сан-Джорджо-а-Кремано",
+          "value": 41585,
+          "sourceCell": "X181"
+        },
+        {
+          "name": "Портічі",
+          "value": 51213,
+          "sourceCell": "X182"
+        },
+        {
+          "name": "Неаполь",
+          "value": null,
+          "sourceCell": "X183"
+        }
+      ]
+    },
+    {
+      "routeId": 12,
+      "routeName": "Женева",
+      "updated": "2026-11-23",
+      "source": "https://docs.google.com/spreadsheets/d/1i-dp1bp8Hqr_IBw3opCjsp_LGb0fm8q5ny9GO3Esj1A/edit?gid=1210030193",
+      "columnHeader": "Женева_населення",
+      "cities": [
+        {
+          "name": "Тшебіня",
+          "value": 18121,
+          "sourceCell": "Z4"
+        },
+        {
+          "name": "Перемишль",
+          "value": null,
+          "sourceCell": "Z5"
+        },
+        {
+          "name": "Горжовіце",
+          "value": 8245,
+          "sourceCell": "Z6"
+        },
+        {
+          "name": "Бжеско",
+          "value": 15738,
+          "sourceCell": "Z7"
+        },
+        {
+          "name": "Вроцлав",
+          "value": null,
+          "sourceCell": "Z8"
+        },
+        {
+          "name": "Жешув",
+          "value": 199436,
+          "sourceCell": "Z9"
+        },
+        {
+          "name": "Прушкув",
+          "value": 65936,
+          "sourceCell": "Z10"
+        },
+        {
+          "name": "Бохня",
+          "value": 28187,
+          "sourceCell": "Z11"
+        },
+        {
+          "name": "Величка",
+          "value": 28485,
+          "sourceCell": "Z12"
+        },
+        {
+          "name": "Єленя-Ґура",
+          "value": null,
+          "sourceCell": "Z13"
+        },
+        {
+          "name": "Баков-над-Їзероу",
+          "value": 5355,
+          "sourceCell": "Z14"
+        },
+        {
+          "name": "Космоноси",
+          "value": 5247,
+          "sourceCell": "Z15"
+        },
+        {
+          "name": "Гаррахов",
+          "value": 1388,
+          "sourceCell": "Z16"
+        },
+        {
+          "name": "Глівіце",
+          "value": 166942,
+          "sourceCell": "Z17"
+        },
+        {
+          "name": "Краків",
+          "value": null,
+          "sourceCell": "Z18"
+        },
+        {
+          "name": "Глогув-Малопольський",
+          "value": 11112,
+          "sourceCell": "Z19"
+        },
+        {
+          "name": "Рокицани",
+          "value": 14381,
+          "sourceCell": "Z20"
+        },
+        {
+          "name": "Бероун",
+          "value": 21744,
+          "sourceCell": "Z21"
+        },
+        {
+          "name": "Болькув",
+          "value": 4523,
+          "sourceCell": "Z22"
+        },
+        {
+          "name": "Дембиця",
+          "value": 42223,
+          "sourceCell": "Z23"
+        },
+        {
+          "name": "Хинє",
+          "value": 5168,
+          "sourceCell": "Z24"
+        },
+        {
+          "name": "Лесьниця",
+          "value": 2505,
+          "sourceCell": "Z25"
+        },
+        {
+          "name": "Кнурув",
+          "value": 34919,
+          "sourceCell": "Z26"
+        },
+        {
+          "name": "Старий Плзенець",
+          "value": 5290,
+          "sourceCell": "Z27"
+        },
+        {
+          "name": "Мито",
+          "value": 1640,
+          "sourceCell": "Z28"
+        },
+        {
+          "name": "Брандіс-над-Лабем-Стара-Болеслав",
+          "value": 20313,
+          "sourceCell": "Z29"
+        },
+        {
+          "name": "Хожув",
+          "value": 98418,
+          "sourceCell": "Z30"
+        },
+        {
+          "name": "Явожно",
+          "value": 85253,
+          "sourceCell": "Z31"
+        },
+        {
+          "name": "Левін Бжеський",
+          "value": 5485,
+          "sourceCell": "Z32"
+        },
+        {
+          "name": "Сосніцовіце",
+          "value": 1968,
+          "sourceCell": "Z33"
+        },
+        {
+          "name": "Збірог",
+          "value": 2500,
+          "sourceCell": "Z34"
+        },
+        {
+          "name": "Альверня",
+          "value": 3129,
+          "sourceCell": "Z35"
+        },
+        {
+          "name": "Ланьцут",
+          "value": 17809,
+          "sourceCell": "Z36"
+        },
+        {
+          "name": "Імелін",
+          "value": 9467,
+          "sourceCell": "Z37"
+        },
+        {
+          "name": "Войцешув",
+          "value": 3366,
+          "sourceCell": "Z38"
+        },
+        {
+          "name": "Львів",
+          "value": null,
+          "sourceCell": "Z39"
+        },
+        {
+          "name": "Сосновець",
+          "value": 182971,
+          "sourceCell": "Z40"
+        },
+        {
+          "name": "Плзень",
+          "value": 187928,
+          "sourceCell": "Z41"
+        },
+        {
+          "name": "Немодлін",
+          "value": 5618,
+          "sourceCell": "Z42"
+        },
+        {
+          "name": "Турнов",
+          "value": 14577,
+          "sourceCell": "Z43"
+        },
+        {
+          "name": "Неполоміце",
+          "value": 17572,
+          "sourceCell": "Z44"
+        },
+        {
+          "name": "Стшеґом",
+          "value": 14637,
+          "sourceCell": "Z45"
+        },
+        {
+          "name": "Переворськ",
+          "value": 14354,
+          "sourceCell": "Z46"
+        },
+        {
+          "name": "Прага",
+          "value": null,
+          "sourceCell": "Z47"
+        },
+        {
+          "name": "Шклярська Поремба",
+          "value": 5427,
+          "sourceCell": "Z48"
+        },
+        {
+          "name": "Радимно",
+          "value": 4814,
+          "sourceCell": "Z49"
+        },
+        {
+          "name": "Гостівіце",
+          "value": 9266,
+          "sourceCell": "Z50"
+        },
+        {
+          "name": "Пеховіце",
+          "value": 5601,
+          "sourceCell": "Z51"
+        },
+        {
+          "name": "Гоголін",
+          "value": 6404,
+          "sourceCell": "Z52"
+        },
+        {
+          "name": "Мнїхово-Градіште",
+          "value": 9048,
+          "sourceCell": "Z53"
+        },
+        {
+          "name": "Десна",
+          "value": 2999,
+          "sourceCell": "Z54"
+        },
+        {
+          "name": "Забже",
+          "value": 150780,
+          "sourceCell": "Z55"
+        },
+        {
+          "name": "Здіце",
+          "value": 4125,
+          "sourceCell": "Z56"
+        },
+        {
+          "name": "Железни-Брод",
+          "value": 6043,
+          "sourceCell": "Z57"
+        },
+        {
+          "name": "Руда-Шльонська",
+          "value": 127601,
+          "sourceCell": "Z58"
+        },
+        {
+          "name": "Семяновіце-Шльонські",
+          "value": 62311,
+          "sourceCell": "Z59"
+        },
+        {
+          "name": "Сендзішув-Малопольський",
+          "value": 12472,
+          "sourceCell": "Z60"
+        },
+        {
+          "name": "Кшешовіце",
+          "value": 9722,
+          "sourceCell": "Z61"
+        },
+        {
+          "name": "Млада-Болеслав",
+          "value": null,
+          "sourceCell": "Z62"
+        },
+        {
+          "name": "Бенатки-над-Їзероу",
+          "value": 7879,
+          "sourceCell": "Z63"
+        },
+        {
+          "name": "Смржовка",
+          "value": 3915,
+          "sourceCell": "Z64"
+        },
+        {
+          "name": "Катовіце",
+          "value": null,
+          "sourceCell": "Z65"
+        },
+        {
+          "name": "Нирани",
+          "value": 6991,
+          "sourceCell": "Z66"
+        },
+        {
+          "name": "Вйонзув",
+          "value": 2209,
+          "sourceCell": "Z67"
+        },
+        {
+          "name": "Тарнув",
+          "value": 101177,
+          "sourceCell": "Z68"
+        },
+        {
+          "name": "Рудна",
+          "value": 5560,
+          "sourceCell": "Z69"
+        },
+        {
+          "name": "Челаковіце",
+          "value": 12474,
+          "sourceCell": "Z70"
+        },
+        {
+          "name": "Хшанув",
+          "value": 33193,
+          "sourceCell": "Z71"
+        },
+        {
+          "name": "Конти-Вроцлавські",
+          "value": 7057,
+          "sourceCell": "Z72"
+        },
+        {
+          "name": "Кралув-Двур",
+          "value": 10677,
+          "sourceCell": "Z73"
+        },
+        {
+          "name": "Свентохловіце",
+          "value": 44621,
+          "sourceCell": "Z74"
+        },
+        {
+          "name": "Лібйонж",
+          "value": 15615,
+          "sourceCell": "Z75"
+        },
+        {
+          "name": "Уязд",
+          "value": 1835,
+          "sourceCell": "Z76"
+        },
+        {
+          "name": "Танвальд",
+          "value": 5970,
+          "sourceCell": "Z77"
+        },
+        {
+          "name": "Мисловіце",
+          "value": 70160,
+          "sourceCell": "Z78"
+        },
+        {
+          "name": "Добржани",
+          "value": 6504,
+          "sourceCell": "Z79"
+        },
+        {
+          "name": "Крапковіце",
+          "value": 15031,
+          "sourceCell": "Z80"
+        },
+        {
+          "name": "Кладруби",
+          "value": 1682,
+          "sourceCell": "Z81"
+        },
+        {
+          "name": "Бор",
+          "value": 4889,
+          "sourceCell": "Z82"
+        },
+        {
+          "name": "Пршімда",
+          "value": 1621,
+          "sourceCell": "Z83"
+        },
+        {
+          "name": "Плайштайн",
+          "value": 2321,
+          "sourceCell": "Z84"
+        },
+        {
+          "name": "Фоєнштраус",
+          "value": 7559,
+          "sourceCell": "Z85"
+        },
+        {
+          "name": "Пфраймд",
+          "value": 4965,
+          "sourceCell": "Z86"
+        },
+        {
+          "name": "Набург",
+          "value": 6256,
+          "sourceCell": "Z87"
+        },
+        {
+          "name": "Альтдорф-бай-Нюрнберг",
+          "value": 15527,
+          "sourceCell": "Z88"
+        },
+        {
+          "name": "Фойхт",
+          "value": 13604,
+          "sourceCell": "Z89"
+        },
+        {
+          "name": "Нюрнберг",
+          "value": null,
+          "sourceCell": "Z90"
+        },
+        {
+          "name": "Фюрт",
+          "value": 131344,
+          "sourceCell": "Z91"
+        },
+        {
+          "name": "Вендельштайн",
+          "value": 16410,
+          "sourceCell": "Z92"
+        },
+        {
+          "name": "Шванштеттен",
+          "value": 7146,
+          "sourceCell": "Z93"
+        },
+        {
+          "name": "Реднітцгембах",
+          "value": 6922,
+          "sourceCell": "Z94"
+        },
+        {
+          "name": "Швабах",
+          "value": 40702,
+          "sourceCell": "Z95"
+        },
+        {
+          "name": "Ноєнделлзау",
+          "value": 8074,
+          "sourceCell": "Z96"
+        },
+        {
+          "name": "Гайльсбронн",
+          "value": 9762,
+          "sourceCell": "Z97"
+        },
+        {
+          "name": "Вольфрамс-Ешенбах",
+          "value": 3304,
+          "sourceCell": "Z98"
+        },
+        {
+          "name": "Ансбах",
+          "value": 40554,
+          "sourceCell": "Z99"
+        },
+        {
+          "name": "Герріден",
+          "value": 8241,
+          "sourceCell": "Z100"
+        },
+        {
+          "name": "Лойтерсгаузен",
+          "value": 5606,
+          "sourceCell": "Z101"
+        },
+        {
+          "name": "Кірхберг-ан-дер-Ягст",
+          "value": 4149,
+          "sourceCell": "Z102"
+        },
+        {
+          "name": "Ільсгофен",
+          "value": 7080,
+          "sourceCell": "Z103"
+        },
+        {
+          "name": "Вальденбург",
+          "value": 2987,
+          "sourceCell": "Z104"
+        },
+        {
+          "name": "Ноєнштайн",
+          "value": 6556,
+          "sourceCell": "Z105"
+        },
+        {
+          "name": "Ерінген",
+          "value": 25871,
+          "sourceCell": "Z106"
+        },
+        {
+          "name": "Гайльбронн",
+          "value": null,
+          "sourceCell": "Z107"
+        },
+        {
+          "name": "Вайнсберг",
+          "value": 13406,
+          "sourceCell": "Z108"
+        },
+        {
+          "name": "Бейльштайн",
+          "value": 6326,
+          "sourceCell": "Z109"
+        },
+        {
+          "name": "Гросботвар",
+          "value": 7951,
+          "sourceCell": "Z110"
+        },
+        {
+          "name": "Штайнгайм-ан-дер-Мурр",
+          "value": 11962,
+          "sourceCell": "Z111"
+        },
+        {
+          "name": "Марбах-ам-Неккар",
+          "value": 15348,
+          "sourceCell": "Z112"
+        },
+        {
+          "name": "Фрайберг-ам-Неккар",
+          "value": 15482,
+          "sourceCell": "Z113"
+        },
+        {
+          "name": "Бітігайм-Біссінген",
+          "value": 43354,
+          "sourceCell": "Z114"
+        },
+        {
+          "name": "Там",
+          "value": 12245,
+          "sourceCell": "Z115"
+        },
+        {
+          "name": "Асперг",
+          "value": 13695,
+          "sourceCell": "Z116"
+        },
+        {
+          "name": "Людвігсбург",
+          "value": 93002,
+          "sourceCell": "Z117"
+        },
+        {
+          "name": "Корнвестгайм",
+          "value": 34149,
+          "sourceCell": "Z118"
+        },
+        {
+          "name": "Швіберґінген",
+          "value": 11258,
+          "sourceCell": "Z119"
+        },
+        {
+          "name": "Діцінген",
+          "value": 22551,
+          "sourceCell": "Z120"
+        },
+        {
+          "name": "Герлінген",
+          "value": 18307,
+          "sourceCell": "Z121"
+        },
+        {
+          "name": "Леонберг",
+          "value": 49514,
+          "sourceCell": "Z122"
+        },
+        {
+          "name": "Штутгарт",
+          "value": null,
+          "sourceCell": "Z123"
+        },
+        {
+          "name": "Зіндельфінген",
+          "value": 61428,
+          "sourceCell": "Z124"
+        },
+        {
+          "name": "Реннінген",
+          "value": 18728,
+          "sourceCell": "Z125"
+        },
+        {
+          "name": "Рутесгайм",
+          "value": 11047,
+          "sourceCell": "Z126"
+        },
+        {
+          "name": "Гаймсгайм",
+          "value": 5531,
+          "sourceCell": "Z127"
+        },
+        {
+          "name": "Пфорцгайм",
+          "value": 134422,
+          "sourceCell": "Z128"
+        },
+        {
+          "name": "Вальдбронн",
+          "value": 13799,
+          "sourceCell": "Z129"
+        },
+        {
+          "name": "Карлсруе",
+          "value": null,
+          "sourceCell": "Z130"
+        },
+        {
+          "name": "Райнштеттен",
+          "value": 21233,
+          "sourceCell": "Z131"
+        },
+        {
+          "name": "Еттлінген",
+          "value": 38557,
+          "sourceCell": "Z132"
+        },
+        {
+          "name": "Мальш",
+          "value": 14728,
+          "sourceCell": "Z133"
+        },
+        {
+          "name": "Раштат",
+          "value": 50753,
+          "sourceCell": "Z134"
+        },
+        {
+          "name": "Бюль",
+          "value": 28433,
+          "sourceCell": "Z135"
+        },
+        {
+          "name": "Ахерн",
+          "value": 26873,
+          "sourceCell": "Z136"
+        },
+        {
+          "name": "Ренхен",
+          "value": 7568,
+          "sourceCell": "Z137"
+        },
+        {
+          "name": "Оффенбург",
+          "value": 63437,
+          "sourceCell": "Z138"
+        },
+        {
+          "name": "Еттенгайм",
+          "value": 13670,
+          "sourceCell": "Z139"
+        },
+        {
+          "name": "Гербольцгайм",
+          "value": 10741,
+          "sourceCell": "Z140"
+        },
+        {
+          "name": "Кенцинген",
+          "value": 10829,
+          "sourceCell": "Z141"
+        },
+        {
+          "name": "Ендінген-ам-Кайзерштуль",
+          "value": 10517,
+          "sourceCell": "Z142"
+        },
+        {
+          "name": "Еммендінген",
+          "value": 29530,
+          "sourceCell": "Z143"
+        },
+        {
+          "name": "Гундельфінген",
+          "value": 12146,
+          "sourceCell": "Z144"
+        },
+        {
+          "name": "Фрайбург",
+          "value": null,
+          "sourceCell": "Z145"
+        },
+        {
+          "name": "Бад-Кроцінген",
+          "value": 21620,
+          "sourceCell": "Z146"
+        },
+        {
+          "name": "Ноєнбург-ам-Райн",
+          "value": 12738,
+          "sourceCell": "Z147"
+        },
+        {
+          "name": "Лерах",
+          "value": 51274,
+          "sourceCell": "Z148"
+        },
+        {
+          "name": "Вайль-ам-Райн",
+          "value": 32361,
+          "sourceCell": "Z149"
+        },
+        {
+          "name": "Рієн",
+          "value": 22773,
+          "sourceCell": "Z150"
+        },
+        {
+          "name": "Сен-Луї",
+          "value": 22805,
+          "sourceCell": "Z151"
+        },
+        {
+          "name": "Базель",
+          "value": null,
+          "sourceCell": "Z152"
+        },
+        {
+          "name": "Бірсфельден",
+          "value": 10394,
+          "sourceCell": "Z153"
+        },
+        {
+          "name": "Бінінген",
+          "value": 16241,
+          "sourceCell": "Z154"
+        },
+        {
+          "name": "Мюнхенштайн",
+          "value": 12654,
+          "sourceCell": "Z155"
+        },
+        {
+          "name": "Муттенц",
+          "value": 18305,
+          "sourceCell": "Z156"
+        },
+        {
+          "name": "Праттельн",
+          "value": 16604,
+          "sourceCell": "Z157"
+        },
+        {
+          "name": "Райнфельден (Баден)",
+          "value": 34788,
+          "sourceCell": "Z158"
+        },
+        {
+          "name": "Райнфельден",
+          "value": 14032,
+          "sourceCell": "Z159"
+        },
+        {
+          "name": "Лісталь",
+          "value": 16074,
+          "sourceCell": "Z160"
+        },
+        {
+          "name": "Цюрих",
+          "value": null,
+          "sourceCell": "Z161"
+        },
+        {
+          "name": "Золотурн",
+          "value": 16825,
+          "sourceCell": "Z162"
+        },
+        {
+          "name": "Бургдорф",
+          "value": 17560,
+          "sourceCell": "Z163"
+        },
+        {
+          "name": "Цоллікофен",
+          "value": 11837,
+          "sourceCell": "Z164"
+        },
+        {
+          "name": "Іттіген",
+          "value": 11475,
+          "sourceCell": "Z165"
+        },
+        {
+          "name": "Остермундіген",
+          "value": 18425,
+          "sourceCell": "Z166"
+        },
+        {
+          "name": "Мурі",
+          "value": 13933,
+          "sourceCell": "Z167"
+        },
+        {
+          "name": "Берн",
+          "value": null,
+          "sourceCell": "Z168"
+        },
+        {
+          "name": "Кеніц",
+          "value": 43915,
+          "sourceCell": "Z169"
+        },
+        {
+          "name": "Мюртен",
+          "value": 8278,
+          "sourceCell": "Z170"
+        },
+        {
+          "name": "Паєрн",
+          "value": 10934,
+          "sourceCell": "Z171"
+        },
+        {
+          "name": "Івердон-ле-Бен",
+          "value": 30582,
+          "sourceCell": "Z172"
+        },
+        {
+          "name": "Пюллі",
+          "value": 19526,
+          "sourceCell": "Z173"
+        },
+        {
+          "name": "Лозанна",
+          "value": null,
+          "sourceCell": "Z174"
+        },
+        {
+          "name": "Прійї",
+          "value": 13030,
+          "sourceCell": "Z175"
+        },
+        {
+          "name": "Бюссіньї",
+          "value": 12111,
+          "sourceCell": "Z176"
+        },
+        {
+          "name": "Крісьє",
+          "value": 11098,
+          "sourceCell": "Z177"
+        },
+        {
+          "name": "Ренан",
+          "value": 21787,
+          "sourceCell": "Z178"
+        },
+        {
+          "name": "Екюбльєн",
+          "value": 13742,
+          "sourceCell": "Z179"
+        },
+        {
+          "name": "Морж",
+          "value": 17800,
+          "sourceCell": "Z180"
+        },
+        {
+          "name": "Гланд",
+          "value": 14000,
+          "sourceCell": "Z181"
+        },
+        {
+          "name": "Ньйон",
+          "value": 23754,
+          "sourceCell": "Z182"
+        },
+        {
+          "name": "Дівонн-ле-Бен",
+          "value": 10464,
+          "sourceCell": "Z183"
+        },
+        {
+          "name": "Версуа",
+          "value": 14053,
+          "sourceCell": "Z184"
+        },
+        {
+          "name": "Ферне-Вольтер",
+          "value": 12094,
+          "sourceCell": "Z185"
+        },
+        {
+          "name": "Ле-Гран-Саконне",
+          "value": 12771,
+          "sourceCell": "Z186"
+        },
+        {
+          "name": "Верньє",
+          "value": 38746,
+          "sourceCell": "Z187"
+        },
+        {
+          "name": "Онекс",
+          "value": 19092,
+          "sourceCell": "Z188"
+        },
+        {
+          "name": "Тоне",
+          "value": 16930,
+          "sourceCell": "Z189"
+        },
+        {
+          "name": "Ланси",
+          "value": 37515,
+          "sourceCell": "Z190"
+        },
+        {
+          "name": "Шен-Бужері",
+          "value": 14935,
+          "sourceCell": "Z191"
+        },
+        {
+          "name": "Каруж",
+          "value": 22770,
+          "sourceCell": "Z192"
+        },
+        {
+          "name": "Женева",
+          "value": null,
+          "sourceCell": "Z193"
+        }
+      ]
+    },
+    {
+      "routeId": 13,
+      "routeName": "Свістталь",
+      "updated": "2026-11-23",
+      "source": "https://docs.google.com/spreadsheets/d/1i-dp1bp8Hqr_IBw3opCjsp_LGb0fm8q5ny9GO3Esj1A/edit?gid=1210030193",
+      "columnHeader": "Свістталь_населення",
+      "cities": [
+        {
+          "name": "Краків",
+          "value": null,
+          "sourceCell": "AB4"
+        },
+        {
+          "name": "Білефельд",
+          "value": null,
+          "sourceCell": "AB5"
+        },
+        {
+          "name": "Котбус",
+          "value": null,
+          "sourceCell": "AB6"
+        },
+        {
+          "name": "Дортмунд",
+          "value": null,
+          "sourceCell": "AB7"
+        },
+        {
+          "name": "Дуйсбург",
+          "value": null,
+          "sourceCell": "AB8"
+        },
+        {
+          "name": "Дюссельдорф",
+          "value": null,
+          "sourceCell": "AB9"
+        },
+        {
+          "name": "Берлін",
+          "value": null,
+          "sourceCell": "AB10"
+        },
+        {
+          "name": "Брауншвейг",
+          "value": null,
+          "sourceCell": "AB11"
+        },
+        {
+          "name": "Бонн",
+          "value": null,
+          "sourceCell": "AB12"
+        },
+        {
+          "name": "Легниця",
+          "value": null,
+          "sourceCell": "AB13"
+        },
+        {
+          "name": "Жешув",
+          "value": null,
+          "sourceCell": "AB14"
+        },
+        {
+          "name": "Ессен",
+          "value": null,
+          "sourceCell": "AB15"
+        },
+        {
+          "name": "Вроцлав",
+          "value": null,
+          "sourceCell": "AB16"
+        },
+        {
+          "name": "Катовіце",
+          "value": null,
+          "sourceCell": "AB17"
+        },
+        {
+          "name": "Магдебург",
+          "value": null,
+          "sourceCell": "AB18"
+        },
+        {
+          "name": "Кельн",
+          "value": null,
+          "sourceCell": "AB19"
+        },
+        {
+          "name": "Ганновер",
+          "value": null,
+          "sourceCell": "AB20"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,710 @@
+{
+  "date": "2026-11-16",
+  "summary": {
+    "checked": 55386,
+    "built": 26215,
+    "missing": 29171,
+    "alternative": 0,
+    "gatewayConfirmed": 24588,
+    "native": 510,
+    "failures": [],
+    "scopes": {
+      "Пари карти": {
+        "checked": 10214,
+        "built": 6223,
+        "missing": 3991,
+        "alternative": 0,
+        "gatewayConfirmed": 6043,
+        "native": 170
+      },
+      "Усі пари": {
+        "checked": 17480,
+        "built": 7548,
+        "missing": 9932,
+        "alternative": 0,
+        "gatewayConfirmed": 6968,
+        "native": 170
+      },
+      "Плзень": {
+        "checked": 2024,
+        "built": 612,
+        "missing": 1412,
+        "alternative": 0,
+        "gatewayConfirmed": 612,
+        "native": 0
+      },
+      "Аахен": {
+        "checked": 2392,
+        "built": 1173,
+        "missing": 1219,
+        "alternative": 0,
+        "gatewayConfirmed": 1173,
+        "native": 0
+      },
+      "Бонн": {
+        "checked": 2852,
+        "built": 1428,
+        "missing": 1424,
+        "alternative": 0,
+        "gatewayConfirmed": 1428,
+        "native": 0
+      },
+      "Карлсруе": {
+        "checked": 2484,
+        "built": 1071,
+        "missing": 1413,
+        "alternative": 0,
+        "gatewayConfirmed": 1071,
+        "native": 0
+      },
+      "Ольденбург": {
+        "checked": 1288,
+        "built": 510,
+        "missing": 778,
+        "alternative": 0,
+        "gatewayConfirmed": 510,
+        "native": 0
+      },
+      "Дюссельдорф": {
+        "checked": 1656,
+        "built": 714,
+        "missing": 942,
+        "alternative": 0,
+        "gatewayConfirmed": 714,
+        "native": 0
+      },
+      "Франкфурт": {
+        "checked": 1564,
+        "built": 867,
+        "missing": 697,
+        "alternative": 0,
+        "gatewayConfirmed": 867,
+        "native": 0
+      },
+      "Зальцбург": {
+        "checked": 644,
+        "built": 306,
+        "missing": 338,
+        "alternative": 0,
+        "gatewayConfirmed": 306,
+        "native": 0
+      },
+      "Малага": {
+        "checked": 2208,
+        "built": 1122,
+        "missing": 1086,
+        "alternative": 0,
+        "gatewayConfirmed": 1122,
+        "native": 0
+      },
+      "Мадрид": {
+        "checked": 1840,
+        "built": 867,
+        "missing": 973,
+        "alternative": 0,
+        "gatewayConfirmed": 867,
+        "native": 0
+      },
+      "Лісабон": {
+        "checked": 2300,
+        "built": 1224,
+        "missing": 1076,
+        "alternative": 0,
+        "gatewayConfirmed": 1224,
+        "native": 0
+      },
+      "Неаполь": {
+        "checked": 3312,
+        "built": 816,
+        "missing": 2496,
+        "alternative": 0,
+        "gatewayConfirmed": 816,
+        "native": 0
+      },
+      "Женева": {
+        "checked": 1564,
+        "built": 867,
+        "missing": 697,
+        "alternative": 0,
+        "gatewayConfirmed": 867,
+        "native": 0
+      },
+      "Свістталь": {
+        "checked": 1564,
+        "built": 867,
+        "missing": 697,
+        "alternative": 0,
+        "gatewayConfirmed": 0,
+        "native": 170
+      }
+    }
+  },
+  "byRoute": {
+    "Плзень": {
+      "checked": 2024,
+      "built": 612,
+      "missing": 1412,
+      "alternative": 0,
+      "gatewayConfirmed": 612,
+      "native": 0
+    },
+    "Аахен": {
+      "checked": 2392,
+      "built": 1173,
+      "missing": 1219,
+      "alternative": 0,
+      "gatewayConfirmed": 1173,
+      "native": 0
+    },
+    "Бонн": {
+      "checked": 2852,
+      "built": 1428,
+      "missing": 1424,
+      "alternative": 0,
+      "gatewayConfirmed": 1428,
+      "native": 0
+    },
+    "Карлсруе": {
+      "checked": 2484,
+      "built": 1071,
+      "missing": 1413,
+      "alternative": 0,
+      "gatewayConfirmed": 1071,
+      "native": 0
+    },
+    "Ольденбург": {
+      "checked": 1288,
+      "built": 510,
+      "missing": 778,
+      "alternative": 0,
+      "gatewayConfirmed": 510,
+      "native": 0
+    },
+    "Дюссельдорф": {
+      "checked": 1656,
+      "built": 714,
+      "missing": 942,
+      "alternative": 0,
+      "gatewayConfirmed": 714,
+      "native": 0
+    },
+    "Франкфурт": {
+      "checked": 1564,
+      "built": 867,
+      "missing": 697,
+      "alternative": 0,
+      "gatewayConfirmed": 867,
+      "native": 0
+    },
+    "Зальцбург": {
+      "checked": 644,
+      "built": 306,
+      "missing": 338,
+      "alternative": 0,
+      "gatewayConfirmed": 306,
+      "native": 0
+    },
+    "Малага": {
+      "checked": 2208,
+      "built": 1122,
+      "missing": 1086,
+      "alternative": 0,
+      "gatewayConfirmed": 1122,
+      "native": 0
+    },
+    "Мадрид": {
+      "checked": 1840,
+      "built": 867,
+      "missing": 973,
+      "alternative": 0,
+      "gatewayConfirmed": 867,
+      "native": 0
+    },
+    "Лісабон": {
+      "checked": 2300,
+      "built": 1224,
+      "missing": 1076,
+      "alternative": 0,
+      "gatewayConfirmed": 1224,
+      "native": 0
+    },
+    "Неаполь": {
+      "checked": 3312,
+      "built": 816,
+      "missing": 2496,
+      "alternative": 0,
+      "gatewayConfirmed": 816,
+      "native": 0
+    },
+    "Женева": {
+      "checked": 1564,
+      "built": 867,
+      "missing": 697,
+      "alternative": 0,
+      "gatewayConfirmed": 867,
+      "native": 0
+    },
+    "Свістталь": {
+      "checked": 1564,
+      "built": 867,
+      "missing": 697,
+      "alternative": 0,
+      "gatewayConfirmed": 0,
+      "native": 170
+    }
+  },
+  "samples": [
+    {
+      "route": "Плзень",
+      "from": "Плзень",
+      "to": "Львів",
+      "path": [
+        "Плзень",
+        "Рокицани",
+        "Прага",
+        "Гумполець",
+        "Їглава",
+        "Брно",
+        "Оломоуц",
+        "Острава",
+        "Катовіце",
+        "Краків",
+        "Жешув",
+        "Перемишль",
+        "Львів"
+      ],
+      "status": "schematic_only",
+      "sections": [
+        {
+          "route": 0,
+          "sequence": 1,
+          "start": 0,
+          "end": 11,
+          "reverse": false,
+          "ids": [
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "route": 0,
+          "sequence": null,
+          "start": null,
+          "end": null,
+          "reverse": false,
+          "ids": [
+            0,
+            156
+          ],
+          "gatewayConfirmation": true,
+          "evidenceType": "user_confirmation",
+          "confirmedOn": "2026-11-16",
+          "note": "Користувач підтвердив обов’язковий проїзд через Львів у напрямку з-за кордону. Проміжні заїзди та час прибуття не задані."
+        }
+      ]
+    },
+    {
+      "route": "Бонн",
+      "from": "Бонн",
+      "to": "Одеса",
+      "path": [
+        "Бонн",
+        "Кельн",
+        "Дюссельдорф",
+        "Ессен",
+        "Дортмунд",
+        "Білефельд",
+        "Ганновер",
+        "Магдебург",
+        "Лейпциг",
+        "Берлін",
+        "Дрезден",
+        "Зґожелець",
+        "Легниця",
+        "Вроцлав",
+        "Катовіце",
+        "Краків",
+        "Жешув",
+        "Перемишль",
+        "Львів",
+        "Золочів",
+        "Тернопіль",
+        "Хмельницький",
+        "Вінниця",
+        "Немирів",
+        "Гайсин",
+        "Умань",
+        "Одеса"
+      ],
+      "status": "schematic_only",
+      "sections": [
+        {
+          "route": 2,
+          "sequence": 1,
+          "start": 0,
+          "end": 17,
+          "reverse": false,
+          "ids": [
+            40,
+            39,
+            38,
+            37,
+            36,
+            35,
+            34,
+            33,
+            16,
+            32,
+            15,
+            14,
+            13,
+            12,
+            3,
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "route": 2,
+          "sequence": null,
+          "start": null,
+          "end": null,
+          "reverse": false,
+          "ids": [
+            0,
+            156
+          ],
+          "gatewayConfirmation": true,
+          "evidenceType": "user_confirmation",
+          "confirmedOn": "2026-11-16",
+          "note": "Користувач підтвердив обов’язковий проїзд через Львів у напрямку з-за кордону. Проміжні заїзди та час прибуття не задані."
+        },
+        {
+          "route": 20,
+          "sequence": 1,
+          "start": 11,
+          "end": 8,
+          "reverse": true,
+          "ids": [
+            156,
+            197,
+            196,
+            169
+          ]
+        },
+        {
+          "route": 17,
+          "sequence": 0,
+          "start": 0,
+          "end": 5,
+          "reverse": false,
+          "ids": [
+            169,
+            171,
+            172,
+            173,
+            174,
+            187
+          ]
+        }
+      ]
+    },
+    {
+      "route": "Дюссельдорф",
+      "from": "Бонн",
+      "to": "Львів",
+      "path": [
+        "Бонн",
+        "Кельн",
+        "Дюссельдорф",
+        "Ессен",
+        "Бохум",
+        "Дортмунд",
+        "Білефельд",
+        "Ганновер",
+        "Брауншвейг",
+        "Магдебург",
+        "Берлін",
+        "Франкфурт-на-Одері",
+        "Познань",
+        "Варшава",
+        "Львів"
+      ],
+      "status": "schematic_only",
+      "sections": [
+        {
+          "route": 5,
+          "sequence": 1,
+          "start": 0,
+          "end": 13,
+          "reverse": false,
+          "ids": [
+            40,
+            39,
+            38,
+            37,
+            57,
+            36,
+            35,
+            34,
+            56,
+            33,
+            32,
+            30,
+            55,
+            29
+          ]
+        },
+        {
+          "route": 5,
+          "sequence": null,
+          "start": null,
+          "end": null,
+          "reverse": false,
+          "ids": [
+            29,
+            156
+          ],
+          "gatewayConfirmation": true,
+          "evidenceType": "user_confirmation",
+          "confirmedOn": "2026-11-16",
+          "note": "Користувач підтвердив обов’язковий проїзд через Львів у напрямку з-за кордону. Проміжні заїзди та час прибуття не задані."
+        }
+      ]
+    },
+    {
+      "route": "Зальцбург",
+      "from": "Відень",
+      "to": "Львів",
+      "path": [
+        "Відень",
+        "Братислава",
+        "Будапешт",
+        "Мішкольц",
+        "Кошице",
+        "Пряшів",
+        "Львів"
+      ],
+      "status": "schematic_only",
+      "sections": [
+        {
+          "route": 7,
+          "sequence": 1,
+          "start": 0,
+          "end": 5,
+          "reverse": false,
+          "ids": [
+            66,
+            65,
+            64,
+            63,
+            62,
+            61
+          ]
+        },
+        {
+          "route": 7,
+          "sequence": null,
+          "start": null,
+          "end": null,
+          "reverse": false,
+          "ids": [
+            61,
+            156
+          ],
+          "gatewayConfirmation": true,
+          "evidenceType": "user_confirmation",
+          "confirmedOn": "2026-11-16",
+          "note": "Користувач підтвердив обов’язковий проїзд через Львів у напрямку з-за кордону. Проміжні заїзди та час прибуття не задані."
+        }
+      ]
+    },
+    {
+      "route": "Неаполь",
+      "from": "Неаполь",
+      "to": "Одеса",
+      "path": [
+        "Неаполь",
+        "Казерта",
+        "Рим",
+        "Ареццо",
+        "Флоренція",
+        "Болонья",
+        "Феррара",
+        "Падуя",
+        "Венеція (Местре)",
+        "Портогруаро",
+        "Трієст",
+        "Любляна",
+        "Загреб",
+        "Будапешт",
+        "Кошице",
+        "Пряшів",
+        "Львів",
+        "Золочів",
+        "Тернопіль",
+        "Хмельницький",
+        "Вінниця",
+        "Немирів",
+        "Гайсин",
+        "Умань",
+        "Одеса"
+      ],
+      "status": "schematic_only",
+      "sections": [
+        {
+          "route": 11,
+          "sequence": 1,
+          "start": 0,
+          "end": 15,
+          "reverse": false,
+          "ids": [
+            130,
+            128,
+            126,
+            124,
+            122,
+            121,
+            120,
+            119,
+            118,
+            117,
+            116,
+            115,
+            114,
+            64,
+            62,
+            61
+          ]
+        },
+        {
+          "route": 11,
+          "sequence": null,
+          "start": null,
+          "end": null,
+          "reverse": false,
+          "ids": [
+            61,
+            156
+          ],
+          "gatewayConfirmation": true,
+          "evidenceType": "user_confirmation",
+          "confirmedOn": "2026-11-16",
+          "note": "Користувач підтвердив обов’язковий проїзд через Львів у напрямку з-за кордону. Проміжні заїзди та час прибуття не задані."
+        },
+        {
+          "route": 20,
+          "sequence": 1,
+          "start": 11,
+          "end": 8,
+          "reverse": true,
+          "ids": [
+            156,
+            197,
+            196,
+            169
+          ]
+        },
+        {
+          "route": 17,
+          "sequence": 0,
+          "start": 0,
+          "end": 5,
+          "reverse": false,
+          "ids": [
+            169,
+            171,
+            172,
+            173,
+            174,
+            187
+          ]
+        }
+      ]
+    },
+    {
+      "route": "Свістталь",
+      "from": "Бонн",
+      "to": "Харків",
+      "path": [
+        "Бонн",
+        "Кельн",
+        "Дюссельдорф",
+        "Дуйсбург",
+        "Ессен",
+        "Дортмунд",
+        "Білефельд",
+        "Ганновер",
+        "Брауншвейг",
+        "Магдебург",
+        "Берлін",
+        "Котбус",
+        "Легниця",
+        "Вроцлав",
+        "Катовіце",
+        "Краків",
+        "Жешув",
+        "Львів",
+        "Кам’янка-Бузька",
+        "Радехів",
+        "Горохів",
+        "Луцьк",
+        "Рівне",
+        "Житомир",
+        "Київ",
+        "Полтава",
+        "Харків"
+      ],
+      "status": "native_sequence",
+      "sections": [
+        {
+          "route": 13,
+          "sequence": 1,
+          "start": 0,
+          "end": 26,
+          "reverse": false,
+          "ids": [
+            40,
+            39,
+            38,
+            157,
+            37,
+            36,
+            35,
+            34,
+            56,
+            33,
+            32,
+            31,
+            13,
+            12,
+            3,
+            2,
+            1,
+            156,
+            155,
+            154,
+            153,
+            152,
+            151,
+            150,
+            149,
+            148,
+            147
+          ]
+        }
+      ]
+    }
+  ]
+}
