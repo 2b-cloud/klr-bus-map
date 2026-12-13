@@ -1,4 +1,5 @@
 import {chooseRouteSequence} from './route-sequences.js';
+import {directoryItinerary} from './directory-itinerary.js';
 
 // A map connection is evidence of a geographic path. Prices and bookable
 // directions remain owned by sales-policy.js, independent of this index.
@@ -106,6 +107,10 @@ export function resolveMapConnection(edge,routes,extensions,movement,cities,opti
  if(review){const p=chooseRouteSequence(routeIds,routes,extensions,{from,to},edge.a,edge.b,cities,options);if(p?.directoryFeeder)return p;}
  if(!review){
   const path=resolveNetworkConnection(routeIds,routes,extensions,movement,edge.a,edge.b,cities,options);
+  // Європейські довози й підтверджені бронюванням маршрути мають пріоритет.
+  if(path&&(path.directoryFeeder||path.confirmedItinerary||path.feeder))return path;
+  // Україна ↔ Європа: повна схема з усіма зупинками ділянок довідника.
+  if(!options.restrictRoutes?.length){const full=directoryItinerary(edge,routes,cities,{from,to});if(full)return full;}
   if(path)return path;
  }
  const tariffs=(edge.sale||[]).filter(t=>t.price>0&&(!options.restrictRoutes?.length||(t.routes||[]).some(id=>options.restrictRoutes.includes(id))));
