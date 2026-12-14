@@ -16,7 +16,7 @@ function saleRouteFilters(edge){const route=mapRouteFor(edge);return route===nul
 import {inboundDistributionCandidates,inboundBoardingStops} from './return-logistics.js';
 import {analyzeRouteSales} from './sales-opportunities.js';
 import {analyzeOpportunityUnion} from './opportunity-union.js';
-import {downloadRouteWorkbook,downloadTrackWorkbook} from './excel-export.js';
+const downloadRouteWorkbook=async()=>{throw Error('Excel недоступний у публічній версії')};
 import {saveFile} from './save-file.js';
 import {chooseRouteSequence,inboundReferenceGap,matchingFeederRoutes} from './route-sequences.js';
 import {europeanDirections,domesticEuropean,assessSale,sourceTariffs} from './sales-policy.js';
@@ -172,25 +172,20 @@ function renderCountryOverview(scale){
 let currentRouteAnalysis=null,currentRouteContext=null,currentGapIds=new Set(),opportunityKey='';
 function opportunityRoutes(){if(mapRouteFor(focusedEdge)!==null)return [mapRouteFor(focusedEdge)];if(state.routes.length)return state.routes;if(state.gps&&T)return T.routeIds||[];const geometry=focusedEdge?connectionGeometry(focusedEdge):null;return [...new Set([...(geometry?.sections||[]),...(geometry?.route!==null&&geometry?.route!==undefined?[geometry.route]:[])])];}
 function renderSalesOpportunities(){
- const panel=$('#sales-opportunities');
+ const panel={hidden:true};
  if(!focusedEdge){panel.hidden=true;currentRouteAnalysis=null;currentRouteContext=null;currentGapIds=new Set();return;}
  const geometry=connectionGeometry(focusedEdge),to=routeArrival(focusedEdge),from=to===focusedEdge.a?focusedEdge.b:focusedEdge.a,stopIds=[...geometry.ids];if(stopIds[0]!==from)stopIds.reverse();
  const key=stopIds.join(',')+'|'+state.journey+'|'+opportunityRoutes().join(',')+'|salesFilters:'+state.routes.join(',')+'|GPS:'+state.gps+'|'+T?.id;panel.hidden=false;
  if(key===opportunityKey&&currentRouteAnalysis)return;
  opportunityKey=key;currentRouteAnalysis=analyzeOpportunityUnion(D,stopIds,state.gps?trackRows():[],{journey:state.journey,routes:saleRouteFilters(focusedEdge),gpsPath:state.gps?T?.path:null});currentGapIds=new Set(currentRouteAnalysis.originGaps.filter(p=>!p.toGPS).map(p=>p.to));
  currentRouteContext={from:D.cities[from].name,to:D.cities[to].name,routeName:geometry.route===null?'Послідовність зупинок відсутня':D.routes[geometry.route].name,geometryStatus:geometry.route===null?'missing':'available',updated:D.tariffSource.updated+' · внутрішньоєвропейські: '+D.tariffSource.europeanReviewed,journey:state.journey,approximate:geometry.approximate,approximationNote:geometry.extension?.note||'',gpsTrack:state.gps?T:null};
- $('#sales-opportunity-count').textContent=geometry.route===null?'—':currentRouteAnalysis.originGaps.length;
- $('#sales-opportunity-list').innerHTML=geometry.route===null?'<li class="no-gaps">Потрібна послідовність зупинок. Excel містить вибрану пару.</li>':currentRouteAnalysis.originGaps.length?currentRouteAnalysis.originGaps.map(p=>'<li class="'+(p.toGPS?'gps-opportunity':'catalogue-opportunity')+'"><button class="opportunity-city" '+(p.toGPS?'data-opportunity-gps="'+p.toGPS.order+'"':'data-opportunity-city="'+p.to+'"')+' title="'+esc(p.fromName+' → '+p.toName+' · '+p.opportunityKind+' · '+p.reason)+'">'+esc(p.toName)+(populationValue(p.toGPS)?'<small class="opportunity-population">'+esc(populationLabel(p.toGPS))+'</small>':'')+'</button></li>').join(''):'<li class="no-gaps">Непідтверджених напрямків не знайдено</li>';
- $$('[data-opportunity-city]').forEach(button=>button.onclick=()=>{gpsOpportunityPreview=null;openSchematicDestination(+button.dataset.opportunityCity)});
- $$('[data-opportunity-gps]').forEach(button=>button.onclick=()=>openGPSOpportunity(currentRouteAnalysis.originGaps.find(p=>p.toGPS?.order===+button.dataset.opportunityGps).toGPS));
- $('#export-sales-opportunities').onclick=async()=>{try{await downloadRouteWorkbook(currentRouteAnalysis,currentRouteContext);toast('Excel: усі '+currentRouteAnalysis.pairs.length+' пар маршруту та окремий лист можливостей')}catch(error){console.error(error);toast('Не вдалося сформувати Excel. Спробуйте ще раз')}};
 }
 function layoutMapLabels(scale){
  if(!$('#map').clientWidth)return;
  let leaders=$('#label-leaders');if(!leaders){leaders=document.createElementNS('http://www.w3.org/2000/svg','g');leaders.id='label-leaders';$('#map').insertBefore(leaders,$('#labels'));}leaders.innerHTML='';
  const all=[...$('#labels').querySelectorAll('text'),...$('#country-labels').querySelectorAll('text')],used=[],pointRects=[...$('#points').querySelectorAll('[data-city]')].map(g=>{const c=D.cities[+g.dataset.city],[x,y]=xy(c),r=(g.classList.contains('route-endpoint')||state.selected.includes(c.id)?8:4)*scale;return{x:x-r,y:y-r,w:r*2,h:r*2}});
  $('#map').querySelectorAll('[data-bus-layer]>g,[data-terminal-layer]>g').forEach(el=>{const m=el.transform.baseVal.consolidate()?.matrix,b=el.getBBox();if(m)pointRects.push({x:m.e+b.x*m.a,y:m.f+b.y*m.d,w:b.width*m.a,h:b.height*m.d});});
- for(const selector of ['#sales-opportunities','.map-controls','.map-label-toggle','.map-credit']){const el=$(selector);if(!el||el.hidden)continue;const r=el.getBoundingClientRect(),m=$('#map').getBoundingClientRect();if(r.width&&r.height)pointRects.push({x:box[0]+(r.left-m.left)*scale-4*scale,y:box[1]+(r.top-m.top)*scale-4*scale,w:(r.width+8)*scale,h:(r.height+8)*scale});}
+ for(const selector of ['.map-controls','.map-label-toggle','.map-credit']){const el=$(selector);if(!el||el.hidden)continue;const r=el.getBoundingClientRect(),m=$('#map').getBoundingClientRect();if(r.width&&r.height)pointRects.push({x:box[0]+(r.left-m.left)*scale-4*scale,y:box[1]+(r.top-m.top)*scale-4*scale,w:(r.width+8)*scale,h:(r.height+8)*scale});}
  const rank=el=>el.classList.contains('route-endpoint-name')?0:el.classList.contains('route-stop-name')?1:el.classList.contains('route-country-name')?2:el.dataset.labelCity?3:4;
  const intersects=(a,b)=>a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y;
  for(const el of all.sort((a,b)=>rank(a)-rank(b))){
@@ -442,7 +437,7 @@ function applyTrackUI(){
  $('#track-legend').innerHTML='<span><b>GPS: '+esc(T?.from||'')+' → '+esc(T?.to||'')+'</b></span><span><i style="background:#13834b"></i> Продаж підтверджено з обраного міста</span><span><i style="background:#91a39b"></i> Транзит за довідником</span><span><i style="background:'+trackColors.potential+'"></i> Потенційні точки з міста '+esc(origin?.name||'…')+' · '+rows.length+'</span>';
  $('#dest-title').textContent='Потенційні точки · GPS';$('#dest-count').textContent=rows.length;
  $('#direction-note').textContent='Маршрут і підтверджені зупинки збережено за довідником. GPS додає лише червоні міста між вибраними точками, до яких не підтверджено продаж із міста відправлення. У бічному списку: жовті — міста довідника без відкритого продажу; червоні — GPS-кандидати, не заведені в цьому маршруті. У можливостях та Excel залишаються лише непідтверджені зв’язки; відкриті й внутрішні європейські пари виключено. GPS не підтверджує можливість пасажирської зупинки.';
- $('#direction-switch').hidden=true;$('#destination-search').hidden=false;$('#destination-search').placeholder='Знайти потенційну точку…';$('#sales-opportunities').hidden=!currentRouteAnalysis;$('#toggle-results').hidden=false;
+ $('#direction-switch').hidden=true;$('#destination-search').hidden=false;$('#destination-search').placeholder='Знайти потенційну точку…';$('#toggle-results').hidden=false;
  $('#detail').innerHTML='<div><h2>'+esc(origin?.name||'…')+' → '+esc(destination?.name||'…')+'</h2><p><b>GPS: '+esc(T?.source?.label||'')+'</b></p>'+(T?.geometryType==='directory_waypoints'?'<p>'+esc(T.source.geometryNote)+' Точок у джерелі: '+T.cities.length+'. <a target="_blank" rel="noopener" href="'+esc(T.source.url)+'">Відкрити аркуш</a></p>'+(T.sourceWarnings?.length?'<p class="muted">У джерелі є '+T.sourceWarnings.length+' великих переходів між сусідніми точками. Порядок збережено з таблиці.</p>':''):'')+gatewayNote+'<p>Основа — послідовність зупинок довідника. Червоні точки — кандидати для перевірки відкриття продажу, заїзду та зупинки. GPS не змінює вибраний маршрут.</p></div>';
  renderTrackList();
 }
